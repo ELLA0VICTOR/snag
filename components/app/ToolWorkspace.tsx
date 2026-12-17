@@ -40,7 +40,7 @@ export function ToolWorkspace({ initial }: { initial: WorkspaceInitial }) {
   return <LayoutGroup>
     <AppBar active={active} newSearch={state.reset} onSearch={useSearch} followUps={Boolean(state.board)} share={state.board ? () => { void state.share(); } : undefined}/>
     <motion.main initial={reduced ? false : { y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: reduced ? 0 : duration.route, ease: ease.out }} className="mx-auto min-h-svh max-w-workspace px-page pt-[100px] pb-[120px] max-sm:px-[18px] max-sm:pt-[84px]"
+      transition={{ duration: reduced ? 0 : duration.route, ease: ease.out }} className="mx-auto min-h-svh max-w-workspace px-page pt-[100px] pb-[120px] max-sm:px-[14px] max-sm:pt-[84px] max-sm:pb-[100px]"
       data-model={state.usage?.model} data-http-429={state.usage?.http429}>
       <p className="sr-only" aria-live="polite">{state.status || (state.winner ? productName(state.winner) + " is ranked first." : "")}</p>
       {!active ? <EmptyState recent={state.recent} onSearch={start} reopen={item => router.push(preferenceHref(appHref(item.question,{ sid:item.sid }),item.prefs))}/>
@@ -50,8 +50,8 @@ export function ToolWorkspace({ initial }: { initial: WorkspaceInitial }) {
           openEvidence: (id,asin) => state.setSelection({id,asin}) }}>
           <Stream question={state.asked} program={history && !state.board ? "" : state.program} history={history}
             pending={state.pending} retrying={state.retrying} error={state.error} retry={state.retry} raw={Boolean(raw)} inspect={() => state.setInspecting(true)}/>
-          <Drawer onClose={() => { state.setSelection(undefined); state.setInspecting(false); }}>
-            {state.selection ? <Renderer library={v4Library} response={drawerProgram}/> : state.inspecting && raw
+          <Drawer evidence={Boolean(state.selection)} onClose={() => { state.setSelection(undefined); state.setInspecting(false); }}>
+            {state.selection ? <div className="h-full [&>*]:h-full"><Renderer library={v4Library} response={drawerProgram}/></div> : state.inspecting && raw
               ? <div className="space-y-4"><h2 id="drawer-title" className="pr-8 text-2xl">What the model wrote</h2>
                 <p className="text-sm text-body">OpenUI Lang · {state.usage?.model}</p>
                 <ol className="grid gap-1 font-mono text-xs text-secondary">{state.program.split("\n").map((line,i) => <li key={i} className="grid grid-cols-[2ch_minmax(0,1fr)] gap-3"><span className="text-body">{i+1}</span><code className="whitespace-pre-wrap wrap-anywhere">{line}</code></li>)}</ol>

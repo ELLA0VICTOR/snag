@@ -133,17 +133,23 @@ export class GeminiLabeler {
     }, signal);
     if (!list) throw new Error("Gemini model listing could not be completed");
     this.availableModels = list.data.map(item => item.id.replace(/^models\//, ""));
-    this.model = flashModels.find(model => this.availableModels.includes(model)) ?? "";
-    this.fallback = liteModels.find(model => this.availableModels.includes(model)) ?? "";
+    const lite = this.availableModel(liteModels);
+    const flash = this.availableModel(flashModels);
+    this.model = lite || flash;
+    this.fallback = lite ? flash : "";
     if (!this.model) throw new Error("This key did not list a verified free-tier Flash text model");
     console.log("Gemini primary " + this.model + "; fallback " + (this.fallback || "unavailable"));
     return this.model;
   }
 
+  private availableModel(models: string[]) {
+    return models.find(model => this.availableModels.includes(model)) ?? "";
+  }
+
   async compose<T>(system: string, input: unknown, schema: z.ZodType<T>, signal: AbortSignal, onRetry: () => void, only?: "flash" | "lite") {
     await this.selectModel(signal);
     const usage = { calls: 0, http429: 0, http503: 0, model: "" };
-    const models = only === "flash" ? [this.model] : only === "lite" ? [this.fallback] : [this.model, this.fallback];
+    const models = only ? [this.availableModel(only === "flash" ? flashModels : liteModels)] : [this.model, this.fallback];
     for (const model of models.filter(Boolean)) {
       const layout = await this.attempt(model, () => {
         usage.calls++;

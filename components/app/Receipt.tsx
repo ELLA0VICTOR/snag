@@ -9,7 +9,11 @@ export function Receipt() {
   if (!board) return null;
   return <Card name="Receipt">
     <details className="group">
-      <summary className="flex list-none items-center justify-between gap-3 text-[15px]"><span>{board.receipts.length} calls · {totalReviews(board.reviewsRead)} reviews · {usd(board.historicalCostUsd,4)}</span><Icon name="chevron" className="size-4 text-body transition group-open:rotate-90"/></summary>
+      <summary className="flex list-none flex-wrap items-center gap-x-3 gap-y-1 text-[14.5px] text-body sm:pr-32">
+        <span className="font-mono text-[13px] tracking-[.1em] uppercase">Receipt</span>
+        <span>{board.receipts.length} calls · {totalReviews(board.reviewsRead)} reviews · <b className="font-medium text-ink">{usd(board.historicalCostUsd,4)}</b></span>
+        <Icon name="chevron" className="ml-auto size-4 text-body transition group-open:rotate-90 sm:absolute sm:top-[30px] sm:right-4"/>
+      </summary>
       <dl className="mt-4 grid gap-2">{board.receipts.map((receipt,i) => <div key={receipt.runId ?? i} className="grid grid-cols-[1fr_auto] gap-1 border-t border-hairline py-2.5 text-xs">
         <dt className="font-medium">{receipt.label}</dt><dd className="font-mono">{usd(receipt.actualCostUsd,4)}</dd>
         <dd className="col-span-2 font-mono break-all text-body">{receipt.endpoint} · {receipt.runId ?? "Run ID unavailable"}</dd>

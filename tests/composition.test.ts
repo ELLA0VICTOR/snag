@@ -30,7 +30,7 @@ it.each([true, false])("backs off on 429 and 503 and resolves the layout attempt
       return Response.json({ data: [{ id: "models/gemini-3.8-flash" }, { id: "models/gemini-3.5-flash-lite" }] });
     }
     calls.push(url.pathname);
-    if (url.pathname.includes("3.8-flash")) return Response.json({}, { status: 429 });
+    if (url.pathname.includes("3.5-flash-lite")) return Response.json({}, { status: 429 });
     if (!fallbackWorks || calls.length === 6) return Response.json({}, { status: 503 });
     return Response.json({ candidates: [{ content: { parts: [{
       text: JSON.stringify({ sections: ["CandidateCards", "CostPlan"] }),
@@ -44,8 +44,31 @@ it.each([true, false])("backs off on 429 and 503 and resolves the layout attempt
     type: fallbackWorks ? "done" : "error",
     usage: { calls: fallbackWorks ? 7 : 10, http429: 5, http503: fallbackWorks ? 1 : 5 },
   });
-  expect(calls.slice(0, 5).every(path => path.includes("3.8-flash"))).toBe(true);
+  expect(calls.slice(0, 5).every(path => path.includes("3.5-flash-lite"))).toBe(true);
+  expect(calls.slice(5).every(path => path.includes("3.8-flash"))).toBe(true);
   expect(events.some(event => event.type === "delta")).toBe(fallbackWorks);
+});
+
+it.each([
+  [undefined, "gemini-3.5-flash-lite"],
+  ["flash", "gemini-3.8-flash"],
+] as const)("uses exactly one requested generation model on success (%s)", async (override, expected) => {
+  vi.stubEnv("DEMO_MODE", "1");
+  vi.stubEnv("GEMINI_API_KEY", "fixture");
+  vi.stubEnv("SNAG_LAYOUT_MODEL", override);
+  const calls: string[] = [];
+  vi.stubGlobal("fetch", vi.fn(async (value: string | URL | Request) => {
+    const path = new URL(value instanceof Request ? value.url : value).pathname;
+    if (path.endsWith("/openai/models")) return Response.json({ data: [{ id: "models/gemini-3.8-flash" }, { id: "models/gemini-3.5-flash-lite" }] });
+    calls.push(path);
+    return Response.json({ candidates: [{ content: { parts: [{ text: JSON.stringify({ lang: programsFor("candidates")[0] }) }] } }] });
+  }));
+  const response = await chat(new Request("http://localhost/api/chat", {
+    method: "POST", body: JSON.stringify({ design: 4, view: "candidates", messages: [{ role: "user", content: "Which air fryer?" }] }),
+  }));
+  const events = (await response.text()).trim().split("\n").map(line => JSON.parse(line));
+  expect(events.at(-1)).toMatchObject({ type: "done", usage: { calls: 1, http429: 0, model: expected } });
+  expect(calls).toEqual(["/v1beta/models/" + expected + ":generateContent"]);
 });
 
 it("parses each v4 screen and its recorded ASIN and theme options with the OpenUI registry", async () => {

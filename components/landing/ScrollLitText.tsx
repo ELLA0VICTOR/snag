@@ -20,7 +20,7 @@ export function ScrollLitText({ rating, problem }: { rating: string; problem: st
         <div className="absolute top-28 bottom-28 left-0 w-px bg-hairline" aria-hidden="true">
           <motion.div className="h-full origin-top bg-ink" style={{ scaleY: reduced ? 1 : scrollYProgress }}/>
         </div>
-        {[first,second].map((words,i) => <p key={i} className="mb-8 text-scroll leading-[1.2] tracking-[-.02em] last:mb-0">
+        {[first,second].map((words,i) => <p key={i} className="mb-8 text-scroll leading-[1.2] tracking-[-.02em] last:mb-0 max-sm:text-[clamp(27px,7.6vw,36px)]">
           {words.map((word,j) => <span key={j} className={styles.word} data-lit={reduced || (i ? first.length + j : j) < lit}
             data-tone={i ? j >= second.length - 5 ? "lime" : undefined : j >= first.length - tail.split(" ").length ? "coral" : undefined}>{word} </span>)}
         </p>)}

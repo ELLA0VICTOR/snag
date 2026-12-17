@@ -42,7 +42,9 @@ it.each([
 
 it("formats real listing names and frequencies without inventing a model or a rate", () => {
   expect(productName({ title: "TOZO A1 Wireless Earbuds Bluetooth 5.3", asin: "B09FT58QQP" })).toBe("TOZO A1 Earbuds");
-  expect(productName({ title: "Wireless Earbuds Bluetooth 5.4 Rose Gold", asin: "B0FHWLZLCV" })).toBe("Earbuds · B0FHWLZLCV");
+  expect(productName({ title: "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold", asin: "B0FHWLZLCV" })).toBe("Wireless Earbuds, Rose Gold");
+  expect(productName({ title: "Wireless Earbuds Bluetooth 5.4 Headphones", asin: "B0FHWLZLCV" })).toBe("Wireless Earbuds Bluetooth…");
+  expect(productName({ title: "B0FHWLZLCV", asin: "B0FHWLZLCV" })).toBe("Amazon product");
   expect([hitRate(0),hitRate(3.7),frequency(3.7),frequency(1.4),frequency(.7)]).toEqual(["None seen","1 in 27","Common","Sometimes","Rare"]);
   expect(elapsedLabel(.03)).toBe("under 0.1 ms");
   expect(dateLabel("2026-12-17T23:55:00-01:00")).toBe("Dec 18");

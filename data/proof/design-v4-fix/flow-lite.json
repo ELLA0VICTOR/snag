@@ -1,0 +1,273 @@
+{
+  "requests": [
+    {
+      "phase": "hero hand-off",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Best air fryer under $100 that won't fall apart"
+    },
+    {
+      "phase": "hero hand-off",
+      "path": "/api/session/demo-airfryer-axesso/candidates",
+      "method": "GET"
+    },
+    {
+      "phase": "reload",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Best air fryer under $100 that won't fall apart"
+    },
+    {
+      "phase": "reload",
+      "path": "/api/session/demo-airfryer-axesso/candidates",
+      "method": "GET"
+    },
+    {
+      "phase": "approved evidence",
+      "path": "/api/session/demo-airfryer-axesso/evidence",
+      "method": "POST"
+    },
+    {
+      "phase": "approved evidence",
+      "path": "/api/session/demo-airfryer-axesso/progress",
+      "method": "GET"
+    },
+    {
+      "phase": "approved evidence",
+      "path": "/api/session/demo-airfryer-axesso/board",
+      "method": "GET"
+    },
+    {
+      "phase": "approved evidence",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Best air fryer under $100 that won't fall apart"
+    },
+    {
+      "phase": "share reopened",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Best air fryer under $100 that won't fall apart"
+    },
+    {
+      "phase": "share reopened",
+      "path": "/api/session/demo-airfryer-axesso/candidates",
+      "method": "GET"
+    },
+    {
+      "phase": "share reopened",
+      "path": "/api/session/demo-airfryer-axesso/evidence",
+      "method": "POST"
+    },
+    {
+      "phase": "share reopened",
+      "path": "/api/session/demo-airfryer-axesso/progress",
+      "method": "GET"
+    },
+    {
+      "phase": "share reopened",
+      "path": "/api/session/demo-airfryer-axesso/board",
+      "method": "GET"
+    },
+    {
+      "phase": "share reopened",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Best air fryer under $100 that won't fall apart"
+    },
+    {
+      "phase": "ThemeFocus",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Which is quietest?"
+    },
+    {
+      "phase": "QuoteWall",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Show me the worst reviews"
+    },
+    {
+      "phase": "ProductDossier",
+      "path": "/api/chat",
+      "method": "POST",
+      "question": "Will the Ninja last?"
+    }
+  ],
+  "events": [
+    {
+      "phase": "hero hand-off",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([CostPlan()], [])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    },
+    {
+      "phase": "reload",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([CostPlan()], [])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    },
+    {
+      "phase": "approved evidence",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([Verdict(), RankBoard(), ProblemMatrix(), Receipt(), FollowUps()], [Priorities(), CostMeter()])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    },
+    {
+      "phase": "approved evidence",
+      "renderedMs": [
+        24.299999982118607,
+        126.59999999403954
+      ]
+    },
+    {
+      "phase": "offline toggle",
+      "before": [
+        "B0C33CHG99",
+        "B0CSZ7WBYW",
+        "B0FZF445YL"
+      ],
+      "after": [
+        "B0CSZ7WBYW",
+        "B0C33CHG99",
+        "B0FZF445YL"
+      ],
+      "url": "http://127.0.0.1:3444/app?q=Best+air+fryer+under+%24100+that+won%27t+fall+apart&p=awkward-controls%3Adealbreaker"
+    },
+    {
+      "phase": "share reopened",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([CostPlan()], [])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    },
+    {
+      "phase": "share reopened",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([Verdict(), RankBoard(), ProblemMatrix(), Receipt(), FollowUps()], [Priorities(), CostMeter()])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    },
+    {
+      "phase": "ThemeFocus",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([ThemeFocus(\"loud-operation\"), FollowUps()], [Priorities(), CostMeter()])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    },
+    {
+      "phase": "QuoteWall",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([QuoteWall(), FollowUps()], [Priorities(), CostMeter()])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    },
+    {
+      "phase": "ProductDossier",
+      "status": 200,
+      "entries": [
+        {
+          "type": "delta",
+          "text": "root = Workspace([ProductDossier(\"B0CSZ7WBYW\"), FollowUps()], [Priorities(), CostMeter()])\n"
+        },
+        {
+          "type": "done",
+          "usage": {
+            "calls": 1,
+            "http429": 0,
+            "http503": 0,
+            "model": "gemini-3.5-flash-lite"
+          }
+        }
+      ]
+    }
+  ],
+  "chatDuringToggle": 0
+}

@@ -95,7 +95,7 @@ Set local configuration in `.env.local` and restart the Next.js server after cha
 | `GEMINI_API_KEY` | Server-side key for OpenUI layout composition and live taxonomy creation and labeling. |
 | `MONID_API_KEY` | Server-side key for inspecting provider prices and fetching live results through Monid. The recorded demo does not require it. |
 | `SNAG_SAVED_ONLY=1` | Blocks the v4 chat route from creating a fresh live session. Useful for verification runs. |
-| `SNAG_LAYOUT_MODEL` | Optional `flash` or `lite` override for testing provider behavior. The normal order tries Flash first, then Flash-Lite. |
+| `SNAG_LAYOUT_MODEL` | Optional `flash` or `lite` override for testing provider behavior. The normal order tries Flash-Lite first, then Flash. |
 
 ## How Snag works
 
@@ -147,7 +147,7 @@ The server owns provider credentials, review collection, validation, and billing
 | Generative interface | OpenUI by Thesys, OpenUI Lang, Zod |
 | Design and motion | Tailwind CSS v4, Motion for React, Inter, Geist Mono |
 | Search and evidence | Monid, SerpApi, Litescrape, Axesso |
-| Layouts and review labels | Gemini Flash with Flash-Lite fallback |
+| Layouts and review labels | Gemini Flash-Lite with Flash fallback |
 | Verification | Vitest, TypeScript, Playwright with Edge for browser proofs, GitHub Actions |
 
 ## API and routes
@@ -208,6 +208,7 @@ tests/                    Vitest suite
 | [Design v4 mapping](design/mapping-v4.md) | How the landing, workspace, and OpenUI components map to the v4 design. |
 | [Checkpoint D report](data/proof/checkpoint-d/REPORT.md) | Recorded live earbuds run, review counts, rank change, and reconciled spend. |
 | [Design v4 report](data/proof/design-v4/REPORT.md) | Browser screenshots, responsive and motion verification, and the forced Flash quota limit. |
+| [Design v4 fix report](data/proof/design-v4-fix/REPORT.md) | Responsive comparison pairs, remaining visual differences, and Flash-Lite browser verification. |
 
 ## Contributing and maintenance
 

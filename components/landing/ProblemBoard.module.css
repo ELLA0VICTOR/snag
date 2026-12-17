@@ -4,6 +4,7 @@
   initial-value: 0px;
 }
 .stage {
+  margin-top: clamp(-40px, -2vw, 0px);
   height: clamp(560px, 52vw, 800px);
   perspective: 2200px;
   perspective-origin: 50% 25%;
@@ -14,11 +15,13 @@
 .world {
   --plan: min(43vw, 580px);
   --depth: 30px;
+  --board-tilt: var(--tilt, 54deg);
+  --board-turn: var(--turn, -45deg);
   width: var(--plan);
   aspect-ratio: 1;
   position: relative;
   transform-style: preserve-3d;
-  transform: rotateX(var(--tilt, 54deg)) rotateZ(var(--turn, -45deg));
+  transform: rotateX(var(--board-tilt)) rotateZ(var(--board-turn));
 }
 .plate, .grid, .plateLine { position: absolute; inset: 0; transform-style: preserve-3d; }
 .plateLine {
@@ -48,11 +51,22 @@
 .tile[data-pref="dontcare"] { --lift: -24px; --edge: var(--color-line); --layer-line: var(--color-hairline); }
 .tile[data-pref="dontcare"] .face { color: var(--color-body); opacity: .58; }
 .tile[data-core] { --lift: 8px; --edge: color-mix(in srgb, var(--color-lime) 65%, transparent); --layer-line: var(--color-lime-ink); }
-.caption { transform: rotateZ(calc(-1 * var(--turn, -45deg))) rotateX(calc(-.65 * var(--tilt, 54deg))); }
+.caption { transform: rotateZ(calc(-1 * var(--board-turn))) rotateX(calc(-.65 * var(--board-tilt))); }
 @media (max-width: 860px) { .world { --plan: min(65vw, 530px); } }
+@media (max-width: 760px) {
+  .world {
+    --plan: clamp(224px, calc(94.88% - 19px), 408px);
+    --depth: 23px;
+    --board-tilt: min(38deg, calc(var(--tilt, 54deg) * 38 / 54));
+    --board-turn: 0deg;
+  }
+  .plate { inset: -22px; }
+  .grid { inset: 0; gap: 5.9%; }
+  .caption { transform: none; }
+  .plateLine { border-radius: 29px; transform: translateZ(calc(-.77 * var(--plate-gap, 5px) * var(--layer))); }
+}
 @media (max-width: 640px) {
   .stage { height: 440px; }
-  .world { --plan: min(64vw, 300px); --depth: 21px; }
   .tile[data-pref="dealbreaker"] { --lift: 21px; }
   .tile[data-pref="dontcare"] { --lift: -15px; }
 }

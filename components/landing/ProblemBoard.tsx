@@ -43,11 +43,11 @@ export function ProblemBoard({ data }: { data: IntroData }) {
       <Reveal className="mb-[clamp(40px,6vw,80px)] grid justify-items-center gap-5 text-center">
         <p className="flex items-center gap-3 font-mono text-xs tracking-[.14em] text-body uppercase before:h-px before:w-[18px] before:bg-faint">How it works</p>
         <h2 className="text-section leading-[1.1] tracking-[-.02em] text-balance">Every product breaks somehow.<br/><span className="text-body">Pick the way you can live with.</span></h2>
-        <p className="max-w-[560px] text-lede leading-[1.8] text-body">These are eight problems Snag found in {totalReviews(data.reviewsRead)} bad reviews of three air fryers. Tap the ones you can't stand and watch the ranking change. No AI call, it re-ranks right in your browser.</p>
+        <p className="max-w-[560px] text-lede leading-[1.8] text-pretty text-body">These are the eight problems Snag found in {totalReviews(data.reviewsRead)} bad reviews of three air fryers. Tap the ones you can't stand and watch the ranking change. No AI call, it re-ranks right in your browser.</p>
       </Reveal>
       <div className="flex flex-col items-center">
         <Reveal className="w-full" delay={.08}><div className={styles.stage} ref={stage} onPointerMove={event => {
-          if (reduced || event.pointerType === "touch" || !world.current) return;
+          if (reduced || event.pointerType !== "mouse" || !window.matchMedia("(min-width:761px)").matches || !world.current) return;
           const bounds = event.currentTarget.getBoundingClientRect();
           const rotation = (event.clientX - bounds.left - bounds.width / 2) / bounds.width * 9;
           world.current.style.rotate = rotation + "deg";

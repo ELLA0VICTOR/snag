@@ -10,9 +10,9 @@ export function ProductPhoto({ product, large = false }: { product: Product; lar
   </span>;
 }
 
-export function ProductLink({ product, full = false }: { product: Product; full?: boolean }) {
+export function ProductLink({ product, full = false, className = "" }: { product: Product; full?: boolean; className?: string }) {
   return <a href={"https://www.amazon.com/dp/" + product.asin} title={product.title} target="_blank" rel="noopener noreferrer"
-    className="inline-flex min-w-0 items-baseline gap-1 text-current hover:text-lime">
+    className={"inline-flex min-w-0 items-baseline gap-1 " + (className || "text-current hover:text-lime")}>
     {full ? "Open on Amazon" : productName(product)}<Icon name="external" className="size-3 shrink-0 text-body"/>
   </a>;
 }

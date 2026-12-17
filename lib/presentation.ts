@@ -20,15 +20,29 @@ export const topProblem = (stats: ThemeStat[], asin: string) => stats.filter(row
 
 export function productName(product: Pick<Product, "title" | "asin">) {
   const { title, asin } = product;
-  const clean = title.trim();
-  const brand = clean.split(/\s+/, 1)[0];
-  if (/^(wireless|bluetooth|earbuds|headphones)$/i.test(brand)) return "Earbuds · " + asin;
+  const clean = title.replace(/\b[A-Z0-9]{10}\b/gi, word => word.toUpperCase() === asin.toUpperCase() ? "" : word).replace(/\s+/g, " ").trim();
+  if (!clean) return "Amazon product";
+  const [lead, ...details] = clean.split(/\s*[,|–]\s*/);
+  const brand = lead.split(/\s+/, 1)[0];
+  if (/^(wireless|bluetooth|earbuds|headphones|generic|unbranded)$/i.test(brand)) {
+    const variant = details.at(-1);
+    const colour = variant && /^(rose gold|space gray|space grey|white|black|silver|gold|red|blue|pink|green|purple)$/i.test(variant);
+    return shortenedName(colour ? lead + ", " + variant : lead);
+  }
   const model = clean.match(/\b[A-Z]{1,4}[- ]?\d{1,4}[A-Z]?\b/g)?.find(part => !/^\d/.test(part));
   const type = /air\s*fryer/i.test(clean) ? " Air Fryer" : /earbuds/i.test(clean) ? " Earbuds" : "";
-  if (model && model !== brand) return (brand + " " + model + type).slice(0, 28);
-  const first = clean.split(/[,|–]/)[0].replace(/\s+/g, " ").trim();
-  if (first.length <= 28) return first;
-  return first.slice(0, 29).replace(/\s+\S*$/, "") + "…";
+  return shortenedName(model && model !== brand ? brand + " " + model + type : lead || clean);
+}
+
+function shortenedName(name: string) {
+  if (name.length <= 28) return name;
+  const words = name.split(/\s+/);
+  const boundary = words.findIndex((_, index) => words.slice(0, index + 1).join(" ").length > 28);
+  return boundary > 0 ? words.slice(0, boundary).join(" ").replace(/,$/, "") + "…" : words[0];
+}
+
+export function visibleQuestion(question: string) {
+  return question.replace(/(?:https?:\/\/)?(?:www\.)?amazon\.com\/(?:dp|gp\/product)\/[a-z0-9]{10}(?:[/?#][^\s]*)?/gi, "Amazon product link");
 }
 
 export function appHref(question = "", values: Record<string, string> = {}) {

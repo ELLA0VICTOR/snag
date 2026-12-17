@@ -15,9 +15,9 @@ export function Stat({ product, problem, denominator }: { product: Product; prob
         <i key={size} className={"absolute rounded-full border border-hairline " + size}/>)}
     </div>
     <Reveal delay={.08}><div ref={target} className="relative max-w-[650px]">
-      <h2><span className="block text-stat leading-[.95] tracking-[-.06em] text-lime">1 in {visible ? <NumberTicker value={denominator} from={100}/> : 100}</span>
-        <span className="mt-3 block text-[clamp(22px,3.8vw,44px)] tracking-tight">{productName(product)} owners</span></h2>
-      <p className="mx-auto mt-5 max-w-[560px] text-lede leading-[1.65] text-body">{problem === "Stops working" ? "say their unit stops working" : "report " + problem.toLowerCase()}. The listing still shows <s className="text-secondary">{product.stars?.toFixed(1)} stars</s>. That is the number Snag puts in front of you.</p>
+      <h2><span className="block text-stat leading-[.92] tracking-[-.055em] text-lime">1 in {visible ? <NumberTicker value={denominator} from={100}/> : 100}</span>
+        <span title={product.title} className="mt-[.12em] block text-[clamp(28px,4.2vw,64px)] leading-[1.05] tracking-[-.04em]">{productName(product)} owners</span></h2>
+      <p className="mx-auto mt-7 max-w-[520px] text-[17px] leading-[1.55] text-body">{problem === "Stops working" ? "say their unit stops working" : "report " + problem.toLowerCase()}. The listing still shows <s className="text-secondary">{product.stars?.toFixed(1)} stars</s>. That is the number Snag puts in front of you.</p>
     </div></Reveal>
   </section>;
 }

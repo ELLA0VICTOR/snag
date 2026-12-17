@@ -1,0 +1,116 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "landingNetwork": 0,
+    "chatDuringToggle": 0,
+    "fits": true,
+    "boardAngle": {
+      "x": 37.999969847716095,
+      "z": 0
+    },
+    "drawer": {
+      "x": 8,
+      "y": 143.921875,
+      "width": 374,
+      "height": 692.078125
+    },
+    "drawerBody": {
+      "x": 9,
+      "y": 420.046875,
+      "width": 372,
+      "height": 343.953125
+    },
+    "drawerFooter": {
+      "x": 9,
+      "y": 764,
+      "width": 372,
+      "height": 71
+    },
+    "tour": {
+      "type": "done",
+      "usage": {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      }
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "landingNetwork": 0,
+    "chatDuringToggle": 0,
+    "fits": true,
+    "boardAngle": {
+      "x": 54.364739145851324,
+      "z": -45.243126620023666
+    },
+    "drawer": {
+      "x": 1408,
+      "y": 12,
+      "width": 500,
+      "height": 1056
+    },
+    "drawerBody": {
+      "x": 1409,
+      "y": 265.65625,
+      "width": 498,
+      "height": 730.34375
+    },
+    "drawerFooter": {
+      "x": 1409,
+      "y": 996,
+      "width": 498,
+      "height": 71
+    },
+    "tour": {
+      "type": "done",
+      "usage": {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      }
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "landingNetwork": 0,
+    "chatDuringToggle": 0,
+    "fits": true,
+    "boardAngle": {
+      "x": 54.40719325963793,
+      "z": -45.27144632550607
+    },
+    "drawer": {
+      "x": 928,
+      "y": 12,
+      "width": 500,
+      "height": 876
+    },
+    "drawerBody": {
+      "x": 929,
+      "y": 265.65625,
+      "width": 498,
+      "height": 550.34375
+    },
+    "drawerFooter": {
+      "x": 929,
+      "y": 816,
+      "width": 498,
+      "height": 71
+    },
+    "tour": {
+      "type": "done",
+      "usage": {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      }
+    }
+  }
+]

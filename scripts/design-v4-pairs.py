@@ -1,9 +1,10 @@
 """Combine same-size Edge viewport captures without scaling either image."""
+from os import environ
 from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-root = Path("data/proof/design-v4")
+root = Path(environ.get("SNAG_V4_PROOF_DIR", "data/proof/design-v4"))
 pairs = root / "pairs"
 pairs.mkdir(parents=True, exist_ok=True)
 names = []
