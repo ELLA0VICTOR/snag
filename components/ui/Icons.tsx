@@ -4,6 +4,7 @@ const paths: Record<string, ReactNode> = {
   arrow: <><path d="M3 12h17"/><path d="m14 6 6 6-6 6"/></>,
   chevron: <path d="m9 6 6 6-6 6"/>,
   search: <><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></>,
+  plus: <path d="M12 5v14M5 12h14"/>,
   external: <><path d="M7 17 17 7M8 7h9v9"/></>,
   check: <path d="m5 12 5 5 9-10"/>,
   close: <path d="m6 6 12 12M18 6 6 18"/>,

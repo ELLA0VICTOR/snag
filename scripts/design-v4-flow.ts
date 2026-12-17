@@ -107,12 +107,12 @@ try {
       await page.getByRole("button",{ name:"Close drawer" }).click();
     }
     phase = "recent reopened";
-    await page.getByRole("button",{ name: "Start a new search" }).click();
+    await page.getByRole("button",{ name: "New search", exact: true }).click();
     await page.getByRole("heading",{ name:"Recent searches" }).waitFor();
     await page.locator("section > div").filter({ has: page.getByRole("heading",{ name:"Recent searches" }) }).first().getByRole("button").first().click();
     await outcome("Verdict");
     assert.equal(requests.filter(item => item.phase === phase).length,0);
-    await page.getByRole("link",{ name: "About Snag" }).click();
+    await page.getByRole("link",{ name: "Snag home" }).click();
     await page.waitForURL(base + "/");
     assert.equal(await component("Verdict").count(),0);
   }
