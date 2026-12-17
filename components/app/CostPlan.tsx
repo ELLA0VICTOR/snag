@@ -1,0 +1,28 @@
+"use client";
+import { usd } from "../../lib/presentation";
+import { Button } from "../ui/Button";
+import { Icon } from "../ui/Icons";
+import { Skeleton } from "../ui/Skeleton";
+import { Card } from "./Card";
+import { useOpenState } from "./state";
+
+export function CostPlan() {
+  const { candidates, approved, busy, loadEvidence, cancel } = useOpenState();
+  if (!candidates) return <Skeleton/>;
+  const { products, plan } = candidates;
+  return <Card name="CostPlan" title="Before I start">
+    <h3 className="text-[22px] leading-tight font-medium tracking-tight">I’ll read the bad reviews of {products.length === 1 ? "this product" : "the top " + products.length + " matches"}.</h3>
+    <p className="mt-1.5 text-[15px] text-body">Only critical Amazon reviews. I’ll count how often each problem comes up.</p>
+    <dl className="my-5 grid grid-cols-3 gap-px overflow-hidden rounded-card border border-hairline bg-hairline">
+      {[[products.length, "Products"],[plan.expectedResults,"Bad reviews"],[usd(plan.estimatedCostUsd,3),"Estimated cost"]].map(([value,label]) =>
+        <div className="bg-surface px-2 py-4 sm:px-[18px]" key={label}><dd className="text-xl leading-tight tracking-tight sm:text-[30px]">{value}</dd><dt className="mt-1 text-[12px] text-body sm:text-[13px]">{label}</dt></div>)}
+    </dl>
+    <div className="flex flex-wrap items-center gap-2.5">
+      {approved ? <span className="inline-flex items-center gap-2 text-sm text-lime"><Icon name="check"/>Approved, reading now</span> : <>
+        <Button disabled={busy} onClick={() => loadEvidence()} arrow>Read the reviews</Button><Button tone="dark" onClick={cancel}>Cancel</Button>
+      </>}
+      <span className="flex items-center gap-1.5 text-[13px] text-body sm:ml-auto"><Icon name="shield" className="size-3.5 text-lime"/>Snag refuses any search over $0.50</span>
+    </div>
+    <p className="mt-3 font-mono text-[11px] text-body">{plan.label} · {usd(plan.pricePerResult,4)} per review{plan.cached && " · $0.0000 new spend"}</p>
+  </Card>;
+}

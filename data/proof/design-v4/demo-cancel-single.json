@@ -1,0 +1,16 @@
+{
+  "watchDemo": true,
+  "cancel": true,
+  "singleAsin": "B0FZF445YL",
+  "calls": [
+    {
+      "type": "done",
+      "usage": {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.word { color: var(--color-unlit); transition: color 480ms var(--ease-snag) var(--reveal-pause); }
+.word[data-lit="true"] { color: var(--color-ink); }
+.word[data-lit="true"][data-tone="coral"] { color: var(--color-coral); }
+.word[data-lit="true"][data-tone="lime"] { color: var(--color-lime); }
+@media (prefers-reduced-motion: reduce) {
+  .word { color: var(--color-ink); }
+  .word[data-tone="coral"] { color: var(--color-coral); }
+  .word[data-tone="lime"] { color: var(--color-lime); }
+}

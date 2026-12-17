@@ -140,10 +140,11 @@ export class GeminiLabeler {
     return this.model;
   }
 
-  async compose<T>(system: string, input: unknown, schema: z.ZodType<T>, signal: AbortSignal, onRetry: () => void) {
+  async compose<T>(system: string, input: unknown, schema: z.ZodType<T>, signal: AbortSignal, onRetry: () => void, only?: "flash" | "lite") {
     await this.selectModel(signal);
     const usage = { calls: 0, http429: 0, http503: 0, model: "" };
-    for (const model of [this.model, this.fallback].filter(Boolean)) {
+    const models = only === "flash" ? [this.model] : only === "lite" ? [this.fallback] : [this.model, this.fallback];
+    for (const model of models.filter(Boolean)) {
       const layout = await this.attempt(model, () => {
         usage.calls++;
         return this.json(model, system, input, schema, undefined, signal);

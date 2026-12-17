@@ -1,0 +1,63 @@
+@property --lift {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+.stage {
+  height: clamp(560px, 52vw, 800px);
+  perspective: 2200px;
+  perspective-origin: 50% 25%;
+  display: grid;
+  place-items: center;
+  touch-action: pan-y;
+}
+.world {
+  --plan: min(43vw, 580px);
+  --depth: 30px;
+  width: var(--plan);
+  aspect-ratio: 1;
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--tilt, 54deg)) rotateZ(var(--turn, -45deg));
+}
+.plate, .grid, .plateLine { position: absolute; inset: 0; transform-style: preserve-3d; }
+.plateLine {
+  border: 1px solid color-mix(in srgb, var(--color-edge) calc(85% - var(--layer) * 4%), transparent);
+  border-radius: 22px;
+  transform: translateZ(calc(-1 * var(--plate-gap, 5px) * var(--layer)));
+}
+.plateLine:first-child { background: var(--color-plate); }
+.grid { inset: 5%; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); gap: 4%; }
+.tile {
+  --edge: color-mix(in srgb, var(--color-ink) 26%, transparent);
+  --layer-line: color-mix(in srgb, var(--color-ink) 13%, transparent);
+  --height: calc(var(--depth) + var(--lift) + var(--entry-lift, 0px));
+  position: relative;
+  border-radius: var(--radius-cell);
+  transform-style: preserve-3d;
+  transform: translateZ(var(--height));
+  transition: --lift 440ms var(--ease-snag);
+}
+.layer, .face { position: absolute; inset: 0; border-radius: inherit; }
+.layer { transform: translateZ(calc(var(--height) * var(--part) * -1)); border: 1px solid var(--layer-line); pointer-events: none; }
+.face { display: grid; place-items: center; background: var(--color-surface); border: 1px solid var(--edge); transition: transform 150ms, background 150ms, box-shadow 150ms; }
+.tile:hover, .tile:focus-visible { --lift: 16px; --edge: color-mix(in srgb, var(--color-ink) 60%, transparent); --layer-line: var(--color-edge); }
+.tile:active .face { transform: scale(.98); }
+.tile[data-pref="dealbreaker"] { --lift: 40px; --edge: var(--color-coral); --layer-line: color-mix(in srgb, var(--color-coral) 42%, transparent); }
+.tile[data-pref="dealbreaker"] .face { background: var(--color-coral-face); box-shadow: 0 0 34px -6px color-mix(in srgb, var(--color-coral) 45%, transparent); }
+.tile[data-pref="dontcare"] { --lift: -24px; --edge: var(--color-line); --layer-line: var(--color-hairline); }
+.tile[data-pref="dontcare"] .face { color: var(--color-body); opacity: .58; }
+.tile[data-core] { --lift: 8px; --edge: color-mix(in srgb, var(--color-lime) 65%, transparent); --layer-line: var(--color-lime-ink); }
+.caption { transform: rotateZ(calc(-1 * var(--turn, -45deg))) rotateX(calc(-.65 * var(--tilt, 54deg))); }
+@media (max-width: 860px) { .world { --plan: min(65vw, 530px); } }
+@media (max-width: 640px) {
+  .stage { height: 440px; }
+  .world { --plan: min(64vw, 300px); --depth: 21px; }
+  .tile[data-pref="dealbreaker"] { --lift: 21px; }
+  .tile[data-pref="dontcare"] { --lift: -15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world, .caption { transform: none; }
+  .tile { --height: calc(var(--depth) + var(--lift)); }
+  .plateLine { transform: translateZ(calc(-5px * var(--layer))); }
+}

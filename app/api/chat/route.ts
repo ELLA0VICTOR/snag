@@ -1,7 +1,8 @@
 ﻿import { z } from "zod";
 import { demoBoard, demoEvidence, demoResponse } from "../../../lib/demo";
 import { GeminiLabeler } from "../../../lib/label";
-import { demoSid, type DemoSession } from "../../../lib/store";
+import { demoSid, loadDemoSession, type DemoSession } from "../../../lib/store";
+import { composeV4 } from "../../../lib/compose-v4";
 import { createLiveSession, readLiveSession, SessionError } from "../../../lib/live";
 import { sessionError } from "../../../lib/session-api";
 import { situationFixture } from "../../../lib/fixtures";
@@ -9,7 +10,8 @@ import { compositionPrompt, layoutSchema, openUIProgram, type CompositionEvent }
 
 const chatInput = z.object({
   sid: z.string().optional(),
-  view: z.enum(["candidates", "board"]).optional(),
+  view: z.enum(["candidates", "board", "followup"]).optional(),
+  design: z.literal(4).optional(),
   fixture: z.enum(["clear", "close", "thin", "all_blocked", "single"]).optional(),
   messages: z.array(z.object({
     role: z.enum(["user", "assistant", "system"]),
@@ -65,9 +67,24 @@ export async function POST(request: Request) {
   const body = chatInput.safeParse(await request.json().catch(() => null));
   const question = body.success && body.data.messages.findLast(message => message.role === "user")?.content.trim();
   if (!body.success || !question) return Response.json({ error: "An input message is required." }, { status: 400 });
-  const { sid, view, fixture } = body.data;
+  const { sid, view, fixture, design } = body.data;
   const showBoard = view === "board" || (view === undefined && Boolean(sid));
   try {
+    if (design === 4) {
+      const phase = view ?? "candidates";
+      if (!process.env.GEMINI_API_KEY) throw new SessionError("The layout service is unavailable. Try again.", 503);
+      if (sid === demoSid || (!sid && process.env.DEMO_MODE === "1")) {
+        return composeV4(request, await loadDemoSession(), phase, question, true);
+      }
+      const recordedFixture = sid && await situationFixture(sid, true);
+      if (recordedFixture) return composeV4(request, recordedFixture, phase, question, true);
+      if (!sid && phase !== "candidates") throw new SessionError("Open a comparison first.", 400);
+      if (!sid && process.env.SNAG_SAVED_ONLY === "1") throw new SessionError("This run uses saved review sessions only.", 409);
+      const data = sid ? await readLiveSession(sid) : await createLiveSession(question);
+      if (!data) throw new SessionError("Session not found.", 404);
+      if (phase !== "candidates" && data.stage !== "ready") throw new SessionError("Evidence is still being prepared.", 409);
+      return composeV4(request, data, phase, question, false);
+    }
     const sampled = await situationFixture(sid ?? (fixture ? "fixture-" + fixture : ""));
     if (sampled) {
       if (sampled.sid === "fixture-single" && !sid && !question.includes(sampled.products[0].asin)) {

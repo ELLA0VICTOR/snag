@@ -1,0 +1,74 @@
+{
+  "keyboardTile": true,
+  "slashFocus": true,
+  "escapeClosed": true,
+  "reducedMotionInstant": true,
+  "localToggleRequests": 0,
+  "sharedOrderRestored": true,
+  "revealSamples": {
+    "offscreen": 0.001,
+    "samples": [
+      {
+        "ms": 0,
+        "opacity": 0.001
+      },
+      {
+        "ms": 95,
+        "opacity": 0.001
+      },
+      {
+        "ms": 399,
+        "opacity": 0.637065
+      },
+      {
+        "ms": 1356,
+        "opacity": 1
+      }
+    ]
+  },
+  "placeholderLoop": true,
+  "typedInputPreserved": true,
+  "boardRipple": {
+    "earlyBoard": {
+      "tilt": "20.15445deg",
+      "lifts": [
+        15.59001,
+        8.75435,
+        0,
+        8.75435,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "lateBoard": {
+      "tilt": "50.47138deg",
+      "lifts": [
+        0,
+        0,
+        0,
+        0,
+        5.6407,
+        0,
+        5.6407,
+        11.937
+      ]
+    },
+    "settledBoard": {
+      "tilt": "54deg",
+      "lifts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "actualFlashStatus": "429",
+  "layoutParity": "browser replay of the identical allowed Lang with both model identifiers"
+}

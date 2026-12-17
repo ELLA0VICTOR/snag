@@ -1,0 +1,23 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "landingNetwork": 0,
+    "chatDuringToggle": 0,
+    "fits": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "landingNetwork": 0,
+    "chatDuringToggle": 0,
+    "fits": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "landingNetwork": 0,
+    "chatDuringToggle": 0,
+    "fits": true
+  }
+]

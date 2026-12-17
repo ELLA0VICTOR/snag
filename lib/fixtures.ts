@@ -1,9 +1,9 @@
 import { loadDemoSession } from "./store";
 
 const fixtures = ["clear", "close", "thin", "all_blocked", "single"];
-export async function situationFixture(sid: string) {
+export async function situationFixture(sid: string, addressPreview = false) {
   const situation = sid.replace(/^fixture-/, "");
-  if (process.env.SNAG_FIXTURES !== "1" || sid === situation || !fixtures.includes(situation)) return;
+  if ((!addressPreview && process.env.SNAG_FIXTURES !== "1") || sid === situation || !fixtures.includes(situation)) return;
   const source = await loadDemoSession();
   const products = source.products.filter(product => situation === "single" ? product.asin === "B0C33CHG99"
     : situation === "close" ? product.asin !== "B0C33CHG99" : true).map(product => {

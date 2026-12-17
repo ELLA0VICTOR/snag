@@ -1,10 +1,11 @@
 import { createParser } from "@openuidev/react-lang";
 import { afterEach, expect, it, vi } from "vitest";
 import { POST as chat } from "../app/api/chat/route";
-import { snagLibrary } from "../components/snag-library";
+import { v4Library } from "../components/openui/registry";
 import { demoBoard } from "../lib/demo";
 import { loadDemoSession } from "../lib/store";
-import { layoutSchema, openUIProgram } from "../lib/ui-composition";
+import { layoutSchema } from "../lib/ui-composition";
+import { programsFor } from "../lib/openui-v4";
 
 vi.mock("node:timers/promises", () => ({ setTimeout: vi.fn(async () => {}) }));
 
@@ -47,13 +48,13 @@ it.each([true, false])("backs off on 429 and 503 and resolves the layout attempt
   expect(events.some(event => event.type === "delta")).toBe(fallbackWorks);
 });
 
-it("compiles the recorded ASINs and preferences into OpenUI programs the renderer can parse", async () => {
+it("parses each v4 screen and its recorded ASIN and theme options with the OpenUI registry", async () => {
   const board = demoBoard(await loadDemoSession());
-  for (const showBoard of [false, true]) {
-    const sections = layoutSchema(showBoard).parse({ sections: showBoard
-      ? ["VerdictCard", "RankedProducts", "FailureList", "ReceiptsPanel"] : ["CandidateCards", "CostPlan"] }).sections;
-    const result = createParser(snagLibrary.toJSONSchema(), "Stack").parse(openUIProgram(sections, board, showBoard).join("\n") + "\n");
-    expect(result.root?.type).toBe("element");
-    expect(result.meta.errors).toEqual([]);
+  for (const view of ["candidates", "board", "followup"] as const) {
+    for (const program of programsFor(view, board)) {
+      const result = createParser(v4Library.toJSONSchema(), "Workspace").parse(program + "\n");
+      expect(result.root?.type).toBe("element");
+      expect(result.meta.errors).toEqual([]);
+    }
   }
 });

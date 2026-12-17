@@ -1,0 +1,1 @@
+export function Hairline({ className = "" }: { className?: string }) { return <hr className={"border-0 border-t border-hairline " + className} />; }
