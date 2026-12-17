@@ -1,0 +1,10 @@
+.env*
+!.env.example
+node_modules/
+.next/
+*.tsbuildinfo
+data/monid-cache/
+data/spend.json
+data/spend.lock
+data/proof/gemini-cache/
+data/sessions/live-*
