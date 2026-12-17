@@ -1,0 +1,68 @@
+{
+  "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+  "situation": "close",
+  "counts": {
+    "B09FT58QQP": {
+      "critical": 50,
+      "labeled": 50
+    },
+    "B0F53L8J78": {
+      "critical": 50,
+      "labeled": 50
+    },
+    "B0FHWLZLCV": {
+      "critical": 50,
+      "labeled": 50
+    }
+  },
+  "before": [
+    "B0FHWLZLCV",
+    "B0F53L8J78",
+    "B09FT58QQP"
+  ],
+  "after": [
+    "B09FT58QQP",
+    "B0FHWLZLCV",
+    "B0F53L8J78"
+  ],
+  "preference": "Charging Failures",
+  "topBefore": "Buy Wireless Earbuds",
+  "topAfter": "Buy TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones",
+  "gemini": {
+    "labeledByModel": {
+      "gemini-3.5-flash-lite": 150
+    },
+    "labeling429": 80,
+    "labeling503": 1,
+    "unlabeled": 0,
+    "http429": 100,
+    "http503": 1,
+    "compositionCalls": 24,
+    "compositions": [
+      {
+        "calls": 6,
+        "http429": 5,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "calls": 6,
+        "http429": 5,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "calls": 6,
+        "http429": 5,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "calls": 6,
+        "http429": 5,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  }
+}

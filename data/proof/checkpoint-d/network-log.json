@@ -1,0 +1,3122 @@
+{
+  "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+  "query": "Best budget wireless earbuds",
+  "requests": [
+    {
+      "phase": "candidates",
+      "method": "POST",
+      "path": "/api/chat"
+    },
+    {
+      "phase": "candidates",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/candidates"
+    },
+    {
+      "phase": "evidence",
+      "method": "POST",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/evidence"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "evidence",
+      "method": "POST",
+      "path": "/api/chat"
+    }
+  ],
+  "models": [
+    {
+      "calls": 6,
+      "http429": 5,
+      "http503": 0,
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "calls": 6,
+      "http429": 5,
+      "http503": 0,
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "progress": [
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "fetching",
+      "costUsd": 0.015,
+      "reviewsRead": {
+        "B09FT58QQP": 0,
+        "B0F53L8J78": 0,
+        "B0FHWLZLCV": 0
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "fetching",
+      "costUsd": 0.015,
+      "activeRun": {
+        "asin": "B09FT58QQP",
+        "runId": null,
+        "status": "STARTING",
+        "resultCount": 0
+      },
+      "reviewsRead": {
+        "B09FT58QQP": 0,
+        "B0F53L8J78": 0,
+        "B0FHWLZLCV": 0
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "fetching",
+      "costUsd": 0.015,
+      "activeRun": {
+        "asin": "B09FT58QQP",
+        "runId": "01MA2TYH6V22CQS5SEV9WA9A05",
+        "status": "RUNNING",
+        "resultCount": 0
+      },
+      "reviewsRead": {
+        "B09FT58QQP": 0,
+        "B0F53L8J78": 0,
+        "B0FHWLZLCV": 0
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "fetching",
+      "costUsd": 0.06,
+      "activeRun": {
+        "asin": "B0F53L8J78",
+        "runId": null,
+        "status": "STARTING",
+        "resultCount": 0
+      },
+      "reviewsRead": {
+        "B09FT58QQP": 50,
+        "B0F53L8J78": 0,
+        "B0FHWLZLCV": 0
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "fetching",
+      "costUsd": 0.06,
+      "activeRun": {
+        "asin": "B0F53L8J78",
+        "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E",
+        "status": "RUNNING",
+        "resultCount": 0
+      },
+      "reviewsRead": {
+        "B09FT58QQP": 50,
+        "B0F53L8J78": 0,
+        "B0FHWLZLCV": 0
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "fetching",
+      "costUsd": 0.105,
+      "activeRun": {
+        "asin": "B0FHWLZLCV",
+        "runId": null,
+        "status": "STARTING",
+        "resultCount": 0
+      },
+      "reviewsRead": {
+        "B09FT58QQP": 50,
+        "B0F53L8J78": 50,
+        "B0FHWLZLCV": 0
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "fetching",
+      "costUsd": 0.105,
+      "activeRun": {
+        "asin": "B0FHWLZLCV",
+        "runId": "01MA2V0FKBKBA4HXFE508G7DP5",
+        "status": "RUNNING",
+        "resultCount": 0
+      },
+      "reviewsRead": {
+        "B09FT58QQP": 50,
+        "B0F53L8J78": 50,
+        "B0FHWLZLCV": 0
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "labeling",
+      "costUsd": 0.15,
+      "reviewsRead": {
+        "B09FT58QQP": 50,
+        "B0F53L8J78": 50,
+        "B0FHWLZLCV": 50
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ]
+    },
+    {
+      "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+      "stage": "ready",
+      "costUsd": 0.15,
+      "reviewsRead": {
+        "B09FT58QQP": 50,
+        "B0F53L8J78": 50,
+        "B0FHWLZLCV": 50
+      },
+      "products": [
+        {
+          "asin": "B09FT58QQP",
+          "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones"
+        },
+        {
+          "asin": "B0F53L8J78",
+          "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones"
+        },
+        {
+          "asin": "B0FHWLZLCV",
+          "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold"
+        }
+      ],
+      "gemini": {
+        "model": "gemini-3.8-flash",
+        "fallback": "gemini-3.5-flash-lite",
+        "modelsListed": [
+          "gemini-2.5-flash-preview-tts",
+          "gemini-2.5-pro-preview-tts",
+          "gemma-4-26b-a4b-it",
+          "gemma-4-31b-it",
+          "gemini-flash-latest",
+          "gemini-flash-lite-latest",
+          "gemini-pro-latest",
+          "gemini-2.5-pro",
+          "gemini-2.5-flash",
+          "gemini-2.5-flash-lite",
+          "gemini-2.5-flash-image",
+          "gemini-3-flash-preview",
+          "gemini-3.1-pro-preview",
+          "gemini-3.1-pro-preview-customtools",
+          "gemini-3.1-flash-lite-preview",
+          "gemini-3.1-flash-lite",
+          "gemini-3-pro-image-preview",
+          "gemini-3-pro-image",
+          "nano-banana-pro-preview",
+          "gemini-3.1-flash-image-preview",
+          "gemini-3.1-flash-image",
+          "gemini-3.1-flash-lite-image",
+          "gemini-nano-banana-2.1",
+          "gemini-nano-banana-3",
+          "gemini-3.5-flash",
+          "gemini-3.5-flash-lite",
+          "gemini-omni-flash-preview",
+          "gemini-omni-1.1-flash",
+          "gemini-omni-1.2-flash",
+          "gemini-3.5-transcribe",
+          "gemini-3.6-flash",
+          "gemini-3.7-flash",
+          "gemini-3.8-flash",
+          "gemini-4-argon",
+          "gemini-4-carbon",
+          "gemini-4-hydrogen",
+          "gemini-4-neon",
+          "lyria-3-clip-preview",
+          "lyria-3-pro-preview",
+          "lyria-3.5",
+          "lyria-4",
+          "gemini-3.1-flash-tts-preview",
+          "gemini-3.8-flash-tts",
+          "gemini-3.8-flash-lite-tts",
+          "gemini-robotics-er-2-preview",
+          "gemini-2.5-computer-use-preview-10-2025",
+          "gemini-transcribe-1",
+          "antigravity-preview-05-2026",
+          "antigravity-preview-09-2026",
+          "antigravity-preview-latest",
+          "deep-research-max-preview-04-2026",
+          "deep-research-preview-04-2026",
+          "gemini-embedding-001",
+          "gemini-embedding-2-preview",
+          "gemini-embedding-2",
+          "aqa",
+          "gemini-3.5-transcribe-live",
+          "gemini-2.5-flash-native-audio-latest",
+          "gemini-2.5-flash-native-audio-preview-09-2025",
+          "gemini-2.5-flash-native-audio-preview-12-2025",
+          "gemini-3.1-flash-live-preview",
+          "gemini-3.8-live",
+          "gemini-3.8-live-extended-thinking",
+          "gemini-4-live",
+          "gemini-live-1",
+          "gemini-live-duplex-1",
+          "genie-4",
+          "gemini-robotics-er-2-streaming-preview",
+          "gemini-3.5-live-translate-preview",
+          "gemini-4-live-translate",
+          "gemini-transcribe-live-1",
+          "gemini-decision-1",
+          "gemini-decision-2"
+        ],
+        "http503": 1,
+        "http429": 80,
+        "invalidResponses": 0,
+        "connectionFailures": 0,
+        "recovered503": 1,
+        "recovered429": 75,
+        "labeledByModel": {
+          "gemini-3.5-flash-lite": 150
+        },
+        "failedBatches": [],
+        "batches": [
+          {
+            "reviewIds": [
+              "B09FT58QQP/R3JMCSQMXQB2XJ",
+              "B09FT58QQP/RT6RBETOLRALN",
+              "B09FT58QQP/RC6Y8WWSUAUBS",
+              "B09FT58QQP/R2YOL8K87F4DSI",
+              "B09FT58QQP/R394A1S0Q3Q3GS",
+              "B09FT58QQP/R35Q8HJU1RSSR9",
+              "B09FT58QQP/R2SANWTGG70CO3",
+              "B09FT58QQP/R176NWP0H5H6ZC",
+              "B09FT58QQP/R1MZFIRT66GRMI",
+              "B09FT58QQP/R1DY2H2STOTNDS"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B09FT58QQP/R3V5R9NJ8W2NJ5",
+              "B09FT58QQP/R34T9AJNXQEFNT",
+              "B09FT58QQP/R8ULSZA27ODOS",
+              "B09FT58QQP/R38CGJCSLOYZ57",
+              "B09FT58QQP/R1OCJO8QNYDWNE",
+              "B09FT58QQP/R14PVVFTG5YG3L",
+              "B09FT58QQP/RO0XIMF729Y16",
+              "B09FT58QQP/RH79P5ZXVHEMU",
+              "B09FT58QQP/R1Z232F7OZS27G",
+              "B09FT58QQP/R3VB5GI96OE543"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B09FT58QQP/R3BTVYNNPL4Y6S",
+              "B09FT58QQP/R2NQ1PONVVU0WX",
+              "B09FT58QQP/R1JBSAR6I3PNET",
+              "B09FT58QQP/R1OYZ53E43BAUK",
+              "B09FT58QQP/R21D9V1ONARNP6",
+              "B09FT58QQP/RPLHNJ0H5CPSL",
+              "B09FT58QQP/R13E23U9G2ANFR",
+              "B09FT58QQP/R3LYI3IXB6UIJB",
+              "B09FT58QQP/R24637KYAQT59W",
+              "B09FT58QQP/R2O58Z6MGKHO05"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.5-flash-lite",
+                "status": 503
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B09FT58QQP/R2I8APJU0IUUNL",
+              "B09FT58QQP/RCM0IMHCSETN",
+              "B09FT58QQP/RMN3H9VKTLICK",
+              "B09FT58QQP/R2030XLFAQ34OH",
+              "B09FT58QQP/R25DTMD1YJ3ZCK",
+              "B09FT58QQP/R88ACB5S9L0EI",
+              "B09FT58QQP/ROR2H8DFPTHD7",
+              "B09FT58QQP/R1OJS264Y2DGHA",
+              "B09FT58QQP/RQHBVBF2V1FV7",
+              "B09FT58QQP/R1VQ119U491XIQ"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B09FT58QQP/R2NXFUVQXQX3RL",
+              "B09FT58QQP/R2HZUUKU9R41HT",
+              "B09FT58QQP/RYR7XWNYZM6B7",
+              "B09FT58QQP/RIZQ6F3H805GS",
+              "B09FT58QQP/R1EOINUO8FHUYE",
+              "B09FT58QQP/R39J2D2IPW9AZ7",
+              "B09FT58QQP/R1OYAN56YNGX00",
+              "B09FT58QQP/R2KEXLHP4OSZOE",
+              "B09FT58QQP/R38CU9RYANFDYM",
+              "B09FT58QQP/R2CDRB23MQ42FA"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0F53L8J78/R2R1TM9TB7HZ76",
+              "B0F53L8J78/R211MZ3X87GEN4",
+              "B0F53L8J78/R26EYX3NP1LJ9E",
+              "B0F53L8J78/R27JM11DIZRJ4S",
+              "B0F53L8J78/RLO6YCOJY9N04",
+              "B0F53L8J78/R3W1CTBFX023D6",
+              "B0F53L8J78/RTG6SJLHT3VTN",
+              "B0F53L8J78/R13TQPKATH1KOU",
+              "B0F53L8J78/R2YAL73Y906F6J",
+              "B0F53L8J78/RC6Y1H3DBKNO1"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0F53L8J78/RWLD2IYZOMA3V",
+              "B0F53L8J78/R39W8N55S60N5H",
+              "B0F53L8J78/R1CAWIUD9QG38X",
+              "B0F53L8J78/R2O3JTIHNX3IVU",
+              "B0F53L8J78/R2HV7ZACI83OJH",
+              "B0F53L8J78/R3CIXLB3JX5R7U",
+              "B0F53L8J78/RRIP1GFV9MCGT",
+              "B0F53L8J78/RVO7FCHW68JV6",
+              "B0F53L8J78/R2P4W19I5KZP1E",
+              "B0F53L8J78/R2AW7CU7OPF8JZ"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0F53L8J78/R1VB646MGIM6T",
+              "B0F53L8J78/R3DIANRQ2U23XB",
+              "B0F53L8J78/R1XV5P295RFOO5",
+              "B0F53L8J78/R2OFRO7C2N5CYQ",
+              "B0F53L8J78/R2GDD6C8D1BYWZ",
+              "B0F53L8J78/RCF3GOA31LVGU",
+              "B0F53L8J78/R2JQGBDQD25E3B",
+              "B0F53L8J78/RV4R7ZNIPADA4",
+              "B0F53L8J78/R1BGNXX2N8TOT5",
+              "B0F53L8J78/R2GFG1U4RZTLV2"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0F53L8J78/R1OU6MD9NUE6VQ",
+              "B0F53L8J78/R1OJOCOFRY3VW7",
+              "B0F53L8J78/R3IVPV7O9N9LUA",
+              "B0F53L8J78/R189UZUWCS53UR",
+              "B0F53L8J78/RCQO3ZVVROXFJ",
+              "B0F53L8J78/R37R23JZQXZCAR",
+              "B0F53L8J78/R3KXAHNKBOP973",
+              "B0F53L8J78/R1A4KAYR7JIC7L",
+              "B0F53L8J78/R2AJG7NMT59WC0",
+              "B0F53L8J78/R26DKMJW4A5MX1"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0F53L8J78/R2JCRD6ROE6D1O",
+              "B0F53L8J78/RX2196UL3V9GT",
+              "B0F53L8J78/REKUGKJHOE6UJ",
+              "B0F53L8J78/R3FYXCUK4O0LZR",
+              "B0F53L8J78/R11KF54LAZ2OY5",
+              "B0F53L8J78/R1RXM67XXS8SJD",
+              "B0F53L8J78/R2MX6KMBK160V3",
+              "B0F53L8J78/R25OVZ2JPGCJIX",
+              "B0F53L8J78/RK9N4PDCCMBE9",
+              "B0F53L8J78/R1SQCVZ4CTK8PX"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0FHWLZLCV/R2X3NN1YG15HIR",
+              "B0FHWLZLCV/R67CPU2X1TJII",
+              "B0FHWLZLCV/RTTIEWLSLLN44",
+              "B0FHWLZLCV/ROIFDEW47IQWV",
+              "B0FHWLZLCV/R1RJJ6D2ZI0OQP",
+              "B0FHWLZLCV/R1RUREZKVTV9ZM",
+              "B0FHWLZLCV/R2WVBD48BTOEFN",
+              "B0FHWLZLCV/R2F11URO3U7EHQ",
+              "B0FHWLZLCV/R3JTL9VMLTWRAI",
+              "B0FHWLZLCV/R2WPMEZAYG6HAI"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0FHWLZLCV/R13B3XBJT2I8B",
+              "B0FHWLZLCV/RBWCX8MVVOJMX",
+              "B0FHWLZLCV/R2B4S7NLF4HONU",
+              "B0FHWLZLCV/R38II7Z6OZ82BH",
+              "B0FHWLZLCV/R1ZNTAH2B1KHS",
+              "B0FHWLZLCV/R3IPO0B5EYB8UY",
+              "B0FHWLZLCV/R2D2GAX98LOPOD",
+              "B0FHWLZLCV/R20RNQZ7YNJGXE",
+              "B0FHWLZLCV/R1LH50QHTQN7B9",
+              "B0FHWLZLCV/R3934MCTH6G5I8"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0FHWLZLCV/R334US3MW0PYVZ",
+              "B0FHWLZLCV/R3N5TOI13HAOIE",
+              "B0FHWLZLCV/RKKB5NSIB2OGP",
+              "B0FHWLZLCV/R1413OOEJJWE7D",
+              "B0FHWLZLCV/R15KWO866XBZJG",
+              "B0FHWLZLCV/RFZLSHP8EWE5K",
+              "B0FHWLZLCV/R1G1K7MLZYLSFZ",
+              "B0FHWLZLCV/RKRCY0CYCM42F",
+              "B0FHWLZLCV/R351CE729VNO7H",
+              "B0FHWLZLCV/R2KAMH68XD581K"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0FHWLZLCV/R140LSHVBK4QW",
+              "B0FHWLZLCV/R1QZWHD5D52L3R",
+              "B0FHWLZLCV/R33OARUOSBODI5",
+              "B0FHWLZLCV/R1MN84XTW0PTB2",
+              "B0FHWLZLCV/R2OSQY8KYJAJMQ",
+              "B0FHWLZLCV/R1CQZWRKRS2GT2",
+              "B0FHWLZLCV/R2QE2DCIOH5UVH",
+              "B0FHWLZLCV/RKK1U717UL1TH",
+              "B0FHWLZLCV/R1F9AEGTGCK0SR",
+              "B0FHWLZLCV/R119JPKWWNBQWC"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          },
+          {
+            "reviewIds": [
+              "B0FHWLZLCV/R2Y0W8WXK4POIZ",
+              "B0FHWLZLCV/R3P32DSDADKVL1",
+              "B0FHWLZLCV/R3UC9R52AZ7WM5",
+              "B0FHWLZLCV/R35B675WDQ3GU6",
+              "B0FHWLZLCV/R1QBXC9BYVENUV",
+              "B0FHWLZLCV/R3O0QGBSYZ2ZI",
+              "B0FHWLZLCV/R21PWQ31ASQHTY",
+              "B0FHWLZLCV/RG4SJTSV0FQAZ",
+              "B0FHWLZLCV/R312Z4Q8YTI0BF",
+              "B0FHWLZLCV/R2CMLNXPUMZBNO"
+            ],
+            "failures": [
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              },
+              {
+                "model": "gemini-3.8-flash",
+                "status": 429
+              }
+            ],
+            "model": "gemini-3.5-flash-lite",
+            "status": "labeled"
+          }
+        ]
+      }
+    }
+  ],
+  "chatRequestsDuringToggle": 0,
+  "toggleVerified": false,
+  "renderNote": "The initial browser waited for the live board after composition and timed out. The same billed session was reopened for browser rendering and offline verification."
+}

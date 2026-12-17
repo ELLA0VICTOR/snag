@@ -1,0 +1,42 @@
+{
+  "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+  "balanceBeforeUsd": 0.808081,
+  "balanceAfterUsd": 0.658081,
+  "thisSessionUsd": 0.15,
+  "totalUsd": 0.341919,
+  "capUsd": 0.5,
+  "receipts": [
+    {
+      "label": "SerpApi",
+      "runId": "01MA2TVKQCYN4JGBK4VGF2Q93F",
+      "resultCount": 1,
+      "priceAmount": 0.015,
+      "actualCostUsd": 0.015,
+      "source": "cost.value"
+    },
+    {
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05",
+      "resultCount": 50,
+      "priceAmount": 0.0009,
+      "actualCostUsd": 0.045,
+      "source": "cost.value"
+    },
+    {
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E",
+      "resultCount": 50,
+      "priceAmount": 0.0009,
+      "actualCostUsd": 0.045,
+      "source": "cost.value"
+    },
+    {
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5",
+      "resultCount": 50,
+      "priceAmount": 0.0009,
+      "actualCostUsd": 0.045,
+      "source": "cost.value"
+    }
+  ]
+}

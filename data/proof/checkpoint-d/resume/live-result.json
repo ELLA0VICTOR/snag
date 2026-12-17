@@ -1,0 +1,32 @@
+{
+  "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+  "query": "Best budget wireless earbuds",
+  "situation": "close",
+  "before": [
+    "B0FHWLZLCV",
+    "B0F53L8J78",
+    "B09FT58QQP"
+  ],
+  "after": [
+    "B0FHWLZLCV",
+    "B0F53L8J78",
+    "B09FT58QQP"
+  ],
+  "preference": "Pairing and Sync Issues preference",
+  "topBefore": "Buy Wireless Earbuds",
+  "topAfter": "Buy Wireless Earbuds",
+  "models": [
+    {
+      "calls": 6,
+      "http429": 5,
+      "http503": 0,
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "calls": 6,
+      "http429": 5,
+      "http503": 0,
+      "model": "gemini-3.5-flash-lite"
+    }
+  ]
+}

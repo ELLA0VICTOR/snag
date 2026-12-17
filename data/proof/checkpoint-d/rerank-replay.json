@@ -1,0 +1,69 @@
+{
+  "sid": "live-67738fac-f818-4fea-ab6d-bfcf5ca91e85",
+  "source": "saved live session, replayed layouts, no model calls",
+  "preference": "Charging Failures",
+  "before": [
+    "B0FHWLZLCV",
+    "B0F53L8J78",
+    "B09FT58QQP"
+  ],
+  "after": [
+    "B09FT58QQP",
+    "B0FHWLZLCV",
+    "B0F53L8J78"
+  ],
+  "topBefore": "Buy Wireless Earbuds",
+  "topAfter": "Buy TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones",
+  "radios": [
+    {
+      "name": "Don’t care",
+      "order": [
+        "B0FHWLZLCV",
+        "B0F53L8J78",
+        "B09FT58QQP"
+      ]
+    },
+    {
+      "name": "Annoying",
+      "order": [
+        "B0FHWLZLCV",
+        "B0F53L8J78",
+        "B09FT58QQP"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "phase": "open saved live session",
+      "method": "POST",
+      "path": "/api/chat"
+    },
+    {
+      "phase": "open saved live session",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/candidates"
+    },
+    {
+      "phase": "open saved live session",
+      "method": "POST",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/evidence"
+    },
+    {
+      "phase": "open saved live session",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/progress"
+    },
+    {
+      "phase": "open saved live session",
+      "method": "POST",
+      "path": "/api/chat"
+    },
+    {
+      "phase": "open saved live session",
+      "method": "GET",
+      "path": "/api/session/live-67738fac-f818-4fea-ab6d-bfcf5ca91e85/board"
+    }
+  ],
+  "requestsDuringToggles": 0,
+  "chatRequestsDuringToggles": 0
+}
