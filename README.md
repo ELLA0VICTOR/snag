@@ -82,7 +82,7 @@ npm run dev
 
 Open [the landing page](http://localhost:3000). To open a recorded comparison without service keys, use [the saved air-fryer board](http://localhost:3000/app?s=clear). Set **Awkward controls** to **Deal-breaker** to move Ninja ahead of Cosori, then open a rate in the problem matrix. The saved board works without a Monid or Gemini account.
 
-For the full question-to-plan flow with saved reviews, copy [`.env.example`](.env.example) to `.env.local` if the file does not already exist. Set `DEMO_MODE=1` and supply a Gemini key. Open `/app` or submit a question from the landing page. Use `DEMO_MODE=0` with both provider keys for live Amazon search and review collection.
+For the question-to-plan flow with saved reviews, copy [`.env.example`](.env.example) to `.env.local` if the file does not already exist and set `DEMO_MODE=1`. Open `/app` or submit a question from the landing page. Set `DEMO_MODE=0` with a Monid key for live shopping. Gemini is optional for both modes.
 
 ## Configuration
 
@@ -90,18 +90,22 @@ Set local configuration in `.env.local` and restart the Next.js server after cha
 
 | Setting | Use |
 | --- | --- |
-| `DEMO_MODE=1` | Uses the checked-in air-fryer session for a new question. Model-composed views still require Gemini. |
-| `DEMO_MODE=0` | Enables fresh shopping sessions with Monid and Gemini keys. The explicit recorded views remain available. |
+| `DEMO_MODE=1` | Uses the checked-in air-fryer session for a new question. |
+| `DEMO_MODE=0` | Enables fresh shopping sessions for supported categories. Recorded views remain available. |
 | `GEMINI_API_KEY` | Server-side key for OpenUI layout composition and live taxonomy creation and labeling. |
 | `MONID_API_KEY` | Server-side key for inspecting provider prices and fetching live results through Monid. The recorded demo does not require it. |
-| `SNAG_SAVED_ONLY=1` | Blocks the v4 chat route from creating a fresh live session. Useful for verification runs. |
-| `SNAG_LAYOUT_MODEL` | Optional `flash` or `lite` override for testing provider behavior. The normal order tries Flash-Lite first, then Flash. |
+| `SNAG_SAVED_ONLY=1` | Matches new live-mode questions to saved sessions without running Monid. |
+| `SNAG_LAYOUT_MODEL` | Optional `flash` or `lite` override for provider verification. Normal order is Flash-Lite, Flash, then other listed text models with a verified free tier. |
+| `MONID_START_BALANCE` | USD balance before entries in the local spend ledger. Used only when the wallet route is unsupported. |
+| `MONID_ALLOW_RESERVE=1` | Allows the live app to spend the last $0.15 of available credit. Keep off to protect that reserve. |
+| `MONID_LEAN_MODE=1` | Reads up to 20 critical reviews per product. Snag also selects this mode automatically when the amount available above reserve is below $0.25. |
+| `MONID_LEDGER_LIMIT_USD` | Optional cumulative cap for billed and reserved amounts recorded in this deployment's local ledger. |
 
 ## How Snag works
 
-1. **Find candidates.** Ask about air fryers, wireless earbuds, or robot vacuums, or paste an Amazon.com product URL. In live mode, the initial shortlist or detail lookup may have its own charge.
+1. **Find candidates.** Ask about air fryers, wireless earbuds, robot vacuums, electric toothbrushes, portable blenders, office chairs, kids tablets, or running shoes. You can also paste an Amazon.com product URL. A live shortlist or detail lookup may have its own charge.
 2. **Review the estimate.** The cost plan describes the Axesso review read. Select **Read the reviews** to approve collection. Progress reports per-product counts.
-3. **Group complaints.** The live pipeline uses Gemini to develop a taxonomy and label review batches. Axesso supplies the reviews and the product rating histograms.
+3. **Group complaints.** Axesso supplies the reviews and rating histograms. Gemini groups and labels complaints. If it is unavailable, Snag uses keyword matching and a built-in OpenUI layout and marks the screen with a brief notice. Labels and composed views are cached.
 4. **Make a choice.** Read the verdict, rank board, and problem matrix. Change priorities locally. Open an evidence cell to see original excerpts and provider receipts.
 5. **Keep exploring.** A follow-up can render **ThemeFocus**, **QuoteWall**, or **ProductDossier** over the saved session. **See what the model wrote** opens the OpenUI Lang for a model-composed screen.
 
@@ -167,7 +171,7 @@ The server owns provider credentials, review collection, validation, and billing
 
 - **Search and product detail.** Live candidate searches use SerpApi through Monid. The single-listing flow uses Litescrape. The Checkpoint D search receipt recorded **$0.015**.
 - **Review evidence.** Snag inspects **Amazon Reviews Scraper (Axesso)** before planning a live read. Checkpoint D recorded **$0.0009 per review**. At that price, 150 review results estimate to **$0.135** before search charges. A helpful-sort retry or an approved extra pass can add to the cost.
-- **Spend guard.** The server checks wallet balance and applies a **$0.50** cap against the local ledger's billed and reserved spend. It stores receipts with the run ID, result count, and billed amount. The linked [billing reconciliation](data/proof/checkpoint-d/billing-check.json) shows the recorded Checkpoint D amounts.
+- **Spend guard.** The server checks wallet balance, protects **$0.15** by default, and applies a **$0.50** cap per search. The ledger tracks billed costs and outstanding reservations. If the wallet cannot cover fresh evidence, Snag opens the closest saved category that fits the requested budget, or offers the saved categories. Receipts include the run ID, result count, and billed amount. [Checkpoint D billing reconciliation](data/proof/checkpoint-d/billing-check.json)
 - **Storage.** The portable air-fryer session is checked in. New live sessions, Monid caches, the spend ledger, and Gemini batch cache are local and git-ignored. Recent-search metadata is stored in the browser. Reopening a live session by link requires the same server to retain that session.
 - **Hosting.** Run the production build on a Node.js server with a writable, persistent `data/` directory for live evidence jobs and receipts. Live mode uses the server's provider keys and has no sign-in layer, so run it in an environment where you control access.
 

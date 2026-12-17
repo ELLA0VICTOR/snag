@@ -6,6 +6,7 @@ export type ProgressData = {
   activeRun?: { asin: string; runId: string | null; status: string; resultCount: number };
   products?: { asin: string; title: string }[];
   failedAsin?: string; elapsedMs?: number;
+  simplerLayout?: boolean;
 };
 export type SavedSearch = { sid: string; question: string; date: string; winner: string; prefs: Record<string, Pref>; dealbreakers?: string[] };
 export type Preview = { board: BoardData; candidates: CandidateData; variant: string; priority: Record<string, Pref> };

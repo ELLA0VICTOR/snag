@@ -49,7 +49,8 @@ export function ToolWorkspace({ initial }: { initial: WorkspaceInitial }) {
           newSpend: state.newSpend, fromQuestion: state.fromQuestion, cancel: state.reset, retry: state.retry ?? (() => state.collect()), setPref: state.updatePref, askFollowUp: state.followUp, loadEvidence: state.collect,
           openEvidence: (id,asin) => state.setSelection({id,asin}) }}>
           <Stream question={state.asked} program={history && !state.board ? "" : state.program} history={history}
-            pending={state.pending} retrying={state.retrying} error={state.error} retry={state.retry} raw={Boolean(raw)} inspect={() => state.setInspecting(true)}/>
+            pending={state.pending} retrying={state.retrying} error={state.error} retry={state.retry} raw={Boolean(raw)} inspect={() => state.setInspecting(true)}
+            notice={state.notice} simpler={state.simpler}/>
           <Drawer evidence={Boolean(state.selection)} onClose={() => { state.setSelection(undefined); state.setInspecting(false); }}>
             {state.selection ? <div className="h-full [&>*]:h-full"><Renderer library={v4Library} response={drawerProgram}/></div> : state.inspecting && raw
               ? <div className="space-y-4"><h2 id="drawer-title" className="pr-8 text-2xl">What the model wrote</h2>

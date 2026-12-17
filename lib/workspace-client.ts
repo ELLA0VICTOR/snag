@@ -1,5 +1,5 @@
 import type { ViewV4 } from "./openui-v4";
-import type { CompositionEvent, CompositionUsage } from "./ui-composition";
+import type { CompositionEvent, CompositionUsage, SavedNotice } from "./ui-composition";
 import { normalizeQuestion } from "./presentation";
 
 export const sessionUrl = (sid: string, part: string) => "/api/session/" + encodeURIComponent(sid) + "/" + part;
@@ -15,9 +15,9 @@ export async function readPayload<T>(request: Promise<Response>) {
   return json as T;
 }
 
-export async function readLayout(question: string, view: ViewV4, sid: string, signal: AbortSignal, retrying: () => void) {
+export async function readLayout(question: string, view: ViewV4, sid: string, signal: AbortSignal, retrying: () => void, savedOnly = false) {
   const reply = await fetch("/api/chat", { method: "POST", signal, headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ design: 4, sid: sid || undefined, view, messages: [{ role: "user", content: normalizeQuestion(question) }] }) });
+    body: JSON.stringify({ design: 4, sid: sid || undefined, view, savedOnly, messages: [{ role: "user", content: normalizeQuestion(question) }] }) });
   if (!reply.ok) {
     const failure = await reply.json();
     throw new RequestError(failure.error ?? "The layout is unavailable.", failure.halted);
@@ -28,6 +28,7 @@ export async function readLayout(question: string, view: ViewV4, sid: string, si
   let buffer = "";
   let program = "";
   let usage: CompositionUsage | undefined;
+  let notice: SavedNotice | undefined;
   for (;;) {
     const { value, done } = await reader.read();
     buffer += decoder.decode(value, { stream: !done });
@@ -36,14 +37,15 @@ export async function readLayout(question: string, view: ViewV4, sid: string, si
     for (const line of lines.filter(Boolean)) {
       const event = JSON.parse(line) as CompositionEvent;
       if (event.type === "retrying") retrying();
+      if (event.type === "saved") notice = event.notice;
       if (event.type === "error") throw new RequestError(event.message);
       if (event.type === "delta") program += event.text;
       if (event.type === "done") usage = event.usage;
     }
     if (done) break;
   }
-  if (!usage || !program.trim()) throw new RequestError("The layout was incomplete. Try again.");
-  return { sid: reply.headers.get("x-snag-session") ?? sid, program: program.trimEnd(), usage };
+  if (!usage || (!program.trim() && !notice)) throw new RequestError("The layout was incomplete. Try again.");
+  return { sid: reply.headers.get("x-snag-session") ?? sid, program: program.trimEnd(), usage, notice };
 }
 
 export function waitForPoll(signal: AbortSignal) {

@@ -2,10 +2,12 @@ import { randomUUID } from "node:crypto";
 import { mkdir, open, unlink } from "node:fs/promises";
 import { axessoReviewInput, candidates, criticalReviews, linkedProduct } from "../scripts/amazon";
 import { GeminiLabeler } from "./label";
+import { keywordThemes } from "./keyword-label";
 import { Monid, inspectedInput, type Inspection, type Receipt } from "./monid";
 import { axessoReviewsTool } from "./review-source";
-import { dollars, estimate, readJson, readSpend, saveJson } from "./spend";
+import { cap, dollars, estimate, readJson, readSpend, saveJson } from "./spend";
 import type { DemoSession } from "./store";
+import { asinFrom, budgetFor, categoryFor } from "./shopping";
 
 type Stage = "candidates" | "fetching" | "labeling" | "ready" | "error";
 export type LiveSession = DemoSession & {
@@ -17,6 +19,7 @@ export type LiveSession = DemoSession & {
   error?: string;
   halted?: boolean;
   gemini?: ReturnType<GeminiLabeler["report"]>;
+  reviewLimit?: number;
 };
 
 export class SessionError extends Error {
@@ -38,21 +41,20 @@ function monidClient() {
 
 export function shoppingRequest(question: string) {
   let asin: string | undefined;
-  const link = question.match(/https?:\/\/[^\s]+/i)?.[0];
+  const link = question.match(/(?:https?:\/\/|(?:www\.)?amazon\.com\/)[^\s]+/i)?.[0];
   if (link) {
-    const url = URL.parse(link);
+    const url = URL.parse(/^https?:\/\//i.test(link) ? link : "https://" + link);
     if (!url) throw new SessionError("Paste a valid Amazon.com product link.", 400);
     if (!/^(www\.)?amazon\.com$/i.test(url.hostname)) throw new SessionError("Paste a product link from Amazon.com.", 400);
-    asin = url.pathname.match(/\/(?:dp|gp\/product)\/([a-z0-9]{10})(?:\/|$)/i)?.[1]?.toUpperCase();
+    asin = asinFrom(url.pathname);
     if (!asin) throw new SessionError("That Amazon link is missing a product ASIN.", 400);
   }
-  const category = /ear\s?buds|in-ear/i.test(question) ? "wireless earbuds" :
-    /robot(?:ic)? vacuum/i.test(question) ? "robot vacuums" : /air\s?fryer/i.test(question) ? "air fryer" : undefined;
-  if (!category && !asin) throw new SessionError("Try wireless earbuds, robot vacuums, air fryers, or an Amazon product link.", 400);
-  const amount = question.match(/\b(?:under|below|up to|max(?:imum)?)\s*\$\s*(\d+(?:\.\d{1,2})?)/i)?.[1];
-  const budgetUsd = amount ? Number(amount) : category === "robot vacuums" ? 200 : 100;
-  return { asin, category: category ?? "Amazon product", budgetUsd };
+  const category = categoryFor(question);
+  if (!category && !asin) throw new SessionError("Name a product category or paste an Amazon product link.", 400);
+  return { asin, category: category ?? "Amazon product", budgetUsd: budgetFor(question) };
 }
+
+const expectedReviewSpend = (tool: Inspection, products: number, count: number) => products * estimate(tool.price,count);
 
 export async function createLiveSession(question: string) {
   const selection = shoppingRequest(question);
@@ -66,6 +68,14 @@ export async function createLiveSession(question: string) {
   const receipt = (row: Receipt) => recordReceipt(session, row);
   const tool = await monid.inspect(selection.asin ? detailEndpoint : searchEndpoint, true);
   try {
+    const slots = selection.asin ? 1 : 3;
+    const searchCost = estimate(tool.price,1);
+    const available = await monid.checkBudget(0);
+    const fullCost = searchCost + expectedReviewSpend(reviewTool,slots,50);
+    session.reviewLimit = process.env.MONID_LEAN_MODE === "1" || available < Math.max(250_000, fullCost) ? 20 : 50;
+    const planned = searchCost + expectedReviewSpend(reviewTool,slots,session.reviewLimit);
+    if (planned > cap) throw new SessionError("The estimate exceeds the $0.50 limit for one search.", 409);
+    await monid.checkBudget(planned);
     if (selection.asin) {
       const input = inspectedInput(tool, "queryParams", { asin: selection.asin, amazon_domain: "amazon.com" });
       const result = await monid.run(tool, input, 1, receipt);
@@ -96,12 +106,14 @@ export async function readLiveSession(sid: string) {
 }
 
 export function liveCandidates(session: LiveSession) {
-  const expectedResults = session.products.length * axessoReviewsTool.expectedResults;
+  const perProduct = session.reviewLimit ?? axessoReviewsTool.expectedResults;
+  const expectedResults = session.products.length * perProduct;
   return {
     sid: session.sid, query: session.query, category: session.category, products: session.products, demo: false, recordedAt: "",
     plan: {
       ...axessoReviewsTool, expectedResults, pricePerResult: session.reviewTool.price.amount,
-      estimatedCostUsd: dollars(session.products.length * estimate(session.reviewTool.price, axessoReviewsTool.expectedResults)),
+      estimatedCostUsd: dollars(expectedReviewSpend(session.reviewTool,session.products.length,perProduct)),
+      lean: perProduct === 20,
       costUsd: liveCost(session), cached: false,
     },
   };
@@ -114,13 +126,13 @@ export function liveProgress(session: LiveSession) {
     sid: session.sid, stage: session.stage, costUsd: liveCost(session), activeRun: session.activeRun,
     reviewsRead: Object.fromEntries(session.products.map(product => [product.asin, count(session, product.asin)])),
     products: session.products.map(({ asin, title }) => ({ asin, title })),
-    error: session.error, halted: session.halted, gemini: session.gemini,
+    error: session.error, halted: session.halted, gemini: session.gemini, simplerLayout: session.simplerLayout,
   };
 }
 
 async function markError(session: LiveSession, error: unknown) {
   const message = error instanceof Error ? error.message : "The evidence collection failed.";
-  session.halted = Boolean((await readSpend()).stopped);
+  session.halted = Boolean((await readSpend()).stopped) || /reserve|spend guard|wallet|limit for one search/.test(message);
   session.error = message;
   session.activeRun = undefined;
   session.stage = "error";
@@ -146,8 +158,7 @@ export async function startEvidence(sid: string, extraAsin?: string) {
     if (extraAsin && (!session.products.some(product => product.asin === extraAsin) || !session.passes.includes(extraAsin + ":helpful"))) {
       throw new SessionError("That product has no additional planned review pass.", 400);
     }
-    const key = process.env.GEMINI_API_KEY;
-    if (!key) throw new SessionError("Evidence labeling needs your Gemini API key.", 503);
+    const key = process.env.GEMINI_API_KEY ?? "";
     const lockPath = path(sid) + ".lock";
     await mkdir("data/sessions", { recursive: true });
     const lock = await open(lockPath, "wx").catch((error: NodeJS.ErrnoException) => {
@@ -183,9 +194,12 @@ async function collectEvidence(session: LiveSession, apiKey: string, extraAsin?:
   const products = extraAsin ? session.products.filter(product => product.asin === extraAsin) : session.products;
   const tool = session.reviewTool;
   async function pass(sort: "recent" | "helpful", targets: typeof products, pages = 5) {
-    const pending = targets.filter(product => !session.passes.includes(`${product.asin}:${sort}${pages === 5 ? "" : ":more"}`));
+    const suffix = pages === 10 ? ":more" : "";
+    const pending = targets.filter(product => !session.passes.includes(`${product.asin}:${sort}${suffix}`));
     if (!pending.length) return;
-    await monid.checkBudget(pending.length * estimate(tool.price, pages * 10));
+    const quoted = expectedReviewSpend(tool,pending.length,pages * 10);
+    if (Math.round(liveCost(session) * 1e6) + quoted > cap) throw new SessionError("The estimate exceeds the $0.50 limit for one search.",409);
+    await monid.checkBudget(quoted);
     for (const product of pending) {
       const input = axessoReviewInput(tool, product.asin, sort, pages);
       session.activeRun = { asin: product.asin, runId: null, status: "STARTING", resultCount: 0 };
@@ -200,15 +214,20 @@ async function collectEvidence(session: LiveSession, apiKey: string, extraAsin?:
         const id = `${product.asin}/${row.id}`;
         session.reviews[id] ??= { ...row, id };
       }
-      session.passes.push(`${product.asin}:${sort}${pages === 5 ? "" : ":more"}`);
+      session.passes.push(`${product.asin}:${sort}${suffix}`);
       session.activeRun = undefined;
       await save(session);
     }
   }
   if (extraAsin) await pass("helpful", products, 10);
+  else if (session.reviewLimit === 20) await pass("recent", products, 2);
   else {
     await pass("recent", products);
-    await pass("helpful", products.filter(product => count(session, product.asin) < 40));
+    // A low wallet after the approved read still permits a board with the evidence already collected.
+    const thin = products.filter(product => count(session, product.asin) < 40);
+    const extra = expectedReviewSpend(tool,thin.length,50);
+    const canReadMore = thin.length && Math.round(liveCost(session) * 1e6) + extra <= cap && await monid.checkBudget(extra).then(() => true, () => false);
+    if (canReadMore) await pass("helpful", thin);
   }
   if (session.products.some(product => !product.ratingHistogram)) {
     throw new Error("Axesso did not return a rating histogram for every product. The review rates cannot be calculated.");
@@ -217,13 +236,13 @@ async function collectEvidence(session: LiveSession, apiKey: string, extraAsin?:
   if (!reviews.length) throw new Error("Amazon returned no critical reviews for these products.");
   session.stage = "labeling";
   await save(session);
-  const gemini = new GeminiLabeler(apiKey);
+  const gemini = new GeminiLabeler(apiKey, 2);
   try {
-    await gemini.selectModel();
-    const themes = await gemini.taxonomy(session.products.map(product => product.asin), reviews);
+    const result = await gemini.taxonomy(session.products.map(product => product.asin), reviews).catch(() => undefined);
+    const themes = result ?? keywordThemes;
     session.themes = themes;
-    session.labels = await gemini.label(themes, reviews);
-    if (!session.labels.length) throw new Error("Gemini could not label the reviews. Try again to reuse the collected evidence.");
+    session.labels = await gemini.label(themes, reviews, !result);
+    session.simplerLayout = !result || Boolean(gemini.report().labeledByModel?.keywords);
     session.stage = "ready";
   } finally {
     session.gemini = gemini.report();

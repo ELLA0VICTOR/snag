@@ -5,12 +5,13 @@ import { demoSid, loadDemoSession } from "./store";
 import { productName, readPreferences } from "./presentation";
 import { rank, type Pref } from "./rank";
 import type { Preview } from "./workspace-types";
+import { readSavedSession } from "./saved";
 
 export async function getPreview(sid: string, variant: string, question = ""): Promise<Preview | undefined> {
   const fixture = ["thin","blocked","close","single"].includes(variant);
   const fixtureId = variant === "blocked" ? "all_blocked" : variant;
   let session = fixture ? await situationFixture("fixture-" + fixtureId, true) :
-    sid && sid !== demoSid ? await readLiveSession(sid) : await loadDemoSession();
+    sid && sid !== demoSid ? await readSavedSession(sid) ?? await readLiveSession(sid) : await loadDemoSession();
   if (session && variant === "single-plan") {
     const asin = question.match(/\/dp\/([a-z0-9]{10})\b/i)?.[1]?.toUpperCase();
     const product = session.products.find(item => item.asin === asin);

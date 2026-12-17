@@ -1,4 +1,4 @@
-import { beforeEach, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import { Monid, cacheKey, type Inspection } from "../lib/monid";
 import { readSpend, saveSpend } from "../lib/spend";
 
@@ -29,6 +29,7 @@ const requests = (fetcher: ReturnType<typeof vi.fn<typeof fetch>>) =>
   fetcher.mock.calls.map(([url]) => new URL(String(url)).pathname);
 
 beforeEach(() => files.clear());
+afterEach(() => vi.unstubAllEnvs());
 
 it("checks the wallet before submitting and reports polled progress and authoritative billing", async () => {
   const fetcher = vi.fn<typeof fetch>()
@@ -63,18 +64,35 @@ it("persists a polled BLOCKED status and stops later requests before touching th
   expect(requests(fetcher)).toEqual(["/v1/wallet/balance", "/v1/run", "/v1/runs/review-run"]);
 });
 
-it("refuses insufficient wallet funds and removes the unused reservation", async () => {
+it("protects the reserve without permanently stopping the wallet or saving an unused reservation", async () => {
   const fetcher = vi.fn<typeof fetch>().mockResolvedValueOnce(wallet(0.01));
-  await expect(new Monid("fixture", fetcher, true).run(tool, input, 50)).rejects.toThrow("insufficient");
-  expect(await readSpend()).toEqual({ runs: {}, stopped: "Monid wallet balance is insufficient for the planned live runs." });
+  await expect(new Monid("fixture", fetcher, true).run(tool, input, 50)).rejects.toThrow("$0.15 reserve");
+  expect(await readSpend()).toEqual({ runs: {} });
   expect(requests(fetcher)).toEqual(["/v1/wallet/balance"]);
 });
 
 it("stops before any network request when the local cap is reached", async () => {
+  vi.stubEnv("MONID_LEDGER_LIMIT_USD", "0.50");
   await saveSpend({ runs: { prior: { estimate: 500_000, actual: 500_000 } } });
   const fetcher = vi.fn<typeof fetch>();
   const monid = new Monid("fixture", fetcher, true);
   await expect(monid.inspect(tool, true)).rejects.toThrow("spend guard");
   await expect(monid.run(tool, input, 50)).rejects.toThrow("spend guard");
   expect(fetcher).not.toHaveBeenCalled();
+});
+
+it("falls back to the starting balance only if the wallet endpoint is unsupported, including pending spend", async () => {
+  vi.stubEnv("MONID_START_BALANCE","0.30");
+  await saveSpend({ runs:{ actual:{ estimate:50_000,actual:50_000 }, pending:{ estimate:50_000 } } });
+  const unsupported = vi.fn<typeof fetch>().mockImplementation(async () => Response.json({}, { status:404 }));
+  await expect(new Monid("fixture",unsupported,true).checkBudget(49_000)).resolves.toBe(50_000);
+  await expect(new Monid("fixture",unsupported,true).checkBudget(51_000)).rejects.toThrow("reserve");
+  const outage = vi.fn<typeof fetch>().mockResolvedValue(Response.json({}, { status:503 }));
+  await expect(new Monid("fixture",outage,true).checkBudget(0)).rejects.toThrow("could not be verified");
+});
+
+it("can use the reserve only with the explicit override", async () => {
+  vi.stubEnv("MONID_ALLOW_RESERVE","1");
+  const fetcher = vi.fn<typeof fetch>().mockResolvedValue(wallet(0.1));
+  await expect(new Monid("fixture",fetcher,true).checkBudget(40_000)).resolves.toBe(100_000);
 });

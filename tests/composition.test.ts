@@ -1,5 +1,5 @@
 import { createParser } from "@openuidev/react-lang";
-import { afterEach, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import { POST as chat } from "../app/api/chat/route";
 import { v4Library } from "../components/openui/registry";
 import { demoBoard } from "../lib/demo";
@@ -8,6 +8,13 @@ import { layoutSchema } from "../lib/ui-composition";
 import { programsFor } from "../lib/openui-v4";
 
 vi.mock("node:timers/promises", () => ({ setTimeout: vi.fn(async () => {}) }));
+const cache = vi.hoisted(() => new Map<string,unknown>());
+vi.mock("../lib/spend", async original => ({
+  ...await original<typeof import("../lib/spend")>(),
+  readJson: async (file: string) => structuredClone(cache.get(file)),
+  saveJson: async (file: string, value: unknown) => { cache.set(file,structuredClone(value)); },
+}));
+beforeEach(() => cache.clear());
 
 afterEach(() => {
   vi.unstubAllEnvs();
@@ -80,4 +87,20 @@ it("parses each v4 screen and its recorded ASIN and theme options with the OpenU
       expect(result.meta.errors).toEqual([]);
     }
   }
+});
+
+it("composes a question once even when two viewers request it together", async () => {
+  vi.stubEnv("DEMO_MODE","1");
+  vi.stubEnv("GEMINI_API_KEY","fixture");
+  const fetcher = vi.fn(async (value: string | URL | Request) => {
+    const path = new URL(value instanceof Request ? value.url : value).pathname;
+    return path.endsWith("/openai/models") ? Response.json({ data:[{ id:"models/gemini-3.5-flash-lite" }] }) :
+      Response.json({ candidates:[{ content:{ parts:[{ text:JSON.stringify({ lang:programsFor("candidates")[0] }) }] } }] });
+  });
+  vi.stubGlobal("fetch",fetcher);
+  const view = async () => (await chat(new Request("http://localhost/api/chat",{ method:"POST", body:JSON.stringify({ design:4, messages:[{ role:"user",content:"A cached air fryer plan" }] }) }))).text();
+  await Promise.all([view(),view()]);
+  expect(fetcher).toHaveBeenCalledTimes(2);
+  expect(await view()).toContain('"cached":true');
+  expect(fetcher).toHaveBeenCalledTimes(2);
 });

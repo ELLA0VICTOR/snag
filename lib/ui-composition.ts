@@ -65,9 +65,11 @@ export function openUIProgram(sections: Section[], board: Pick<BoardData, "sid" 
   ];
 }
 
-export type CompositionUsage = { calls: number; http429: number; http503: number; model: string };
+export type CompositionUsage = { calls: number; http429: number; http503: number; model: string; listCalls?: number; cached?: boolean };
+export type SavedNotice = { reason: string; date?: string; options?: { sid: string; category: string }[] };
 export type CompositionEvent =
   | { type: "retrying" }
+  | { type: "saved"; notice: SavedNotice }
   | { type: "delta"; text: string }
   | { type: "done"; usage: CompositionUsage }
   | { type: "error"; message: string; usage?: CompositionUsage };

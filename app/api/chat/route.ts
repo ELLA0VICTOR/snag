@@ -2,16 +2,18 @@
 import { demoBoard, demoEvidence, demoResponse } from "../../../lib/demo";
 import { GeminiLabeler } from "../../../lib/label";
 import { demoSid, loadDemoSession, type DemoSession } from "../../../lib/store";
-import { composeV4 } from "../../../lib/compose-v4";
+import { composeV4, savedV4 } from "../../../lib/compose-v4";
 import { createLiveSession, readLiveSession, SessionError } from "../../../lib/live";
 import { sessionError } from "../../../lib/session-api";
 import { situationFixture } from "../../../lib/fixtures";
 import { compositionPrompt, layoutSchema, openUIProgram, type CompositionEvent } from "../../../lib/ui-composition";
+import { findSaved, readSavedSession } from "../../../lib/saved";
 
 const chatInput = z.object({
   sid: z.string().optional(),
   view: z.enum(["candidates", "board", "followup"]).optional(),
   design: z.literal(4).optional(),
+  savedOnly: z.boolean().optional(),
   fixture: z.enum(["clear", "close", "thin", "all_blocked", "single"]).optional(),
   messages: z.array(z.object({
     role: z.enum(["user", "assistant", "system"]),
@@ -19,6 +21,11 @@ const chatInput = z.object({
   })).min(1).max(20),
 });
 const unavailable = "The layout service is busy. Try again in a moment.";
+
+async function savedAnswer(question: string, reason: string) {
+  const { session,options } = await findSaved(question);
+  return savedV4(session ? { reason,date:demoEvidence(session).recordedAt } : { reason,options },session);
+}
 
 function compose(request: Request, session: DemoSession, mode: "demo" | "live" | "fixture", showBoard: boolean, question: string) {
   const board = showBoard ? demoBoard(session, mode !== "live") : undefined;
@@ -72,15 +79,29 @@ export async function POST(request: Request) {
   try {
     if (design === 4) {
       const phase = view ?? "candidates";
-      if (!process.env.GEMINI_API_KEY) throw new SessionError("The layout service is unavailable. Try again.", 503);
+      if (body.data.savedOnly) {
+        const stopped = sid ? await readLiveSession(sid) : undefined;
+        return savedAnswer(question,stopped?.error ?? "Fresh evidence could not be collected.");
+      }
       if (sid === demoSid || (!sid && process.env.DEMO_MODE === "1")) {
         return composeV4(request, await loadDemoSession(), phase, question, true);
       }
       const recordedFixture = sid && await situationFixture(sid, true);
       if (recordedFixture) return composeV4(request, recordedFixture, phase, question, true);
+      const recorded = sid ? await readSavedSession(sid) : undefined;
+      if (recorded) return composeV4(request,recorded,phase,question,true);
       if (!sid && phase !== "candidates") throw new SessionError("Open a comparison first.", 400);
-      if (!sid && process.env.SNAG_SAVED_ONLY === "1") throw new SessionError("This run uses saved review sessions only.", 409);
-      const data = sid ? await readLiveSession(sid) : await createLiveSession(question);
+      if (!sid && process.env.SNAG_SAVED_ONLY === "1") return savedAnswer(question,"Fresh review reads are paused.");
+      if (!sid && /amazon\.com\/(?:[^\s]+\/)?(?:dp|gp\/product)\//i.test(question)) {
+        const { session } = await findSaved(question);
+        if (session) return savedV4({ reason:"This listing already has saved review evidence.", date:demoEvidence(session).recordedAt },session);
+      }
+      let data;
+      try { data = sid ? await readLiveSession(sid) : await createLiveSession(question); }
+      catch (error) {
+        if (sid) throw error;
+        return savedAnswer(question,error instanceof Error ? error.message : "Fresh review reads are unavailable.");
+      }
       if (!data) throw new SessionError("Session not found.", 404);
       if (phase !== "candidates" && data.stage !== "ready") throw new SessionError("Evidence is still being prepared.", 409);
       return composeV4(request, data, phase, question, false);

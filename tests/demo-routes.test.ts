@@ -54,9 +54,9 @@ it("serves the saved review data with neither API key nor outbound fetch", async
   expect(data.receipts.every((receipt: { cached: boolean }) => receipt.cached)).toBe(true);
 });
 
-it("rejects invalid chat and unknown sessions and keeps live mode unavailable", async () => {
+it("rejects invalid chat and unknown sessions and reopens recorded evidence in live mode", async () => {
   expect((await chat(new Request("http://localhost", { method: "POST", body: "{}" }))).status).toBe(400);
   expect((await board(request, { params: Promise.resolve({ sid: "../spend" }) })).status).toBe(404);
   vi.stubEnv("DEMO_MODE", "0");
-  expect((await evidence(request, context)).status).toBe(503);
+  expect((await evidence(request, context)).status).toBe(200);
 });

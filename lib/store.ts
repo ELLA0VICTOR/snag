@@ -15,6 +15,8 @@ export type DemoSession = {
   labels: Label[];
   receipts: Receipt[];
   budgetUsd?: number;
+  recordedAt?: string;
+  simplerLayout?: boolean;
 };
 
 export async function loadDemoSession(): Promise<DemoSession> {

@@ -1,5 +1,6 @@
 import { inspectedInput, type Inspection } from "../lib/monid";
 import type { Histogram, Product, Review } from "../lib/rates.js";
+import { categories } from "../lib/shopping";
 
 export { axessoReviewsTool } from "../lib/review-source";
 
@@ -18,13 +19,11 @@ function number(value: unknown) {
   return cleaned && Number.isFinite(Number(cleaned)) ? Number(cleaned) : null;
 }
 
-export function candidates(output: unknown, category: string, budgetUsd = 100): Product[] {
+export function candidates(output: unknown, category: string, budgetUsd?: number): Product[] {
   const results = object(output).organic_results;
   if (!Array.isArray(results)) throw new Error("SerpApi output omitted organic_results");
-  const matches = category === "air fryer" ? /air\s*fry(?:er|ers)/i
-    : category === "robot vacuums" ? /robot(?:ic)?\s+vacuum/i
-    : /earbuds|ear buds|in-ear headphones/i;
-  const accessory = /^(?:replacement|accessor(?:y|ies)|case|liner|filter)|\b(?:for|compatible with) (?:ninja|roomba|airpods|air fryer|robot vacuum)\b/i;
+  const matches = categories[category as keyof typeof categories];
+  const accessory = /^(?:replacement|accessor(?:y|ies)|case|liner|filter)|\b(?:replacement (?:heads?|parts?|blade|cup)|(?:case|cover|filter|charger|protector|liner|cushion|mat|kit) (?:for|compatible with)|compatible with)\b/i;
   const products = new Map<string, Product>();
   for (const result of results.map(object)) {
     const asin = string(result.asin);
@@ -32,14 +31,15 @@ export function candidates(output: unknown, category: string, budgetUsd = 100): 
     const priceUsd = number(result.extracted_price ?? result.price);
     const stars = number(result.rating);
     const ratingsTotal = number(result.reviews);
-    if (!/^[A-Z0-9]{10}$/.test(asin) || products.has(asin) || !matches.test(title) || accessory.test(title) ||
-        priceUsd === null || priceUsd <= 0 || priceUsd >= budgetUsd || stars === null || ratingsTotal === null || ratingsTotal < 1_000) continue;
+    if (!/^[A-Z0-9]{10}$/.test(asin) || products.has(asin) || !matches?.test(title) || accessory.test(title) ||
+        priceUsd === null || priceUsd <= 0 || (budgetUsd !== undefined && priceUsd >= budgetUsd) ||
+        stars === null || ratingsTotal === null || ratingsTotal < 100) continue;
     products.set(asin, {
       asin, title, priceUsd, stars, ratingsTotal, role: "alternative", ratingHistogram: null,
       url: `https://www.amazon.com/dp/${asin}`, imageUrl: string(result.thumbnail) || undefined,
     });
   }
-  return [...products.values()].slice(0, 3);
+  return [...products.values()].sort((a,b) => Number((b.ratingsTotal ?? 0) >= 1000) - Number((a.ratingsTotal ?? 0) >= 1000)).slice(0,3);
 }
 
 export function criticalReviews(output: unknown, asin: string, runId: string | null) {

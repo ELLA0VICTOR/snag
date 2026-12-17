@@ -10,7 +10,7 @@ export function demoEvidence(session: DemoSession) {
     return Number.isFinite(time) ? Math.max(latest, time) : latest;
   }, 0);
   const historicalCostUsd = receipts.reduce((total, item) => total + Math.round((item.actualCostUsd ?? 0) * 1e6), 0) / 1e6;
-  return { receipts, historicalCostUsd, recordedAt: new Date(recordedAt).toISOString() };
+  return { receipts, historicalCostUsd, recordedAt: session.recordedAt ?? new Date(recordedAt).toISOString() };
 }
 
 export function demoBoard(session: DemoSession, demo = true, createdAt?: string) {
@@ -24,6 +24,7 @@ export function demoBoard(session: DemoSession, demo = true, createdAt?: string)
     situation: getSituation(session.products, stats),
     createdAt: createdAt ?? evidence.recordedAt, demo,
     costUsd: demo ? 0 : Math.round(session.receipts.filter(receipt => !receipt.cached).reduce((sum, receipt) => sum + (receipt.actualCostUsd ?? 0), 0) * 1e6) / 1e6,
+    simplerLayout: session.simplerLayout,
   };
 }
 
@@ -35,7 +36,7 @@ export function demoCandidates(session: DemoSession) {
     plan: {
       ...axessoReviewsTool, expectedResults,
       estimatedCostUsd: Math.round(expectedResults * axessoReviewsTool.pricePerResult * 1e6) / 1e6,
-      costUsd: 0, cached: true,
+      costUsd: 0, cached: true, lean: false,
     },
   };
 }

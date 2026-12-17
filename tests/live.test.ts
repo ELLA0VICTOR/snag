@@ -25,7 +25,7 @@ vi.mock("../lib/monid", async importOriginal => ({
       return { ...tool, input: { body: { properties: { input: {} } }, queryParams: { properties: { k: {}, asin: {}, amazon_domain: {} } } },
         price: { type: review ? "PER_RESULT" : "PER_CALL", amount: review ? 0.0009 : 0.015 } };
     }
-    async checkBudget() {}
+    async checkBudget() { return 500_000; }
     async run(tool: { endpoint: string }, input: { body?: { input: { asin: string; sortBy: string }[] }; queryParams?: { asin: string } }, expected: number,
       receive: (receipt: unknown) => Promise<void>) {
       const args = input.body?.input[0];
@@ -44,7 +44,7 @@ vi.mock("../lib/monid", async importOriginal => ({
       await receive({ runId: ref, actualCostUsd: args ? 0.045 : 0.015, cached: false });
       if (!args) return { output: { organic_results: ["B000000001", "B000000002", "B000000003"].map(asin =>
         ({ asin, title: "Wireless earbuds " + asin, extracted_price: 25, rating: 4.5, reviews: 2000 })) } };
-      const n = args.asin.endsWith("1") && args.sortBy === "recent" ? 25 : expected;
+      const n = expected === 50 && args.asin.endsWith("1") && args.sortBy === "recent" ? 25 : expected;
       return { receipt: { runId: ref }, output: Array.from({ length: n }, (_, index) => ({
         asin: args.asin, reviewId: "R" + index, text: "Stopped charging", rating: "1.0 out of 5 stars",
         reviewSummary: Object.fromEntries(["oneStar", "twoStar", "threeStar", "fourStar", "fiveStar"].map((star, i) =>
@@ -116,6 +116,16 @@ it("halts a blocked collection without starting the next product or retrying", a
   await vi.waitFor(async () => expect((await readLiveSession(session.sid))?.halted).toBe(true));
   expect(state.calls).toEqual(["search", "B000000001:recent"]);
   await expect(startEvidence(session.sid)).rejects.toThrow("BLOCKED");
+});
+
+it("quotes and collects 20 reviews per product in lean mode without a second pass", async () => {
+  vi.stubEnv("MONID_LEAN_MODE","1");
+  const session = await createLiveSession("Wireless earbuds");
+  expect(liveCandidates(session).plan).toMatchObject({ lean:true, expectedResults:60, estimatedCostUsd:0.054 });
+  await startEvidence(session.sid);
+  await vi.waitFor(async () => expect((await readLiveSession(session.sid))?.stage).toBe("ready"));
+  expect((await readLiveSession(session.sid))?.labels).toHaveLength(60);
+  expect(state.calls).toEqual(["search","B000000001:recent","B000000002:recent","B000000003:recent"]);
 });
 
 it("builds opt-in situation fixtures from recorded evidence", async () => {

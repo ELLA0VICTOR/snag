@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { mkdir, open, unlink } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
-import { assertBudget, dollars, estimate, readJson, readSpend, reserve, saveJson, saveSpend, type Price } from "./spend";
+import { assertBudget, cap, dollars, estimate, readJson, readSpend, reserve, saveJson, saveSpend, spendTotals, type Price } from "./spend";
 
 export type Endpoint = { provider: string; endpoint: string; providerName?: string; description?: string };
 export type Field = { type?: string; description?: string; title?: string; enum?: unknown[]; default?: unknown; minimum?: number; maximum?: number; items?: Field };
@@ -131,6 +131,15 @@ function runCost(response: Response, allowReported = false) {
 export class Monid {
   constructor(private readonly apiKey: string, private readonly fetcher = fetch, private readonly verifyWallet = false) {}
 
+  private ceiling() {
+    if (!this.verifyWallet) return cap;
+    const limit = process.env.MONID_LEDGER_LIMIT_USD?.trim();
+    if (!limit) return Number.POSITIVE_INFINITY;
+    const micros = Math.round(Number(limit) * 1e6);
+    if (!Number.isSafeInteger(micros) || micros < 0) throw new Error("The Monid spending limit is invalid.");
+    return micros;
+  }
+
   private async balance(ledger: Awaited<ReturnType<typeof readSpend>>) {
     const response = await this.request("/wallet/balance");
     const stop = moneyStop(response);
@@ -139,29 +148,39 @@ export class Monid {
       await saveSpend(ledger);
       throw new Error(stop);
     }
-    const balance = (response.body as Body & { balance?: { value?: number; currency?: string } }).balance;
+    if ([404, 405, 501].includes(response.httpStatus)) {
+      const start = Number(process.env.MONID_START_BALANCE || NaN);
+      if (Number.isFinite(start) && start >= 0) {
+        const totals = spendTotals(ledger);
+        return Math.floor(start * 1e6) - totals.actual - totals.pending;
+      }
+    }
+    const balance = (response.body as Body & { balance?: { value?: number; currency?: string } })?.balance;
     if (response.httpStatus !== 200 || balance?.currency !== "USD" || typeof balance.value !== "number" || !Number.isFinite(balance.value)) {
       throw new Error(`Monid wallet balance could not be verified (HTTP ${response.httpStatus}).`);
     }
     console.log(`Monid balance: $${balance.value.toFixed(6)} USD`);
-    return balance.value;
+    return Math.floor(balance.value * 1e6);
   }
 
   async checkBudget(micros: number) {
     return locked(async () => {
       const ledger = await readSpend();
-      assertBudget(ledger, micros);
-      await this.requireBalance(ledger, micros);
+      assertBudget(ledger, micros, this.ceiling());
+      const { actual, pending } = spendTotals(ledger);
+      const available = await this.requireBalance(ledger, micros);
+      return Math.min(available, this.ceiling() - actual - pending);
     });
   }
 
   private async requireBalance(ledger: Awaited<ReturnType<typeof readSpend>>, micros: number) {
     const balance = await this.balance(ledger);
-    if (Math.round(balance * 1e6) < micros || balance <= 0) {
-      ledger.stopped = "Monid wallet balance is insufficient for the planned live runs.";
-      await saveSpend(ledger);
-      throw new Error(ledger.stopped);
-    }
+    const reserve = process.env.MONID_ALLOW_RESERVE === "1" ? 0 : 150_000;
+    const available = balance - reserve;
+    if (available <= 0 || available < micros) throw new Error(reserve
+      ? "The Monid wallet cannot cover this search while keeping the $0.15 reserve."
+      : "The Monid wallet balance is insufficient for this search.");
+    return available;
   }
 
   private async request(endpoint: string, input?: unknown): Promise<Response> {
@@ -195,7 +214,7 @@ export class Monid {
       const cached = await readJson<Response>(file);
       const canReuse = !refresh && cached && cached.httpStatus !== 429 && cached.httpStatus < 500;
       if (this.verifyWallet && !canReuse) {
-        assertBudget(ledger, 0);
+        assertBudget(ledger, 0, this.ceiling());
         await this.requireBalance(ledger, 0);
       }
       const response = canReuse ? cached : await this.request(endpoint, input);
@@ -236,16 +255,9 @@ export class Monid {
       const estimated = estimate(tool.price, expected);
       if (!state) {
         if (ledger.runs[key]) throw new Error("A prior Monid request has unknown billing. Refusing to submit it again.");
-        reserve(ledger, key, estimated);
-        if (this.verifyWallet) {
-          try {
-            await this.requireBalance(ledger, estimated);
-          } catch (error) {
-            delete ledger.runs[key];
-            if (ledger.stopped) await saveSpend(ledger);
-            throw error;
-          }
-        }
+        assertBudget(ledger, estimated, this.ceiling());
+        if (this.verifyWallet) await this.requireBalance(ledger, estimated);
+        reserve(ledger, key, estimated, this.ceiling());
         await saveSpend(ledger);
         state = { startedAt: new Date().toISOString(), responses: [] };
       }

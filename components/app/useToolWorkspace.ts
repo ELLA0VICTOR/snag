@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { answerProgram, programsFor, type ViewV4 } from "../../lib/openui-v4";
 import { appHref, preferenceHref, productName } from "../../lib/presentation";
 import { rank, type Pref } from "../../lib/rank";
-import type { BoardData, CandidateData, CompositionUsage } from "../../lib/ui-composition";
+import type { BoardData, CandidateData, CompositionUsage, SavedNotice } from "../../lib/ui-composition";
 import { readLayout, readPayload, RequestError, sessionUrl, waitForPoll } from "../../lib/workspace-client";
 import type { ProgressData, SavedSearch, WorkspaceInitial } from "../../lib/workspace-types";
 import type { Selection } from "./state";
@@ -34,6 +34,7 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
   const [program,setProgram] = useState(hasSavedBoard ? answerProgram() : tour || simulated || planPreview ? fallbackPlan : "");
   const [raw,setRaw] = useState(false);
   const [usage,setUsage] = useState<CompositionUsage>();
+  const [notice,setNotice] = useState<SavedNotice>();
   const [selection,setSelection] = useState<Selection>();
   const [inspecting,setInspecting] = useState(false);
   const [pending,setPending] = useState(false);
@@ -73,21 +74,33 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
     });
   }
 
-  async function compose(value: string, view: ViewV4, signal: AbortSignal) {
-    const layout = await readLayout(value,view,sid.current,signal,() => setRetrying(true));
+  async function compose(value: string, view: ViewV4, signal: AbortSignal, savedOnly = false) {
+    const layout = await readLayout(value,view,sid.current,signal,() => setRetrying(true),savedOnly);
     signal.throwIfAborted();
     sid.current = layout.sid;
     return layout;
   }
 
   function accept(layout: Awaited<ReturnType<typeof compose>>) {
-    setRaw(true);
+    setRaw(!["template","saved"].includes(layout.usage.model));
     setUsage(layout.usage);
+    if (layout.notice) setNotice(layout.notice);
     setProgram(layout.program);
     if (programsFor("board").includes(layout.program)) {
       try { localStorage.setItem(key + ":layout:" + layout.sid,JSON.stringify(layout)); } catch {}
     }
     performance.mark("snag-layout-received");
+  }
+
+  async function applySaved(layout: Awaited<ReturnType<typeof compose>>, signal: AbortSignal) {
+    if (layout.sid) {
+      const saved = await readPayload<BoardData>(fetch(sessionUrl(layout.sid,"board"),{ signal }));
+      setBoard(saved);
+    } else setBoard(undefined);
+    setProgress(current => current ? { ...current, stage:"ready", error:undefined, failedAsin:undefined } : undefined);
+    setCandidates(undefined);
+    setApproved(false);
+    accept(layout);
   }
 
   function search(value: string, initialLoad = false) {
@@ -100,9 +113,10 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
       history.replaceState(null,"",preferenceHref(appHref(normalized),next));
     }
     setQuestion(normalized); setAsked(normalized); setApproved(false); setBoard(undefined); setCandidates(undefined);
-    setSelection(undefined); setProgress(undefined); setProgram(""); setRaw(false); setUsage(undefined);
+    setSelection(undefined); setProgress(undefined); setProgram(""); setRaw(false); setUsage(undefined); setNotice(undefined);
     run(async signal => {
       const layout = await compose(normalized,"candidates",signal);
+      if (layout.notice) { await applySaved(layout,signal); return; }
       const data = await readPayload<CandidateData>(fetch(sessionUrl(layout.sid,"candidates"),{ signal }));
       setCandidates(data);
       accept(layout);
@@ -127,14 +141,23 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
         }
         return;
       }
-      await readPayload(fetch(sessionUrl(id,"evidence"), { method: "POST", signal, body: extraAsin ? JSON.stringify({ asin: extraAsin }) : undefined }));
+      try {
+        await readPayload(fetch(sessionUrl(id,"evidence"), { method: "POST", signal, body: extraAsin ? JSON.stringify({ asin: extraAsin }) : undefined }));
+      } catch (error) {
+        if (signal.aborted || !(error instanceof RequestError)) throw error;
+        await applySaved(await compose(question,"candidates",signal,true),signal);
+        return;
+      }
       let activeAsin: string | undefined;
       for (;;) {
         const value = await readPayload<ProgressData>(fetch(sessionUrl(id,"progress"),{ signal, cache: "no-store" }));
         activeAsin = value.activeRun?.asin ?? activeAsin;
         setProgress({ ...value, failedAsin: value.stage === "error" && !value.halted ? activeAsin : undefined, elapsedMs: performance.now() - started });
         if (value.stage === "ready") break;
-        if (value.stage === "error") throw new RequestError(value.error ?? "Evidence could not be collected.",value.halted);
+        if (value.stage === "error") {
+          await applySaved(await compose(question,"candidates",signal,true),signal);
+          return;
+        }
         await waitForPoll(signal);
       }
       const loadBoard = async (layoutSignal: AbortSignal) => {
@@ -166,7 +189,7 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
   function reset() {
     operation.current?.abort(); operation.current = null; retry.current = undefined; sid.current = "";
     setQuestion(""); setAsked(""); setCandidates(undefined); setBoard(undefined); setProgress(undefined); setProgram("");
-    setSelection(undefined); setInspecting(false); setApproved(false); setRaw(false); setPending(false); setError(undefined); setPrefs({});
+    setSelection(undefined); setInspecting(false); setApproved(false); setRaw(false); setPending(false); setError(undefined); setPrefs({}); setNotice(undefined); setUsage(undefined);
     history.replaceState(null,"","/app");
   }
 
@@ -216,7 +239,8 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
     });
   }, [board,winner,question,prefs]);
 
-  return { question, asked, candidates, board, prefs, progress, program, raw, usage, selection, inspecting, pending, approved, retrying, error, status, recent, result, fromQuestion, winner,
+  return { question, asked, candidates, board, prefs, progress, program, raw, usage, selection, inspecting, pending, approved, retrying, error, status, recent, result, fromQuestion, winner, notice,
+    simpler: usage?.model === "template" || board?.simplerLayout,
     search, collect, followUp, updatePref, reset, share, setSelection, setInspecting, retry: retry.current,
     newSpend: progress?.costUsd ?? board?.costUsd ?? candidates?.plan.costUsd ?? 0,
   };

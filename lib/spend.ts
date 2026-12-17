@@ -52,15 +52,15 @@ export function spendTotals(ledger: Ledger) {
   }, { actual: 0, pending: 0 });
 }
 
-export function assertBudget(ledger: Ledger, estimated: number) {
+export function assertBudget(ledger: Ledger, estimated: number, ceiling = cap) {
   if (ledger.stopped) throw new Error(ledger.stopped);
   const { actual, pending } = spendTotals(ledger);
-  if (actual + pending >= cap || actual + pending + estimated > cap) {
+  if (actual + pending >= ceiling || actual + pending + estimated > ceiling) {
     throw new Error(`Monid spend guard refused a $${dollars(estimated).toFixed(6)} estimate with $${dollars(actual + pending).toFixed(6)} spent or reserved`);
   }
 }
 
-export function reserve(ledger: Ledger, key: string, estimated: number) {
-  assertBudget(ledger, estimated);
+export function reserve(ledger: Ledger, key: string, estimated: number, ceiling = cap) {
+  assertBudget(ledger, estimated, ceiling);
   ledger.runs[key] = { estimate: estimated };
 }
