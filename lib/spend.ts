@@ -1,6 +1,6 @@
 import { mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
-import { dirname } from "node:path";
+import { dirname, join } from "node:path";
 import { randomUUID } from "node:crypto";
 
 export const cap = 500_000;
@@ -10,6 +10,12 @@ export type Price = { type: "PER_CALL" | "PER_RESULT"; amount: number; flatFee?:
 type Entry = { estimate: number; actual?: number; runId?: string };
 type Ledger = { runs: Record<string, Entry>; stopped?: string };
 const path = "data/spend.json";
+
+export function storagePath(file: string) {
+  const state = process.env.SNAG_STATE_DIR;
+  return state && /^data\/(?:spend\.|public-usage\.|monid-cache\/|proof\/gemini-cache\/|sessions\/live-)/.test(file)
+    ? join(state,file.slice(5)) : file;
+}
 
 export function estimate(price: Price, expected: number) {
   if (!["PER_CALL", "PER_RESULT"].includes(price.type) ||
@@ -24,13 +30,14 @@ export function estimate(price: Price, expected: number) {
 
 export async function readJson<T>(file: string): Promise<T | undefined> {
   try {
-    return JSON.parse(await readFile(file, "utf8")) as T;
+    return JSON.parse(await readFile(storagePath(file), "utf8")) as T;
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
   }
 }
 
 export async function saveJson(file: string, value: unknown) {
+  file = storagePath(file);
   await mkdir(dirname(file), { recursive: true });
   const temp = `${file}.${randomUUID()}.tmp`;
   await writeFile(temp, JSON.stringify(value, null, 2) + "\n");

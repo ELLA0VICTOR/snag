@@ -1,0 +1,15 @@
+.git
+.next
+.env*
+node_modules
+*.tsbuildinfo
+DESIGN-SPEC.md
+index.html
+data/monid-cache
+data/proof
+data/spend.*
+data/public-usage.*
+data/sessions/live-*
+data/sessions/demo-airfryer.json
+data/sessions/demo-robot-vacuums.json
+data/sessions/demo-wireless-earbuds.json

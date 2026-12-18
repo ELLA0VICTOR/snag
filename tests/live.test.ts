@@ -41,7 +41,7 @@ vi.mock("../lib/monid", async importOriginal => ({
         state.files.set("ledger", { stopped: "Monid returned BLOCKED" });
         throw new Error("Monid returned BLOCKED");
       }
-      await receive({ runId: ref, actualCostUsd: args ? 0.045 : 0.015, cached: false });
+      await receive({ runId: ref, actualCostUsd: args ? expected * 0.0009 : 0.015, cached: false });
       if (!args) return { output: { organic_results: ["B000000001", "B000000002", "B000000003"].map(asin =>
         ({ asin, title: "Wireless earbuds " + asin, extracted_price: 25, rating: 4.5, reviews: 2000 })) } };
       const n = expected === 50 && args.asin.endsWith("1") && args.sortBy === "recent" ? 25 : expected;
@@ -98,23 +98,23 @@ it("opens a pasted link as a single shortlisted product and waits for Fetch", as
   const session = await createLiveSession("https://www.amazon.com/dp/B0CSZ7WBYW");
   expect(state.calls).toEqual(["product:B0CSZ7WBYW"]);
   expect(session.products).toEqual([expect.objectContaining({ asin: "B0CSZ7WBYW", role: "chosen" })]);
-  expect(liveCandidates(session).plan).toMatchObject({ expectedResults: 50, estimatedCostUsd: 0.045, costUsd: 0.00015 });
+  expect(liveCandidates(session).plan).toMatchObject({ expectedResults: 40, estimatedCostUsd: 0.036, costUsd: 0.00015 });
 });
 
-it("prices first, starts reviews on request, gives thin products a second pass, and persists completed evidence", async () => {
+it("prices first, starts reviews on request, and persists a full 40-review read", async () => {
   const session = await createLiveSession("Best budget wireless earbuds");
   expect(state.calls).toEqual(["search"]);
-  expect(liveCandidates(session).plan).toMatchObject({ cached: false, pricePerResult: 0.0009, estimatedCostUsd: 0.135 });
+  expect(liveCandidates(session).plan).toMatchObject({ cached: false, pricePerResult: 0.0009, estimatedCostUsd: 0.108 });
   await Promise.all([startEvidence(session.sid), startEvidence(session.sid)]);
   await vi.waitFor(async () => expect((await readLiveSession(session.sid))?.stage).toBe("ready"));
   const finished = (await readLiveSession(session.sid)) as LiveSession;
-  expect(state.calls).toEqual(["search", "B000000001:recent", "B000000002:recent", "B000000003:recent", "B000000001:helpful"]);
-  expect(finished.labels).toHaveLength(150);
-  expect(liveProgress(finished).reviewsRead).toEqual({ B000000001: 50, B000000002: 50, B000000003: 50 });
-  expect(liveProgress(finished).costUsd).toBe(0.195);
+  expect(state.calls).toEqual(["search", "B000000001:recent", "B000000002:recent", "B000000003:recent"]);
+  expect(finished.labels).toHaveLength(120);
+  expect(liveProgress(finished).reviewsRead).toEqual({ B000000001: 40, B000000002: 40, B000000003: 40 });
+  expect(liveProgress(finished).costUsd).toBe(0.123);
   expect(demoBoard(finished, false).receipts[0].cached).toBe(false);
   await startEvidence(session.sid);
-  expect(state.calls).toHaveLength(5);
+  expect(state.calls).toHaveLength(4);
 });
 
 it("halts a blocked collection without starting the next product or retrying", async () => {

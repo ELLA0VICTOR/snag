@@ -9,6 +9,8 @@ export type OpenState = {
   board?: BoardData; candidates?: CandidateData; rank?: RankResult; progress?: ProgressData; selection?: Selection;
   prefs: Record<string, Pref>; elapsed: number; question: string; busy: boolean; approved: boolean;
   newSpend: number; fromQuestion: string[];
+  choices?: { category:string; instant:boolean }[];
+  chooseCategory?: (category:string, instant:boolean) => void;
   setPref: (id: string, value: Pref) => void; openEvidence: (id: string, asin: string) => void;
   askFollowUp: (question: string) => void; loadEvidence: (asin?: string) => void;
   retry: () => void; cancel: () => void;

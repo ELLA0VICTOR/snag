@@ -6,5 +6,6 @@ node_modules/
 data/monid-cache/
 data/spend.json
 data/spend.lock
+data/public-usage.json
 data/proof/gemini-cache/
 data/sessions/live-*

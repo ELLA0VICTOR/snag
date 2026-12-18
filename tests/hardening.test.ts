@@ -109,7 +109,7 @@ it("offers navigable saved categories when a question has no close comparison",a
   const fetcher = vi.fn();
   vi.stubGlobal("fetch",fetcher);
   vi.stubEnv("SNAG_SAVED_ONLY","1");
-  const result = await ask("something for my kitchen");
+  const result = await ask("https://www.amazon.com/dp/B000000000");
   expect(result.notice).toContain("No close saved comparison");
   expect(result.notice).toContain('/app?sid=demo-airfryer-axesso');
   expect(result.notice).toContain("Saved categories");

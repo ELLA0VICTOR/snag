@@ -47,6 +47,7 @@ export function ToolWorkspace({ initial }: { initial: WorkspaceInitial }) {
         : <OpenStateContext.Provider value={{ board: state.board, candidates: state.candidates, prefs: state.prefs, rank: state.result?.ranking, elapsed: state.result?.elapsed ?? 0,
           question: state.question, busy: state.pending, approved: state.approved, selection: state.selection, progress: state.progress,
           newSpend: state.newSpend, fromQuestion: state.fromQuestion, cancel: state.reset, retry: state.retry ?? (() => state.collect()), setPref: state.updatePref, askFollowUp: state.followUp, loadEvidence: state.collect,
+          choices:state.choices, chooseCategory:(category,instant) => state.search(category,false,instant),
           openEvidence: (id,asin) => state.setSelection({id,asin}) }}>
           <Stream question={state.asked} program={history && !state.board ? "" : state.program} history={history}
             pending={state.pending} retrying={state.retrying} error={state.error} retry={state.retry} raw={Boolean(raw)} inspect={() => state.setInspecting(true)}

@@ -8,7 +8,7 @@ const results = {
   rank: "RankBoard()",
   matrix: "ProblemMatrix()",
 };
-export type ViewV4 = "candidates" | "board" | "followup";
+export type ViewV4 = "candidates" | "board" | "followup" | "clarify";
 
 export function answerProgram(choice: AnswerChoice = { kind: "results" }, matrixFirst = false, suggestions = true) {
   const rail = ["Priorities()", "CostMeter()"];
@@ -20,6 +20,7 @@ export function answerProgram(choice: AnswerChoice = { kind: "results" }, matrix
 }
 
 export function programsFor(view: ViewV4, board?: Pick<BoardData, "themes" | "products">, likely?: AnswerChoice) {
+  if (view === "clarify") return [stack(["Clarify()"])];
   if (view === "candidates") return [stack(["CostPlan()"])];
   const options = [answerProgram(), answerProgram({ kind: "results" }, true)];
   if (view === "followup" && board) {
@@ -44,6 +45,7 @@ export const v4Prompt = [
   "Compose Snag's screen by writing one OpenUI Lang program from the allowed values in the schema. Return it verbatim in the lang field.",
   "The controls already bind data. Never use numbers, amounts, invented identifiers or styled props. IDs are copied from the provided session.",
   "For initial questions use the cost plan. For a results board use Verdict, RankBoard, ProblemMatrix, Receipt and FollowUps.",
+  "For clarify use Clarify to ask one plain question and let the shopper pick a category.",
   "For a follow-up about a specific issue, choose ThemeFocus with the matching theme ID; for worst reviews or quote requests choose QuoteWall.",
   "For detailed queries about one named product, including whether it will last, choose ProductDossier with its ASIN. For other questions use the results layout.",
   "In a targeted follow-up include FollowUps when closely related comparisons could help. Use the answer alone for direct evidence requests.",

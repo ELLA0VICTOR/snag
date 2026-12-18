@@ -35,6 +35,7 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
   const [raw,setRaw] = useState(false);
   const [usage,setUsage] = useState<CompositionUsage>();
   const [notice,setNotice] = useState<SavedNotice>();
+  const [choices,setChoices] = useState<{ category:string; instant:boolean }[]>([]);
   const [selection,setSelection] = useState<Selection>();
   const [inspecting,setInspecting] = useState(false);
   const [pending,setPending] = useState(false);
@@ -74,8 +75,8 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
     });
   }
 
-  async function compose(value: string, view: ViewV4, signal: AbortSignal, savedOnly = false) {
-    const layout = await readLayout(value,view,sid.current,signal,() => setRetrying(true),savedOnly);
+  async function compose(value: string, view: ViewV4, signal: AbortSignal, savedOnly = false, preferSaved = false) {
+    const layout = await readLayout(value,view,sid.current,signal,() => setRetrying(true),savedOnly,preferSaved);
     signal.throwIfAborted();
     sid.current = layout.sid;
     return layout;
@@ -85,6 +86,7 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
     setRaw(!["template","saved"].includes(layout.usage.model));
     setUsage(layout.usage);
     if (layout.notice) setNotice(layout.notice);
+    setChoices(layout.choices ?? []);
     setProgram(layout.program);
     if (programsFor("board").includes(layout.program)) {
       try { localStorage.setItem(key + ":layout:" + layout.sid,JSON.stringify(layout)); } catch {}
@@ -103,7 +105,7 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
     accept(layout);
   }
 
-  function search(value: string, initialLoad = false) {
+  function search(value: string, initialLoad = false, preferSaved = false) {
     const normalized = value.trim();
     if (!normalized) return;
     if (!initialLoad) {
@@ -113,10 +115,11 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
       history.replaceState(null,"",preferenceHref(appHref(normalized),next));
     }
     setQuestion(normalized); setAsked(normalized); setApproved(false); setBoard(undefined); setCandidates(undefined);
-    setSelection(undefined); setProgress(undefined); setProgram(""); setRaw(false); setUsage(undefined); setNotice(undefined);
+    setSelection(undefined); setProgress(undefined); setProgram(""); setRaw(false); setUsage(undefined); setNotice(undefined); setChoices([]);
     run(async signal => {
-      const layout = await compose(normalized,"candidates",signal);
+      const layout = await compose(normalized,"candidates",signal,false,preferSaved);
       if (layout.notice) { await applySaved(layout,signal); return; }
+      if (layout.choices) { accept(layout); return; }
       const data = await readPayload<CandidateData>(fetch(sessionUrl(layout.sid,"candidates"),{ signal }));
       setCandidates(data);
       accept(layout);
@@ -239,7 +242,7 @@ export function useToolWorkspace(initial: WorkspaceInitial) {
     });
   }, [board,winner,question,prefs]);
 
-  return { question, asked, candidates, board, prefs, progress, program, raw, usage, selection, inspecting, pending, approved, retrying, error, status, recent, result, fromQuestion, winner, notice,
+  return { question, asked, candidates, board, prefs, progress, program, raw, usage, selection, inspecting, pending, approved, retrying, error, status, recent, result, fromQuestion, winner, notice,choices,
     simpler: usage?.model === "template" || board?.simplerLayout,
     search, collect, followUp, updatePref, reset, share, setSelection, setInspecting, retry: retry.current,
     newSpend: progress?.costUsd ?? board?.costUsd ?? candidates?.plan.costUsd ?? 0,

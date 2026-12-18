@@ -10,7 +10,7 @@ import { Card } from "./Card";
 import { useOpenState } from "./state";
 
 export function RankBoard() {
-  const { board, rank, prefs, loadEvidence, busy } = useOpenState();
+  const { board, rank, prefs, loadEvidence, busy, openEvidence } = useOpenState();
   const reduced = useClientMotion();
   if (!board || !rank) return null;
   const best = rank.products[0]?.penalty ?? 0;
@@ -24,9 +24,14 @@ export function RankBoard() {
         const blockers = board.stats.filter(stat => stat.asin === row.asin && stat.ratePer100 >= 3 && prefs[stat.themeId] === "dealbreaker")
           .map(stat => board.themes.find(item => item.id === stat.themeId)?.label).filter(Boolean);
         const thin = board.stats.find(stat => stat.asin === row.asin && stat.thin);
-        const more = thin && !board.demo && board.reviewsRead[row.asin] < 40 && !board.receipts.some(receipt =>
+        const more = thin && board.allowExtraRead && !board.receipts.some(receipt =>
           (receipt.input.body as { input?: { asin: string; maxPages: number }[] } | undefined)?.input?.some(value => value.asin === row.asin && value.maxPages === 10));
         return <motion.li layout={!reduced} transition={reduced ? { duration: 0 } : springs.layout} key={row.asin} data-product={row.asin} tabIndex={0}
+          onKeyDown={event => {
+            if (event.key !== "Enter" || event.target !== event.currentTarget || !problem) return;
+            event.preventDefault();
+            openEvidence(problem.themeId,row.asin);
+          }}
           className={"group relative grid min-h-[76px] grid-cols-[30px_40px_minmax(0,1fr)] items-center gap-3 rounded-[18px] border p-3.5 nav:grid-cols-[40px_40px_minmax(0,1fr)_minmax(105px,200px)_auto] nav:gap-4 nav:px-[18px] nav:py-4 "
             + (!i && !row.blocked ? "border-lime/40" : "border-hairline") + (row.blocked ? " opacity-[.62]" : "")}>
           <span className={"text-[22px] leading-[34px] tracking-[-.04em] nav:text-[28px] " + (!i && !row.blocked ? "text-lime" : "text-body")}>{i + 1}</span>

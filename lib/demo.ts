@@ -25,6 +25,7 @@ export function demoBoard(session: DemoSession, demo = true, createdAt?: string)
     createdAt: createdAt ?? evidence.recordedAt, demo,
     costUsd: demo ? 0 : Math.round(session.receipts.filter(receipt => !receipt.cached).reduce((sum, receipt) => sum + (receipt.actualCostUsd ?? 0), 0) * 1e6) / 1e6,
     simplerLayout: session.simplerLayout,
+    allowExtraRead: !demo && process.env.SNAG_PUBLIC_MODE !== "1",
   };
 }
 

@@ -2,7 +2,8 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useClientMotion, useClientReady } from "../ui/useClientMotion";
 import { getSituation } from "../../lib/situation";
-import { dateLabel, elapsedLabel, hitRate, productName, topProblem, usd } from "../../lib/presentation";
+import { dateLabel, elapsedLabel, hitRate, productName, topProblem, totalReviews, usd } from "../../lib/presentation";
+import { verdictSentence } from "../../lib/verdict-copy";
 import { duration } from "../../lib/motion";
 import { Button } from "../ui/Button";
 import { ProductLink, ProductPhoto } from "../ui/ProductIdentity";
@@ -23,10 +24,7 @@ export function Verdict() {
   const word = state === "single" && rank.verdict.kind === "Wait" ? "Skip" : rank.verdict.kind;
   const title = word === "Skip" ? "Skip the " + productName(board.products[0])
     : product && word !== "Wait" ? word + " the " + productName(product) : state === "all_blocked" ? "Hold off for now" : "Wait";
-  const reason = rank.verdict.reason === "all_blocked" ? "Every option crosses the cutoff on a selected deal-breaker."
-    : rank.verdict.reason === "thin" ? "The leading product needs more review evidence."
-    : state === "close" ? "The leading products are close. The problems you care about can change the order."
-    : rank.dealbreakers.length ? "This has the lowest combined rate on the deal-breakers you selected." : "This option has the lowest weighted penalty across the reported failures.";
+  const reason = verdictSentence(rank,board.products,board.stats,board.themes,prefs);
   return <Card name="Verdict" className="max-sm:py-[22px] sm:p-[30px]">
     <div data-situation={state}>
       <StateWord tone={word === "Buy" ? "good" : "bad"}>{word}</StateWord>
@@ -36,7 +34,7 @@ export function Verdict() {
           initial={reduced ? false : { opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={reduced ? undefined : { opacity: 0 }}
           transition={{ duration: reduced ? 0 : duration.swap }} className="text-[clamp(32px,3.6vw,48px)] leading-[1.04] tracking-[-.04em] text-balance">{title}</motion.h3></AnimatePresence>
       </div>
-      <p className="max-w-[640px] text-[17px] leading-[1.55] text-secondary max-sm:text-base">{reason}</p>
+      <p className="max-w-[640px] text-[17px] leading-[1.55] text-secondary max-sm:text-base" data-testid="verdict-sentence">{reason}</p>
       {product && <dl className="my-6 grid grid-cols-2 gap-2.5 nav:grid-cols-3">
         <div className="rounded-[14px] border border-hairline bg-ink/[.025] px-4 py-3.5"><dt className="mb-[3px] text-[12.5px] text-body">Price</dt><dd className="text-[19px] font-medium tracking-tight">{usd(product.priceUsd)}</dd></div>
         <div className="rounded-[14px] border border-hairline bg-ink/[.025] px-4 py-3.5"><dt className="mb-[3px] text-[12.5px] text-body">Listing says</dt><dd><Stars value={product.stars} count={product.ratingsTotal}/></dd></div>
@@ -58,7 +56,7 @@ export function Verdict() {
           })}
         </div>
       </details>}
-      <p className="mt-5 border-t border-hairline pt-3 font-mono text-[11px] text-body">Reviews read {dateLabel(board.recordedAt)} · Re-ranked in {elapsedLabel(ready ? elapsed : 0)}, with no AI call</p>
+      <p className="mt-5 border-t border-hairline pt-3 font-mono text-[11px] text-body">Based on {totalReviews(board.reviewsRead)} critical reviews · Read {dateLabel(board.recordedAt)} · Re-ranked in {elapsedLabel(ready ? elapsed : 0)}, with no AI call</p>
     </div>
   </Card>;
 }

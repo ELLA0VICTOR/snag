@@ -5,7 +5,9 @@ import { GeminiLabeler } from "./label";
 import { keywordThemes } from "./keyword-label";
 import { Monid, inspectedInput, type Inspection, type Receipt } from "./monid";
 import { axessoReviewsTool } from "./review-source";
-import { cap, dollars, estimate, readJson, readSpend, saveJson } from "./spend";
+import { cap, dollars, estimate, readJson, readSpend, saveJson, storagePath } from "./spend";
+import { dirname } from "node:path";
+import { claimFreshSearch } from "./public-usage";
 import type { DemoSession } from "./store";
 import { asinFrom, budgetFor, categoryFor } from "./shopping";
 
@@ -56,7 +58,11 @@ export function shoppingRequest(question: string) {
 
 const expectedReviewSpend = (tool: Inspection, products: number, count: number) => products * estimate(tool.price,count);
 
-export async function createLiveSession(question: string) {
+export function reviewDepth(availableMicros: number, fullCostMicros: number, reserveMicros = 150_000) {
+  return availableMicros + reserveMicros > 500_000 && availableMicros >= fullCostMicros ? 40 : 20;
+}
+
+export async function createLiveSession(question: string, visitor?: string) {
   const selection = shoppingRequest(question);
   const monid = monidClient();
   const reviewTool = { ...await monid.inspect(axessoReviewsTool, true), providerName: axessoReviewsTool.label };
@@ -71,11 +77,13 @@ export async function createLiveSession(question: string) {
     const slots = selection.asin ? 1 : 3;
     const searchCost = estimate(tool.price,1);
     const available = await monid.checkBudget(0);
-    const fullCost = searchCost + expectedReviewSpend(reviewTool,slots,50);
-    session.reviewLimit = process.env.MONID_LEAN_MODE === "1" || available < Math.max(250_000, fullCost) ? 20 : 50;
+    const fullCost = searchCost + expectedReviewSpend(reviewTool,slots,40);
+    session.reviewLimit = process.env.MONID_LEAN_MODE === "1" ? 20
+      : reviewDepth(available,fullCost,process.env.MONID_ALLOW_RESERVE === "1" ? 0 : 150_000);
     const planned = searchCost + expectedReviewSpend(reviewTool,slots,session.reviewLimit);
     if (planned > cap) throw new SessionError("The estimate exceeds the $0.50 limit for one search.", 409);
     await monid.checkBudget(planned);
+    if (visitor) await claimFreshSearch(visitor);
     if (selection.asin) {
       const input = inspectedInput(tool, "queryParams", { asin: selection.asin, amazon_domain: "amazon.com" });
       const result = await monid.run(tool, input, 1, receipt);
@@ -143,6 +151,7 @@ const jobs = globalThis as typeof globalThis & { snagEvidenceJobs?: Set<string> 
 const activeJobs = jobs.snagEvidenceJobs ??= new Set();
 
 export async function startEvidence(sid: string, extraAsin?: string) {
+  if (extraAsin && process.env.SNAG_PUBLIC_MODE === "1") throw new SessionError("This comparison already has its planned review read.",409);
   if (activeJobs.has(sid)) {
     const session = await readLiveSession(sid);
     if (session?.halted) throw new SessionError(session.error ?? "Monid stopped live calls.", 409);
@@ -160,8 +169,8 @@ export async function startEvidence(sid: string, extraAsin?: string) {
       throw new SessionError("That product has no additional planned review pass.", 400);
     }
     const key = process.env.GEMINI_API_KEY ?? "";
-    const lockPath = path(sid) + ".lock";
-    await mkdir("data/sessions", { recursive: true });
+    const lockPath = storagePath(path(sid) + ".lock");
+    await mkdir(dirname(lockPath), { recursive: true });
     const lock = await open(lockPath, "wx").catch((error: NodeJS.ErrnoException) => {
       if (error.code !== "EEXIST") throw error;
     });
@@ -221,7 +230,7 @@ async function collectEvidence(session: LiveSession, apiKey: string, extraAsin?:
     }
   }
   if (extraAsin) await pass("helpful", products, 10);
-  else if (session.reviewLimit === 20) await pass("recent", products, 2);
+  else if (session.reviewLimit === 20 || session.reviewLimit === 40) await pass("recent", products, session.reviewLimit / 10);
   else {
     await pass("recent", products);
     // A low wallet after the approved read still permits a board with the evidence already collected.

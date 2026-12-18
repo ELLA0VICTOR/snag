@@ -16,12 +16,14 @@ import { ThemeFocus } from "../app/ThemeFocus";
 import { QuoteWall } from "../app/QuoteWall";
 import { ProductDossier } from "../app/ProductDossier";
 import { PrioritiesRail } from "../app/PrioritiesRail";
+import { Clarify } from "../app/Clarify";
 
 function component(name: string, description: string, view: () => React.ReactNode) {
   return defineComponent({ name, description, props: z.object({}), component: () => createElement(view) });
 }
 
 const Plan = component("CostPlan", "Show the inspected review estimate and ask for approval.", CostPlan);
+const Clarification = component("Clarify", "Ask for one product category and offer category cards.", Clarify);
 const Progress = component("ReadingProgress", "Show the review fetch progress.", ReadingProgress);
 const Decision = component("Verdict", "Lead with the local verdict and the reason.", Verdict);
 const Ranking = component("RankBoard", "Show the locally ranked products.", RankBoard);
@@ -39,7 +41,7 @@ const Dossier = defineComponent({ name: "ProductDossier", description: "Show the
 const Workspace = defineComponent({
   name: "Workspace", description: "Arrange answer components and the priorities rail.",
   props: z.object({
-    sections: z.array(z.union([Plan.ref, Progress.ref, Decision.ref, Ranking.ref, Matrix.ref, Receipts.ref, Suggestions.ref, Evidence.ref, Quotes.ref, Theme.ref, Dossier.ref])),
+    sections: z.array(z.union([Plan.ref, Clarification.ref, Progress.ref, Decision.ref, Ranking.ref, Matrix.ref, Receipts.ref, Suggestions.ref, Evidence.ref, Quotes.ref, Theme.ref, Dossier.ref])),
     rail: z.array(z.union([Preferences.ref, Spend.ref])),
   }),
   component: ({ props }) => {
@@ -50,5 +52,5 @@ const Workspace = defineComponent({
   },
 });
 export const v4Library = createLibrary({ root: "Workspace", components: [
-  Workspace, Plan, Progress, Decision, Ranking, Matrix, Receipts, Suggestions, Preferences, Spend, Evidence, Quotes, Theme, Dossier,
+  Workspace, Plan, Clarification, Progress, Decision, Ranking, Matrix, Receipts, Suggestions, Preferences, Spend, Evidence, Quotes, Theme, Dossier,
 ] });

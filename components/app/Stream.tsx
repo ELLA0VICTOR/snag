@@ -26,7 +26,7 @@ export function Stream({ question, program, raw, pending, error, retry, inspect,
     {program && <div className={program === plan ? "rail:mr-[368px]" : undefined}>
       <Renderer key={program} library={v4Library} response={program} isStreaming={false}/>
     </div>}
-    {pending && <div className="rail:mr-[368px]"><Skeleton message={retrying ? "Gemini is busy. Retrying the layout…" : undefined}/></div>}
+    {pending && <div className="rail:mr-[368px]"><Skeleton message={history ? "Sorting reviews..." : retrying ? "Preparing your comparison…" : "Finding products…"}/></div>}
     {raw && !pending && <button className="w-fit font-mono text-xs text-secondary underline decoration-line underline-offset-4 hover:text-ink"
       onClick={inspect}>See what the model wrote</button>}
   </div>;

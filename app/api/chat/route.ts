@@ -8,13 +8,16 @@ import { sessionError } from "../../../lib/session-api";
 import { situationFixture } from "../../../lib/fixtures";
 import { compositionPrompt, layoutSchema, openUIProgram, type CompositionEvent } from "../../../lib/ui-composition";
 import { findSaved, readSavedSession } from "../../../lib/saved";
-import { savedLinkAsin } from "../../../lib/shopping";
+import { categoryFor, savedLinkAsin } from "../../../lib/shopping";
+import { clarifyOptions } from "../../../lib/clarify";
+import { visitorId } from "../../../lib/public-usage";
 
 const chatInput = z.object({
   sid: z.string().optional(),
   view: z.enum(["candidates", "board", "followup"]).optional(),
   design: z.literal(4).optional(),
   savedOnly: z.boolean().optional(),
+  preferSaved: z.boolean().optional(),
   fixture: z.enum(["clear", "close", "thin", "all_blocked", "single"]).optional(),
   messages: z.array(z.object({
     role: z.enum(["user", "assistant", "system"]),
@@ -76,6 +79,7 @@ export async function POST(request: Request) {
   const question = body.success && body.data.messages.findLast(message => message.role === "user")?.content.trim();
   if (!body.success || !question) return Response.json({ error: "An input message is required." }, { status: 400 });
   const { sid, view, fixture, design } = body.data;
+  if (process.env.SNAG_PUBLIC_MODE === "1" && design !== 4) return Response.json({ error:"Open the Snag workspace to start a search." },{ status:400 });
   const showBoard = view === "board" || (view === undefined && Boolean(sid));
   try {
     if (design === 4) {
@@ -83,6 +87,11 @@ export async function POST(request: Request) {
       if (body.data.savedOnly) {
         const stopped = sid ? await readLiveSession(sid) : undefined;
         return savedAnswer(question,stopped?.error ?? "Fresh evidence could not be collected.");
+      }
+      if (!sid && body.data.preferSaved) return savedAnswer(question,"Ready from saved review evidence.");
+      if (!sid && phase === "candidates" && !categoryFor(question) && !/(?:https?:\/\/|amazon\.com\/)/i.test(question)) {
+        const { options } = await findSaved(question);
+        return composeV4(request,await loadDemoSession(),"clarify",question,true,clarifyOptions(question,options));
       }
       if (sid === demoSid || (!sid && process.env.DEMO_MODE === "1")) {
         return composeV4(request, await loadDemoSession(), phase, question, true);
@@ -98,7 +107,7 @@ export async function POST(request: Request) {
         if (session) return savedV4({ reason:"This listing already has saved review evidence.", date:demoEvidence(session).recordedAt },session);
       }
       let data;
-      try { data = sid ? await readLiveSession(sid) : await createLiveSession(question); }
+      try { data = sid ? await readLiveSession(sid) : await createLiveSession(question,visitorId(request)); }
       catch (error) {
         if (sid) throw error;
         return savedAnswer(question,error instanceof Error ? error.message : "Fresh review reads are unavailable.");
@@ -120,7 +129,7 @@ export async function POST(request: Request) {
     if (process.env.DEMO_MODE === "1") {
       return demoResponse(sid ?? demoSid, session => compose(request, session, "demo", showBoard, question));
     }
-    const session = sid ? await readLiveSession(sid) : await createLiveSession(question);
+    const session = sid ? await readLiveSession(sid) : await createLiveSession(question,visitorId(request));
     if (!session) throw new SessionError("Session not found.", 404);
     if (showBoard && session.stage !== "ready") throw new SessionError("Evidence is still being prepared.", 409);
     return compose(request, session, "live", showBoard, question);

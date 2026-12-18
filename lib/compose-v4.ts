@@ -6,6 +6,7 @@ import type { DemoSession } from "./store";
 import type { CompositionEvent, CompositionUsage, SavedNotice } from "./ui-composition";
 import { cacheKey } from "./monid";
 import { readJson, saveJson } from "./spend";
+import type { clarifyOptions } from "./clarify";
 
 type Layout = { lang: string; usage: CompositionUsage };
 const composing = new Map<string,Promise<Layout>>();
@@ -18,8 +19,9 @@ export function savedV4(notice: SavedNotice, session?: DemoSession) {
   return new Response(events,{ headers:{ "Content-Type":"application/x-ndjson", "Cache-Control":"no-store", "X-Snag-Session":session?.sid ?? "" } });
 }
 
-export function composeV4(request: Request, session: DemoSession, view: ViewV4, question: string, recorded: boolean) {
-  const board = view === "candidates" ? undefined : demoBoard(session, recorded);
+export function composeV4(request: Request, session: DemoSession, view: ViewV4, question: string, recorded: boolean,
+  choices?: ReturnType<typeof clarifyOptions>) {
+  const board = view === "candidates" || view === "clarify" ? undefined : demoBoard(session, recorded);
   const intent = view === "followup" && board ? followUpIntent(question, board.themes, board.products) : undefined;
   const schema = v4Schema(view,board,intent);
   const fallback = programsFor(view,board,intent)[0];
@@ -36,6 +38,7 @@ export function composeV4(request: Request, session: DemoSession, view: ViewV4, 
       const send = (event: CompositionEvent) => { if (!signal.aborted) controller.enqueue(encoder.encode(line(event))); };
       let usage = noCalls("template") as CompositionUsage;
       try {
+        if (choices) send({ type:"clarify", choices });
         const cached = await readJson<Layout>(file).catch(() => undefined);
         if (cached && schema.safeParse({ lang:cached.lang }).success) {
           send({ type:"delta", text:cached.lang + "\n" });
@@ -75,6 +78,6 @@ export function composeV4(request: Request, session: DemoSession, view: ViewV4, 
   });
   return new Response(stream, { headers: {
     "Content-Type": "application/x-ndjson; charset=utf-8", "Cache-Control": "no-store",
-    "X-Snag-Session": session.sid, "X-Snag-Mode": recorded ? "demo" : "live", "X-Snag-Category": session.category,
+    "X-Snag-Session": choices ? "" : session.sid, "X-Snag-Mode": recorded ? "demo" : "live", "X-Snag-Category": session.category,
   } });
 }

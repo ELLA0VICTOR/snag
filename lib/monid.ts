@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
 import { mkdir, open, unlink } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
-import { assertBudget, cap, dollars, estimate, readJson, readSpend, reserve, saveJson, saveSpend, spendTotals, type Price } from "./spend";
+import { assertBudget, cap, dollars, estimate, readJson, readSpend, reserve, saveJson, saveSpend, spendTotals, storagePath, type Price } from "./spend";
+import { dirname } from "node:path";
 
 export type Endpoint = { provider: string; endpoint: string; providerName?: string; description?: string };
 export type Field = { type?: string; description?: string; title?: string; enum?: unknown[]; default?: unknown; minimum?: number; maximum?: number; items?: Field };
@@ -62,7 +63,6 @@ export function cacheKey(provider: string, endpoint: string, input: unknown) {
   return createHash("sha256").update(JSON.stringify([provider, endpoint, canonical(input)])).digest("hex");
 }
 const cachePath = (key: string) => `data/monid-cache/${key}.json`;
-const lockPath = "data/spend.lock";
 
 function normalizePrice(price: RawPrice): Price {
   const usd = (value: Usd) => typeof value === "number" ? value : value.currency === "USD" ? value.value : NaN;
@@ -88,7 +88,8 @@ export function inspectedInput(tool: Inspection, group: "body" | "queryParams", 
 }
 
 async function locked<T>(fn: () => Promise<T>) {
-  await mkdir("data", { recursive: true });
+  const lockPath = storagePath("data/spend.lock");
+  await mkdir(dirname(lockPath), { recursive: true });
   const lock = await open(lockPath, "wx").catch((error: NodeJS.ErrnoException) => {
     if (error.code === "EEXIST") throw new Error("Monid request lock exists. Check any active proof process before clearing it.");
     throw error;

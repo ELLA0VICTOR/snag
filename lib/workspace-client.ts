@@ -15,9 +15,9 @@ export async function readPayload<T>(request: Promise<Response>) {
   return json as T;
 }
 
-export async function readLayout(question: string, view: ViewV4, sid: string, signal: AbortSignal, retrying: () => void, savedOnly = false) {
+export async function readLayout(question: string, view: ViewV4, sid: string, signal: AbortSignal, retrying: () => void, savedOnly = false, preferSaved = false) {
   const reply = await fetch("/api/chat", { method: "POST", signal, headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ design: 4, sid: sid || undefined, view, savedOnly, messages: [{ role: "user", content: normalizeQuestion(question) }] }) });
+    body: JSON.stringify({ design: 4, sid: sid || undefined, view, savedOnly, preferSaved, messages: [{ role: "user", content: normalizeQuestion(question) }] }) });
   if (!reply.ok) {
     const failure = await reply.json();
     throw new RequestError(failure.error ?? "The layout is unavailable.", failure.halted);
@@ -29,6 +29,7 @@ export async function readLayout(question: string, view: ViewV4, sid: string, si
   let program = "";
   let usage: CompositionUsage | undefined;
   let notice: SavedNotice | undefined;
+  let choices: Extract<CompositionEvent,{ type:"clarify" }>["choices"] | undefined;
   for (;;) {
     const { value, done } = await reader.read();
     buffer += decoder.decode(value, { stream: !done });
@@ -38,6 +39,7 @@ export async function readLayout(question: string, view: ViewV4, sid: string, si
       const event = JSON.parse(line) as CompositionEvent;
       if (event.type === "retrying") retrying();
       if (event.type === "saved") notice = event.notice;
+      if (event.type === "clarify") choices = event.choices;
       if (event.type === "error") throw new RequestError(event.message);
       if (event.type === "delta") program += event.text;
       if (event.type === "done") usage = event.usage;
@@ -45,7 +47,7 @@ export async function readLayout(question: string, view: ViewV4, sid: string, si
     if (done) break;
   }
   if (!usage || (!program.trim() && !notice)) throw new RequestError("The layout was incomplete. Try again.");
-  return { sid: reply.headers.get("x-snag-session") ?? sid, program: program.trimEnd(), usage, notice };
+  return { sid: reply.headers.get("x-snag-session") ?? sid, program: program.trimEnd(), usage, notice, choices };
 }
 
 export function waitForPoll(signal: AbortSignal) {

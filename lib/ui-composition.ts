@@ -69,6 +69,7 @@ export type CompositionUsage = { calls: number; http429: number; http503: number
 export type SavedNotice = { reason: string; date?: string; options?: { sid: string; category: string }[] };
 export type CompositionEvent =
   | { type: "retrying" }
+  | { type: "clarify"; choices: { category: string; instant: boolean }[] }
   | { type: "saved"; notice: SavedNotice }
   | { type: "delta"; text: string }
   | { type: "done"; usage: CompositionUsage }

@@ -98,7 +98,7 @@ Set local configuration in `.env.local` and restart the Next.js server after cha
 | `SNAG_LAYOUT_MODEL` | Optional `flash` or `lite` override for provider verification. Normal order is Flash-Lite, Flash, then other listed text models with a verified free tier. |
 | `MONID_START_BALANCE` | USD balance before entries in the local spend ledger. Used only when the wallet route is unsupported. |
 | `MONID_ALLOW_RESERVE=1` | Allows the live app to spend the last $0.15 of available credit. Keep off to protect that reserve. |
-| `MONID_LEAN_MODE=1` | Reads up to 20 critical reviews per product. Snag also selects this mode automatically when the amount available above reserve is below $0.25. |
+| `MONID_LEAN_MODE=1` | Reads up to 20 critical reviews per product. Otherwise Snag plans for 40 while the wallet is above $0.50 and the full estimate fits, or 20 while the wallet can still cover a lean read. |
 | `MONID_LEDGER_LIMIT_USD` | Optional cumulative cap for billed and reserved amounts recorded in this deployment's local ledger. |
 
 ## How Snag works
@@ -173,7 +173,7 @@ The server owns provider credentials, review collection, validation, and billing
 - **Review evidence.** Snag inspects **Amazon Reviews Scraper (Axesso)** before planning a live read. Checkpoint D recorded **$0.0009 per review**. At that price, 150 review results estimate to **$0.135** before search charges. A helpful-sort retry or an approved extra pass can add to the cost.
 - **Spend guard.** The server checks wallet balance, protects **$0.15** by default, and applies a **$0.50** cap per search. The ledger tracks billed costs and outstanding reservations. If the wallet cannot cover fresh evidence, Snag opens the closest saved category that fits the requested budget, or offers the saved categories. Receipts include the run ID, result count, and billed amount. [Checkpoint D billing reconciliation](data/proof/checkpoint-d/billing-check.json)
 - **Storage.** Recorded air-fryer, earbuds, robot-vacuum, electric-toothbrush, portable-blender, office-chair, kids-tablet, and running-shoe sessions are checked in. New live sessions, Monid caches, the spend ledger, and Gemini caches are local and git-ignored. Recent-search metadata is stored in the browser. Reopening a live session by link requires the same server to retain that session.
-- **Hosting.** Run the production build on a Node.js server with a writable, persistent `data/` directory for live evidence jobs and receipts. Live mode uses the server's provider keys and has no sign-in layer, so run it in an environment where you control access.
+- **Hosting.** Run the production image on one long-running Node.js instance. Wire persistent state and public daily search limits before serving live reads. [Deployment steps](design/deploy.md)
 
 ## Testing and CI
 
