@@ -96,3 +96,18 @@ it("can use the reserve only with the explicit override", async () => {
   const fetcher = vi.fn<typeof fetch>().mockResolvedValue(wallet(0.1));
   await expect(new Monid("fixture",fetcher,true).checkBudget(40_000)).resolves.toBe(100_000);
 });
+
+it("downloads a Monid result file, refreshes an expired link without resubmitting, and caches the result", async () => {
+  const stale = "https://sfs.monid.ai/expired";
+  const fresh = "https://sfs.monid.ai/fresh";
+  const completed = (download_link: string) => run("COMPLETED",{
+    providerResponse:{ httpStatus:200 },billing:{ actualCost:900 },output:{ data:{ download_link } },
+  });
+  const fetcher = vi.fn<typeof fetch>().mockResolvedValueOnce(wallet(0.8)).mockResolvedValueOnce(completed(stale))
+    .mockResolvedValueOnce(Response.json({}, { status:403 })).mockResolvedValueOnce(completed(fresh)).mockResolvedValueOnce(Response.json({ organic_results:[1] }));
+  const monid = new Monid("fixture",fetcher,true);
+  expect((await monid.run(tool,input,1)).output).toEqual({ organic_results:[1] });
+  expect((await monid.run(tool,input,1)).receipt.cached).toBe(true);
+  expect(requests(fetcher)).toEqual(["/v1/wallet/balance","/v1/run","/expired","/v1/runs/review-run","/fresh"]);
+  expect(fetcher.mock.calls[4][1]?.headers).toBeUndefined();
+});
