@@ -1,5 +1,6 @@
 import { dateLabel, productName, usd } from "../../lib/presentation";
 import type { Product, Review } from "../../lib/rates";
+import { searchCapUsd } from "../../lib/review-source";
 import { Reveal } from "./Reveal";
 
 function Illustration({ coins = false }: { coins?: boolean }) {
@@ -21,7 +22,7 @@ function Illustration({ coins = false }: { coins?: boolean }) {
     </svg>
   </div>;
 }
-export function Evidence({ product, review, rate, calls, reviews, billed }: { product: Product; review?: Review; rate: string; calls: number; reviews: number; billed: number }) {
+export function Evidence({ product, review, rate, calls, reviews, billed, pricePerReview }: { product: Product; review?: Review; rate: string; calls: number; reviews: number; billed: number; pricePerReview: number | null }) {
   return <section id="proof" className="mx-auto max-w-wrap px-page pt-[clamp(40px,6vw,90px)] pb-section">
     <Reveal className="mb-[clamp(40px,6vw,80px)] grid justify-items-center gap-5 text-center">
       <p className="flex items-center gap-3 font-mono text-xs tracking-[.14em] text-body uppercase before:h-px before:w-[18px] before:bg-faint">Evidence, not vibes</p>
@@ -36,14 +37,14 @@ export function Evidence({ product, review, rate, calls, reviews, billed }: { pr
       </article></Reveal>
       <Reveal delay={.12}><article className="group h-full border border-hairline bg-card transition-transform hover:-translate-y-1">
         <Illustration coins/><div className="px-[clamp(24px,3vw,40px)] pb-[clamp(28px,3vw,40px)]"><h3 className="text-[clamp(26px,2.4vw,36px)] leading-[1.1] tracking-[-.035em]">See the cost before it runs</h3>
-        <p className="mt-3 max-w-[420px] text-[17px] leading-[1.55] text-body">Snag shows how many reviews it will read and what that costs, then a receipt of every call. It refuses anything over $0.50.</p>
-        <p className="mt-[22px] border-t border-hairline pt-4 text-[14.5px] text-secondary"><span className="mb-1.5 block font-mono text-xs text-body">Last search · {calls} calls · {reviews} reviews</span><span className="text-lime">{usd(billed,4)}</span> total at $0.0009 per Axesso review.</p></div>
+        <p className="mt-3 max-w-[420px] text-[17px] leading-[1.55] text-body">Snag shows how many reviews it will read and what that costs, then a receipt of every call. It refuses anything over {usd(searchCapUsd)}.</p>
+        <p className="mt-[22px] border-t border-hairline pt-4 text-[14.5px] text-secondary"><span className="mb-1.5 block font-mono text-xs text-body">Last search · {calls} calls · {reviews} reviews</span><span className="text-lime">{usd(billed,4)}</span> total{pricePerReview !== null && ` at ${usd(pricePerReview,4)} per Axesso review`}.</p></div>
       </article></Reveal>
     </div>
     <div className="mt-[clamp(60px,7vw,100px)] grid border-t border-hairline nav:grid-cols-3">
       {[
         ["Search", "Find the top three", "Snag finds the best-selling products that match what you asked for, inside your budget."],
-        ["Read", "Read only the bad reviews", "About 50 critical reviews per product, sorted into the problems people actually report."],
+        ["Read", "Read only the bad reviews", "Critical reviews are sorted into the problems people actually report."],
         ["Rank", "Rank by your deal-breakers", "You say what you can't live with. The ranking updates instantly, with the evidence one tap away."],
       ].map(([label,title,copy],i) => <Reveal delay={i*.1} key={label} className={"pt-[34px] nav:pr-7 " + (i ? "mt-7 border-t border-hairline nav:mt-0 nav:border-t-0 nav:border-l nav:pl-7" : "")}>
         <span className="font-mono text-xs text-lime uppercase">0{i+1} · {label}</span><h3 className="mt-4 mb-2.5 text-[22px] font-medium tracking-[-.025em]">{title}</h3><p className="text-base text-body">{copy}</p>

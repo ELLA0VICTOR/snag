@@ -60,6 +60,18 @@ try {
       await page.getByRole("heading",{name:"What kind of product are you looking for?"}).waitFor();
       assert.equal(await page.getByText("Instant results",{exact:true}).count(),3);
     });
+    if (process.env.SNAG_PROOF_PREVIEW === "1") {
+      await proof("saved-link",width,async page => {
+        await page.goto(base + "/app?q=" + encodeURIComponent("https://www.amazon.com/dp/B0C33CHG99"));
+        await page.getByTestId("verdict-sentence").waitFor();
+        assert.equal(await page.getByTestId("ranked-products").locator("[data-product]").count(),1);
+      });
+      await proof("fresh-paused",width,async page => {
+        await page.goto(base + "/app?q=air+fryer+under+%24100");
+        await page.getByText("Fresh review reads are paused.").waitFor();
+        await page.getByTestId("verdict-sentence").waitFor();
+      });
+    }
     if (process.env.SNAG_PROOF_LINK_SESSION) {
       await proof("pasted-link",width,async page => {
         await page.goto((process.env.SNAG_PROOF_LINK_URL || base) + "/app?sid=" + process.env.SNAG_PROOF_LINK_SESSION);

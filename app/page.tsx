@@ -25,7 +25,8 @@ export default async function LandingPage() {
       <ScrollLitText rating={product.stars?.toFixed(1) ?? "high rating"} problem={name}/>
       <Stat product={product} problem={name} denominator={Math.max(1, Math.round(100 / problem.ratePer100))}/>
       <Evidence product={product} review={board.reviews[problem.quoteIds[0]]} rate={hitRate(problem.ratePer100)}
-        calls={board.receipts.length} billed={board.historicalCostUsd} reviews={totalReviews(board.reviewsRead)}/>
+        calls={board.receipts.length} billed={board.historicalCostUsd} reviews={totalReviews(board.reviewsRead)}
+        pricePerReview={board.receipts.find(receipt => receipt.priceType === "PER_RESULT")?.priceAmount ?? null}/>
       <Cta/>
     </main>
     <Footer/>

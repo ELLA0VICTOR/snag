@@ -3,6 +3,7 @@ import { dateLabel, totalReviews, usd } from "../../lib/presentation";
 import { Icon } from "../ui/Icons";
 import { Card } from "./Card";
 import { useOpenState } from "./state";
+import { searchCapUsd } from "../../lib/review-source";
 
 export function Receipt() {
   const { board, newSpend } = useOpenState();
@@ -19,7 +20,7 @@ export function Receipt() {
         <dd className="col-span-2 font-mono break-all text-body">{receipt.endpoint} · {receipt.runId ?? "Run ID unavailable"}</dd>
         <dd className="col-span-2 text-body">{receipt.resultCount ?? "Unknown"} results · {usd(receipt.priceAmount,4)} per {receipt.priceType === "PER_RESULT" ? "review" : "call"} · {dateLabel(receipt.startedAt)}{receipt.cached && " · Saved"}</dd>
       </div>)}</dl>
-      <p className="flex items-center gap-1.5 border-t border-hairline pt-3 text-xs text-body"><Icon name="shield" className="size-3.5 text-lime"/>$0.50 request guard · {usd(newSpend,4)} new spend</p>
+      <p className="flex items-center gap-1.5 border-t border-hairline pt-3 text-xs text-body"><Icon name="shield" className="size-3.5 text-lime"/>{usd(searchCapUsd)} request guard · {usd(newSpend,4)} new spend</p>
     </details>
   </Card>;
 }
