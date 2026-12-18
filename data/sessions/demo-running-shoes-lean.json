@@ -1,0 +1,1392 @@
+{
+  "sid": "demo-running-shoes-lean",
+  "query": "running shoes",
+  "category": "running shoes",
+  "products": [
+    {
+      "asin": "B0DPHV2SVJ",
+      "title": "Men's Revolution 8 Road Running Shoes",
+      "priceUsd": 45,
+      "stars": 4.4,
+      "ratingsTotal": 6300,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.06,
+        "2": 0.02,
+        "3": 0.06,
+        "4": 0.12,
+        "5": 0.74
+      },
+      "url": "https://www.amazon.com/dp/B0DPHV2SVJ",
+      "imageUrl": "https://m.media-amazon.com/images/I/61+4HuCd9yL._AC_UL320_.jpg"
+    },
+    {
+      "asin": "B087TPWKFJ",
+      "title": "Men's Charged Assert 9 Running Shoe",
+      "priceUsd": 39.99,
+      "stars": 4.6,
+      "ratingsTotal": 59300,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.03,
+        "2": 0.01,
+        "3": 0.05,
+        "4": 0.14,
+        "5": 0.77
+      },
+      "url": "https://www.amazon.com/dp/B087TPWKFJ",
+      "imageUrl": "https://m.media-amazon.com/images/I/414egjgn-uL._AC_UL320_.jpg"
+    },
+    {
+      "asin": "B0DM37H7G6",
+      "title": "Men's Adrenaline GTS 25 Running Shoe",
+      "priceUsd": 109.95,
+      "stars": 4.6,
+      "ratingsTotal": 3400,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.05,
+        "2": 0.02,
+        "3": 0.04,
+        "4": 0.08,
+        "5": 0.81
+      },
+      "url": "https://www.amazon.com/dp/B0DM37H7G6",
+      "imageUrl": "https://m.media-amazon.com/images/I/81TMcoN7-PL._AC_UL320_.jpg"
+    }
+  ],
+  "reviews": {
+    "B0DPHV2SVJ/R82CAEJIQ0ULI": {
+      "id": "B0DPHV2SVJ/R82CAEJIQ0ULI",
+      "asin": "B0DPHV2SVJ",
+      "title": "Bought my last pair",
+      "text": "I used to love this series of running shoes. I was super excited when I found a size that fit and I would just keep buying the next series when I needed new shoes. Unfortunately somewhere around the Revolution 6, the shoes would start squeaking after very little wear. Every time I bought a new pair, the squeaking seemed to start even earlier than the last pair! I finally gave up and stopped buying them, which was a sad day because I could always count on the sizing to stay the same, which allowed me to buy them online to get a good sale price.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 16, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R82CAEJIQ0ULI",
+      "variant": "",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R2IYQ2IBO8GEC4": {
+      "id": "B0DPHV2SVJ/R2IYQ2IBO8GEC4",
+      "asin": "B0DPHV2SVJ",
+      "title": "Defective sole",
+      "text": "Comfortable and decent looking but something in the sole broke and created a clicking sound with each step. Intolerable and had to throw the shoes out...maybe a lemon but won't but them again.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2IYQ2IBO8GEC4",
+      "variant": "",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R2VNV08F4G2L7T": {
+      "id": "B0DPHV2SVJ/R2VNV08F4G2L7T",
+      "asin": "B0DPHV2SVJ",
+      "title": "Don't buy",
+      "text": "Shoe is poorly made came apart after 2 months",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2VNV08F4G2L7T",
+      "variant": "Size: 10, Color: Black/White-dark Smoke Grey-iron Grey (Real Tree)",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R2MEUYV8HDSYNS": {
+      "id": "B0DPHV2SVJ/R2MEUYV8HDSYNS",
+      "asin": "B0DPHV2SVJ",
+      "title": "Tengo algún tipo de garantía?",
+      "text": "Las zapatillas ya se rompieron se deshilacharon tengo algún tipo de garantía",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2MEUYV8HDSYNS",
+      "variant": "Size: 9.5, Color: Black/White/Black",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R28W7YJB5S7B9C": {
+      "id": "B0DPHV2SVJ/R28W7YJB5S7B9C",
+      "asin": "B0DPHV2SVJ",
+      "title": "These are horrible they are not comfortable at all",
+      "text": "These are horrible they are not comfortable at all i threw them in the trash after 3 days Chinese junk!!!!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R28W7YJB5S7B9C",
+      "variant": "Size: 10.5, Color: Black/Anthracite",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/RZN0R5X5IW9W2": {
+      "id": "B0DPHV2SVJ/RZN0R5X5IW9W2",
+      "asin": "B0DPHV2SVJ",
+      "title": "Small for big feet",
+      "text": "Not good for big feet. The heel doesn't sit well. I believe part of the issue is the shoe doesn't go up enough around the heel to keep a grip. It is also very tight fitting all around. This was purchased because it looked very similar to another pair of shoes I have, but they are not the same.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RZN0R5X5IW9W2",
+      "variant": "Size: 13 X-Wide, Color: Black/White/Black",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R3JB2NW0K2QFVS": {
+      "id": "B0DPHV2SVJ/R3JB2NW0K2QFVS",
+      "asin": "B0DPHV2SVJ",
+      "title": "Garbage! Have hole already!",
+      "text": "Garbage they already have a hole in them, the material is like paper. Waste of money so disappointing!!!!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3JB2NW0K2QFVS",
+      "variant": "Size: 8.5, Color: Black/Anthracite",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R2ZDCP2R7NJILX": {
+      "id": "B0DPHV2SVJ/R2ZDCP2R7NJILX",
+      "asin": "B0DPHV2SVJ",
+      "title": "Soles detached after first month of wear",
+      "text": "Soles detached after first month of wear. No surprise Nike is struggling. These are not well made.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2ZDCP2R7NJILX",
+      "variant": "",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R23783J9378U3W": {
+      "id": "B0DPHV2SVJ/R23783J9378U3W",
+      "asin": "B0DPHV2SVJ",
+      "title": "Terrible shoe ripped in three weeks",
+      "text": "Terrible shoe ripped in three weeks. I don’t even walk a lot. And terrible customer service from Amazon as well.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R23783J9378U3W",
+      "variant": "Size: 9, Color: Black/Anthracite",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R1MGPUWQBB8B91": {
+      "id": "B0DPHV2SVJ/R1MGPUWQBB8B91",
+      "asin": "B0DPHV2SVJ",
+      "title": "Junk",
+      "text": "Lasted less than a month before they started to fall apart",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 3, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1MGPUWQBB8B91",
+      "variant": "",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R3CMO9GA6Y70X3": {
+      "id": "B0DPHV2SVJ/R3CMO9GA6Y70X3",
+      "asin": "B0DPHV2SVJ",
+      "title": "I did return this item it was the wrong size in the box not what I ordered",
+      "text": "I did return this item it was the wrong size in the box not what I ordered. I did wear them for a day but noticed my feet were hurting and saw that the size was wrong",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3CMO9GA6Y70X3",
+      "variant": "Size: 10.5, Color: Black/Anthracite",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/RUBYOR5BLUSN": {
+      "id": "B0DPHV2SVJ/RUBYOR5BLUSN",
+      "asin": "B0DPHV2SVJ",
+      "title": "Too small",
+      "text": "Had to return this item, I bought my size and it came 2 sizes too small",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RUBYOR5BLUSN",
+      "variant": "Size: 9.5, Color: Off White/Light Current Blue-vast Grey",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R14INJNAYKC07H": {
+      "id": "B0DPHV2SVJ/R14INJNAYKC07H",
+      "asin": "B0DPHV2SVJ",
+      "title": "Their pretty but that’s all I know",
+      "text": "I bought wrong size. I like the men’s better but was wrong about the size & was 1 day too late to return them so stuck w 2pair of brand new never will be worn shoes",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R14INJNAYKC07H",
+      "variant": "Size: 8 X-Wide, Color: Black/White/Black",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R1CHG15W4PY9TA": {
+      "id": "B0DPHV2SVJ/R1CHG15W4PY9TA",
+      "asin": "B0DPHV2SVJ",
+      "title": "Cheap Garbage",
+      "text": "I have owned these shoes as a casual secondary running shoe for 2 months now and may have worn them 10 times very lightly, no actual endurance training. The toe box is wide which I appreciate but the overall quality of the shoe is terrible. I contacted Nike to get a refund since the return window with amazon had closed since the outsole was separating on both shoes in different spots. Doing further research, apparently thats a known issue with those shoes. Don't think about buying them because Nike is a good brand and they look pretty sharp on the pictures. You will be very surprised by how bad this shoe actually is. Not sure how anyone that was actually worn them more than twice can give them a good review. You can't even wear them for a full day at the zoo with kids without having your feet hurting. The name \"road running shoes\" in the title is very misleading as well. this is a budget casual shoe at best! If you consider buying these to actually run in, you might as well run in crocs. You will have a better experience and they might even last longer, too :-)",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 23, 2026",
+      "verified": true,
+      "helpfulVotes": 5,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1CHG15W4PY9TA",
+      "variant": "Size: 12.5, Color: Black/Red Orbit-university Red",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R33WQ0748IC270": {
+      "id": "B0DPHV2SVJ/R33WQ0748IC270",
+      "asin": "B0DPHV2SVJ",
+      "title": "Don't last long",
+      "text": "Bought in April. I don't wear them everyday. They already have a tear in the side. Good thing they have a 2 wear warranty.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R33WQ0748IC270",
+      "variant": "",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R35P05T9IA1K07": {
+      "id": "B0DPHV2SVJ/R35P05T9IA1K07",
+      "asin": "B0DPHV2SVJ",
+      "title": "Falling apart after 3 months",
+      "text": "3 months in, on an alternating pair not worn daily, and they are falling apart. Both toe tabs have detached and the shoe is breaking away from the sole. Not used for athletics, just school and daily life.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 20, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R35P05T9IA1K07",
+      "variant": "Size: 12 X-Wide, Color: Black/White/Black",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R2PI2LDDCA1CY6": {
+      "id": "B0DPHV2SVJ/R2PI2LDDCA1CY6",
+      "asin": "B0DPHV2SVJ",
+      "title": "Mehhh",
+      "text": "Their cost-effective and they’re relatively comfortable however, I’ve been wearing them roughly 2 weeks and the insoles are already coming out and coming apart",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 19, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2PI2LDDCA1CY6",
+      "variant": "",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R28HVB7EW7GQ9K": {
+      "id": "B0DPHV2SVJ/R28HVB7EW7GQ9K",
+      "asin": "B0DPHV2SVJ",
+      "title": "Terrible packing",
+      "text": "Shoes were as described and fit perfectly. However, packaging upon delivery, terrible. The shoebox had no packaging whatsoever. I ordered this as a Christmas gift and it was spoiled due to lack of packaging.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 18, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R28HVB7EW7GQ9K",
+      "variant": "Size: 10.5, Color: Black/White/Black",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/R3CU6RUR2IAWJA": {
+      "id": "B0DPHV2SVJ/R3CU6RUR2IAWJA",
+      "asin": "B0DPHV2SVJ",
+      "title": "They start falling apart after less than 2 months",
+      "text": "They start falling apart after less than 2 months. The mesh along the side tears and begins falling apart. Terrible build quality and terrible value.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 16, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3CU6RUR2IAWJA",
+      "variant": "Size: 14, Color: White/Black/Pure Platinum",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B0DPHV2SVJ/RKRZCQNIPVAEN": {
+      "id": "B0DPHV2SVJ/RKRZCQNIPVAEN",
+      "asin": "B0DPHV2SVJ",
+      "title": "4 Months of Wear - Coming Apart",
+      "text": "Approximately 4 months of wear and just coming apart. Soles disintegrating, the threads that make up the body of the shows are popping and shredding. I have a desk job, I walk 30 minutes a day for exercise and they're just coming apart. Zero quality.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 13, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/RKRZCQNIPVAEN",
+      "variant": "Size: 12, Color: Midnight Navy/Pure Platinum/White/Black",
+      "runId": "01MA421NR4VBJQV8S28406GX50"
+    },
+    "B087TPWKFJ/R34DDADMS6AA3P": {
+      "id": "B087TPWKFJ/R34DDADMS6AA3P",
+      "asin": "B087TPWKFJ",
+      "title": "Causes blister",
+      "text": "This shoe has a very low back above the heel. It digs into the back my heel and makes a blister.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R34DDADMS6AA3P",
+      "variant": "Size: 10, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R2L2Y4INHCXWAZ": {
+      "id": "B087TPWKFJ/R2L2Y4INHCXWAZ",
+      "asin": "B087TPWKFJ",
+      "title": "Saying the sizes run small is an understatement",
+      "text": "Saying the sizes run small is an understatement.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2L2Y4INHCXWAZ",
+      "variant": "Size: 10, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R18ITTW7MMCE9P": {
+      "id": "B087TPWKFJ/R18ITTW7MMCE9P",
+      "asin": "B087TPWKFJ",
+      "title": "Good shoe but a bit tight",
+      "text": "Good shoe but a bit tight. I did not return it fast enough. Consider one half size up if you are buying",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R18ITTW7MMCE9P",
+      "variant": "Size: 11.5, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R3DHKUA391Z2NR": {
+      "id": "B087TPWKFJ/R3DHKUA391Z2NR",
+      "asin": "B087TPWKFJ",
+      "title": "They're okay.",
+      "text": "They're okay... good quality running shoes but the fit isn't really true to size. Alongside the tongue being thin, causing the laces to bite into you instead of tightening around your foot. They look nice, but are mainly just used for flat surfaces, not made for people living in rural areas (such as me). Half and half really.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3DHKUA391Z2NR",
+      "variant": "Size: 10, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R1PICE6XWYMFR5": {
+      "id": "B087TPWKFJ/R1PICE6XWYMFR5",
+      "asin": "B087TPWKFJ",
+      "title": "Lacing support",
+      "text": "Shoelace support blew out after 3 weeks of wearing. I have bought several pairs for work, this is the first time this happened",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1PICE6XWYMFR5",
+      "variant": "Size: 13, Color: Academy Blue (400)/White",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R2UOV4WQEF1MBQ": {
+      "id": "B087TPWKFJ/R2UOV4WQEF1MBQ",
+      "asin": "B087TPWKFJ",
+      "title": "Poor quality. Lace loop detached in under 2 months",
+      "text": "I liked the shoe initially, but I am disappointed in the quality. It has been under 2 months, and the shoelace loop already detached. I expect better from Under Armour.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2UOV4WQEF1MBQ",
+      "variant": "Size: 10, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/RQ35VC52ZVQ3Q": {
+      "id": "B087TPWKFJ/RQ35VC52ZVQ3Q",
+      "asin": "B087TPWKFJ",
+      "title": "Purchased on October 1 it’s now November 30 and I’m unable to return them",
+      "text": "Purchased on October 1 it’s now November 30 and I’m unable to return them. They have a defect in the right heel of the right shoe disappointing",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RQ35VC52ZVQ3Q",
+      "variant": "Size: 12, Color: Black/White",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R1UYX2ZDWVQF46": {
+      "id": "B087TPWKFJ/R1UYX2ZDWVQF46",
+      "asin": "B087TPWKFJ",
+      "title": "I never had them",
+      "text": "I don’t know I did not get them I like them but they didn’t have my size",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1UYX2ZDWVQF46",
+      "variant": "Size: 9.5, Color: White/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/RWTGMDKXYJAWV": {
+      "id": "B087TPWKFJ/RWTGMDKXYJAWV",
+      "asin": "B087TPWKFJ",
+      "title": "Regularly size 11 runs tight. 11.5 wide should work much better",
+      "text": "Size 11 runs tight. 11.5 wide should work much better",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RWTGMDKXYJAWV",
+      "variant": "Size: 11, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R23AN370ID6YCP": {
+      "id": "B087TPWKFJ/R23AN370ID6YCP",
+      "asin": "B087TPWKFJ",
+      "title": "Low Quality",
+      "text": "These shoes are equivalent to a cheap pair of shoes with a popular name slapped on them. They last about 8 to 10 months before they start falling apart. The shoelaces are not long enough, so you can barely tie your shoe. The shoelaces come untied frequently even when they are double tied.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R23AN370ID6YCP",
+      "variant": "",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/RUNFLRE6EMNHV": {
+      "id": "B087TPWKFJ/RUNFLRE6EMNHV",
+      "asin": "B087TPWKFJ",
+      "title": "These fit too small so I suggest going one size larger",
+      "text": "These fit too small so I suggest going one size larger. Pretty much a 8.5 sold as a 9.0. Given the price I will wear them around the house but not much more.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RUNFLRE6EMNHV",
+      "variant": "Size: 9, Color: Mod Gray (101)/White",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R1C4J149IQ1ECQ": {
+      "id": "B087TPWKFJ/R1C4J149IQ1ECQ",
+      "asin": "B087TPWKFJ",
+      "title": "Wrong size shoe , but shoe is good!",
+      "text": "definitely a good shoe , just sent me the wrong size. i bought a 8 and they gave me a nine . but other than that the shoe is fine.",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 25, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1C4J149IQ1ECQ",
+      "variant": "Size: 8, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R80OX5J9LIV1C": {
+      "id": "B087TPWKFJ/R80OX5J9LIV1C",
+      "asin": "B087TPWKFJ",
+      "title": "Poor quality",
+      "text": "Already coming apart at the sole",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 25, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R80OX5J9LIV1C",
+      "variant": "Size: 11, Color: Academy Blue (400)/White",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R2LKHBKRWY8Z39": {
+      "id": "B087TPWKFJ/R2LKHBKRWY8Z39",
+      "asin": "B087TPWKFJ",
+      "title": "Questionable durability",
+      "text": "These fell apart within 2 months of daily wear. I’m honestly not sure if my teenager was super rough with them through athletics and being active, or if they weren’t made well enough to handle vigorous activity. The tread wore down quickly and a bunch of places are extremely frayed.",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 21, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2LKHBKRWY8Z39",
+      "variant": "Size: 9.5, Color: Black/White",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R1YS7RPZZEMPTB": {
+      "id": "B087TPWKFJ/R1YS7RPZZEMPTB",
+      "asin": "B087TPWKFJ",
+      "title": "Quality",
+      "text": "Sent back 1/2:size to small",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 17, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1YS7RPZZEMPTB",
+      "variant": "Size: 10, Color: Black/Blaze/Orange",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R23NAQZKK42V0B": {
+      "id": "B087TPWKFJ/R23NAQZKK42V0B",
+      "asin": "B087TPWKFJ",
+      "title": "Spend the money on. Better shoe",
+      "text": "Hard, cheap.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 14, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R23NAQZKK42V0B",
+      "variant": "",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R305V7MDE8ZL9Z": {
+      "id": "B087TPWKFJ/R305V7MDE8ZL9Z",
+      "asin": "B087TPWKFJ",
+      "title": "Logo color does not match first ad picture.",
+      "text": "Shoes are a little snug, but the problem is they do not match first picture of the add. The description is correct, Mod Gray/White, but the first picture has a black logo. All of the other photos for the shoes are correct with the white logo. Just a little misleading.",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 13, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R305V7MDE8ZL9Z",
+      "variant": "",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R296E4F4BXBVYR": {
+      "id": "B087TPWKFJ/R296E4F4BXBVYR",
+      "asin": "B087TPWKFJ",
+      "title": "Not durable",
+      "text": "Not durable the loop that holds the lace tore off after only 4 months",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 11, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R296E4F4BXBVYR",
+      "variant": "Size: 9, Color: Black/Black",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/RTKD3FGFJOVVG": {
+      "id": "B087TPWKFJ/RTKD3FGFJOVVG",
+      "asin": "B087TPWKFJ",
+      "title": "Good shoes, bad seller",
+      "text": "The shoe model is fine, I've had them a few times--good price, good quality. The shoes are 5/5 stars IMO. The seller, \"Orva Stores\" is no good though. I bought the new option, yet got shoes that were obviously used amd worn outside. See the pics. If I wanted used, I would have bought the \"used, like new\" option and saved $10. This seller makes me mad. Pay attention to the shipper/seller. Avoid \"Orva Stores\".",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RTKD3FGFJOVVG",
+      "variant": "Size: 12, Color: Academy Blue (400)/White",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B087TPWKFJ/R9ULLP85LDMJ4": {
+      "id": "B087TPWKFJ/R9ULLP85LDMJ4",
+      "asin": "B087TPWKFJ",
+      "title": "Runs small",
+      "text": "I guess they run small now. Bought these shoes for years and thought I just needed to break them in. I was wrong and now out a good chunk of money",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R9ULLP85LDMJ4",
+      "variant": "",
+      "runId": "01MA4222SR4QGD772NXYG8VZ01"
+    },
+    "B0DM37H7G6/R2Q2MQRRVS5HSS": {
+      "id": "B0DM37H7G6/R2Q2MQRRVS5HSS",
+      "asin": "B0DM37H7G6",
+      "title": "Avoid, hurts lower back when walking too far on them",
+      "text": "Avoid, hurts lower back when walking too far on them. Heel to toe drop is too large.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2Q2MQRRVS5HSS",
+      "variant": "Size: 10.5, Color: White/Black/White",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R1ZQ5WI41T9TQQ": {
+      "id": "B0DM37H7G6/R1ZQ5WI41T9TQQ",
+      "asin": "B0DM37H7G6",
+      "title": "blister",
+      "text": "Got a blister on my right foot after a 3 mile jog and couldn't even walk with them on without my foot hurting. It was my first jog wearing them.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1ZQ5WI41T9TQQ",
+      "variant": "Size: 9.5, Color: Black/Grey/White",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R27P47WSJA9W1G": {
+      "id": "B0DM37H7G6/R27P47WSJA9W1G",
+      "asin": "B0DM37H7G6",
+      "title": "Terrible fit for my foot.",
+      "text": "Unfortunately, these feel worn in while being brand new. My feet roll out so the outer sole wears faster and these feel like someone with the same problem wore these shoes out. They are clearly brand new, yet fit terribly. My $50 Nike sneakers fit much better. Very disappointed especially at this price point.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R27P47WSJA9W1G",
+      "variant": "Size: 11.5 Wide, Color: Black/Black/Ebony",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R3QXJKIJWNU7VG": {
+      "id": "B0DM37H7G6/R3QXJKIJWNU7VG",
+      "asin": "B0DM37H7G6",
+      "title": "Very uncomfortable.",
+      "text": "I have bought 3 or 4 pairs of the GTS 24 and they were fantastic. This new design is horrible. Very uncomfortable without no arch support. Unfortunately GTS 24's are discontinued.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3QXJKIJWNU7VG",
+      "variant": "Size: 11, Color: Black/Black/Ebony",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R1PI0XHPCGQTGX": {
+      "id": "B0DM37H7G6/R1PI0XHPCGQTGX",
+      "asin": "B0DM37H7G6",
+      "title": "Sad shoes",
+      "text": "These are a fairly cheap shoe for the price point. I'd like to return them but Brooks' 90 day trial guarantee does not apply because I bought via Amazon. The insole especially is cheaply made for the price point. Gemini recommended them",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1PI0XHPCGQTGX",
+      "variant": "Size: 11, Color: Primer Grey/Ebony/Jasmin",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R2DFE9YAIZJTSJ": {
+      "id": "B0DM37H7G6/R2DFE9YAIZJTSJ",
+      "asin": "B0DM37H7G6",
+      "title": "Horrible",
+      "text": "These hurt like HELL!!! AINT NOTHING COMFORTABLE about them!! Absolutely trash",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2DFE9YAIZJTSJ",
+      "variant": "Size: 8.5 X-Wide, Color: Primer Grey/Ebony/Jasmin",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R2HL7TLNW15DP3": {
+      "id": "B0DM37H7G6/R2HL7TLNW15DP3",
+      "asin": "B0DM37H7G6",
+      "title": "Fabric quality not so good",
+      "text": "Quality not so good",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2HL7TLNW15DP3",
+      "variant": "Size: 13, Color: Black/Grey/White",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/RCB32K7RHQPFP": {
+      "id": "B0DM37H7G6/RCB32K7RHQPFP",
+      "asin": "B0DM37H7G6",
+      "title": "Very, Very Uncomfortable",
+      "text": "I bought these because Ai said they were one of the best running shoes - NOT! The fit is terrible. They feel more uncomfortable than my cheap running shoes. My feet hurt from just walking around in the house on a rug. The rails on the inside top digs into my ankle bones. I love the looks tho. I'm returning them.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RCB32K7RHQPFP",
+      "variant": "Size: 9.5, Color: Primer Grey/Ebony/Jasmin",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R2I7N10ID9M6VK": {
+      "id": "B0DM37H7G6/R2I7N10ID9M6VK",
+      "asin": "B0DM37H7G6",
+      "title": "Soft and squishy soles",
+      "text": "These look great but compared to the 24, the soles are soft and non supportive in comparison. Very disappointed and will be looking for leftover pairs of the 24 version.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2I7N10ID9M6VK",
+      "variant": "",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R25SJ0RWEDG0MP": {
+      "id": "B0DM37H7G6/R25SJ0RWEDG0MP",
+      "asin": "B0DM37H7G6",
+      "title": "Good quality but narrow",
+      "text": "The sneakers are of very good quality, but I had to return them because they are very narrow. I hope to buy them again once a wider size becomes available.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R25SJ0RWEDG0MP",
+      "variant": "Size: 8, Color: Spellbound/Moonlight/Ipanema",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R21DKWYRB89QBV": {
+      "id": "B0DM37H7G6/R21DKWYRB89QBV",
+      "asin": "B0DM37H7G6",
+      "title": "Very uncomfortable",
+      "text": "Very disappointing, feels like were made by copycats. Brooks used to make good shoes. I might pay $24.99 for them",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R21DKWYRB89QBV",
+      "variant": "Size: 10, Color: Black/Black/Ebony",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R29DA9VKTDI2M9": {
+      "id": "B0DM37H7G6/R29DA9VKTDI2M9",
+      "asin": "B0DM37H7G6",
+      "title": "They do not fit properly heel pain while trying on",
+      "text": "They do not fit properly heel pain while trying on Sending back",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R29DA9VKTDI2M9",
+      "variant": "Size: 11 Wide, Color: Primer Grey/Ebony/Jasmin",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R2BOOMQ8X043HN": {
+      "id": "B0DM37H7G6/R2BOOMQ8X043HN",
+      "asin": "B0DM37H7G6",
+      "title": "Cheep",
+      "text": "They s squeak when I walk",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2BOOMQ8X043HN",
+      "variant": "Size: 10.5 Wide, Color: Primer Grey/Ebony/Jasmin",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R2LHIGBCU6UJDB": {
+      "id": "B0DM37H7G6/R2LHIGBCU6UJDB",
+      "asin": "B0DM37H7G6",
+      "title": "Different than prior year models",
+      "text": "Different than the 24 and prior year models. Thicker and outer edge on each foot is different. Been wearing Adrenaline for years and can't wear these. Really not happy about this!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2LHIGBCU6UJDB",
+      "variant": "Size: 11, Color: Black/Grey/White",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/RRH7OPYKQLLJG": {
+      "id": "B0DM37H7G6/RRH7OPYKQLLJG",
+      "asin": "B0DM37H7G6",
+      "title": "Shoe stained after first use",
+      "text": "Have worn the shoes maybe twice and the front of the shoe looks discolored, was white and now I can't get them back to that white color and have followed directions to get them back to white.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RRH7OPYKQLLJG",
+      "variant": "Size: 14, Color: White/Spellbound/Orange",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R10Q6NT6PSMZFM": {
+      "id": "B0DM37H7G6/R10Q6NT6PSMZFM",
+      "asin": "B0DM37H7G6",
+      "title": "Durability in question",
+      "text": "After only a month of just wearing them to work and walking, no running, one of the soles had a huge break in it.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R10Q6NT6PSMZFM",
+      "variant": "Size: 9.5, Color: Black/Grey/White",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R1J0C5C1AEN93P": {
+      "id": "B0DM37H7G6/R1J0C5C1AEN93P",
+      "asin": "B0DM37H7G6",
+      "title": "Talla pequeña",
+      "text": "La talla indicada como US 8.5, corresponde a EU 40, y no a 42 como se indica en el cuadro de tallas de la marca.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 26, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1J0C5C1AEN93P",
+      "variant": "Size: 8.5 Wide, Color: Black/Black/Ebony",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R1A3DDNVVEISDF": {
+      "id": "B0DM37H7G6/R1A3DDNVVEISDF",
+      "asin": "B0DM37H7G6",
+      "title": "Ouch",
+      "text": "I hate these shoes. I’ve been wearing brooks for years, I typically buy the ghost model. These hurt my feet the instant I put them on. I think it’s the added stability of these shoes but I cannot wear them. I need to buy new shoes within a week of wearing these bc they hurt so bad",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 25, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1A3DDNVVEISDF",
+      "variant": "Size: 11, Color: Arctic Wolf/Rutabaga/Navy",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R32XEGK0KN5YQ8": {
+      "id": "B0DM37H7G6/R32XEGK0KN5YQ8",
+      "asin": "B0DM37H7G6",
+      "title": "Squeaky defect",
+      "text": "The left shoe has a pronounced squeak at the end of a step. I wonder if I can get a replacement under warranty as I purchased them recently.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 23, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R32XEGK0KN5YQ8",
+      "variant": "Size: 11.5 Wide, Color: Primer Grey/Ebony/Jasmin",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    },
+    "B0DM37H7G6/R2OENVX8CHJ822": {
+      "id": "B0DM37H7G6/R2OENVX8CHJ822",
+      "asin": "B0DM37H7G6",
+      "title": "These shoes are terrible! My feet hurt more with these on",
+      "text": "These shoes are terrible! My feet hurt more with these on. They are not good if you do a lot of standing or walking. Do not buy these!",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 19, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2OENVX8CHJ822",
+      "variant": "Size: 10.5 Wide, Color: Black/Black/Ebony",
+      "runId": "01MA422FYY8YWQW849PD47MMFH"
+    }
+  },
+  "themes": [
+    {
+      "id": "sizing-issues",
+      "label": "Sizing and Fit Issues",
+      "description": "Products running too small, tight, or narrow causing poor fit.",
+      "example": {
+        "reviewId": "B0DPHV2SVJ/RUBYOR5BLUSN",
+        "quote": "bought my size and it came 2 sizes too small"
+      }
+    },
+    {
+      "id": "sole-breakdown",
+      "label": "Sole and Outsole Degradation",
+      "description": "Soles separating, breaking, or disintegrating quickly during use.",
+      "example": {
+        "reviewId": "B0DPHV2SVJ/R2ZDCP2R7NJILX",
+        "quote": "Soles detached after first month of wear"
+      }
+    },
+    {
+      "id": "fabric-tearing",
+      "label": "Fabric and Mesh Tearing",
+      "description": "Shoe material, mesh, or fabric ripping and developing holes rapidly.",
+      "example": {
+        "reviewId": "B0DPHV2SVJ/R3CU6RUR2IAWJA",
+        "quote": "The mesh along the side tears and begins falling apart"
+      }
+    },
+    {
+      "id": "lace-loop-failure",
+      "label": "Lace Loop and Eyelet Breakage",
+      "description": "Shoelace loops, tabs, or supports tearing off or blowing out.",
+      "example": {
+        "reviewId": "B087TPWKFJ/R1PICE6XWYMFR5",
+        "quote": "Shoelace support blew out after 3 weeks of wearing"
+      }
+    },
+    {
+      "id": "foot-pain",
+      "label": "Foot Pain and Blisters",
+      "description": "Foot discomfort, heel pain, or blisters caused by wearing the shoes.",
+      "example": {
+        "reviewId": "B0DM37H7G6/R1ZQ5WI41T9TQQ",
+        "quote": "Got a blister on my right foot after a 3 mile jog"
+      }
+    },
+    {
+      "id": "unusual-noises",
+      "label": "Squeaking and Clicking Noises",
+      "description": "Shoes producing annoying squeaks or clicking sounds when walking.",
+      "example": {
+        "reviewId": "B0DM37H7G6/R2BOOMQ8X043HN",
+        "quote": "They s squeak when I walk"
+      }
+    },
+    {
+      "id": "insole-issues",
+      "label": "Insole Separation and Poor Quality",
+      "description": "Insoles coming loose, coming apart, or lacking proper support.",
+      "example": {
+        "reviewId": "B0DPHV2SVJ/R2PI2LDDCA1CY6",
+        "quote": "the insoles are already coming out and coming apart"
+      }
+    },
+    {
+      "id": "other",
+      "label": "Other Product Issues",
+      "description": "Observed product defects or quality issues outside the primary themes.",
+      "example": {
+        "reviewId": "B0DM37H7G6/RRH7OPYKQLLJG",
+        "quote": "the front of the shoe looks discolored"
+      }
+    }
+  ],
+  "labels": [
+    {
+      "reviewId": "B0DPHV2SVJ/R82CAEJIQ0ULI",
+      "themeIds": [
+        "unusual-noises"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R2IYQ2IBO8GEC4",
+      "themeIds": [
+        "unusual-noises"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R2VNV08F4G2L7T",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R2MEUYV8HDSYNS",
+      "themeIds": [
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R28W7YJB5S7B9C",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/RZN0R5X5IW9W2",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R3JB2NW0K2QFVS",
+      "themeIds": [
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R2ZDCP2R7NJILX",
+      "themeIds": [
+        "sole-breakdown"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R23783J9378U3W",
+      "themeIds": [
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R1MGPUWQBB8B91",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R3CMO9GA6Y70X3",
+      "themeIds": [
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/RUBYOR5BLUSN",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R14INJNAYKC07H",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R1CHG15W4PY9TA",
+      "themeIds": [
+        "sole-breakdown",
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R33WQ0748IC270",
+      "themeIds": [
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R35P05T9IA1K07",
+      "themeIds": [
+        "lace-loop-failure",
+        "sole-breakdown"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R2PI2LDDCA1CY6",
+      "themeIds": [
+        "insole-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R28HVB7EW7GQ9K",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/R3CU6RUR2IAWJA",
+      "themeIds": [
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B0DPHV2SVJ/RKRZCQNIPVAEN",
+      "themeIds": [
+        "sole-breakdown",
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R34DDADMS6AA3P",
+      "themeIds": [
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R2L2Y4INHCXWAZ",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R18ITTW7MMCE9P",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R3DHKUA391Z2NR",
+      "themeIds": [
+        "sizing-issues",
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R1PICE6XWYMFR5",
+      "themeIds": [
+        "lace-loop-failure"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R2UOV4WQEF1MBQ",
+      "themeIds": [
+        "lace-loop-failure"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/RQ35VC52ZVQ3Q",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R1UYX2ZDWVQF46",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B087TPWKFJ/RWTGMDKXYJAWV",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R23AN370ID6YCP",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/RUNFLRE6EMNHV",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R1C4J149IQ1ECQ",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R80OX5J9LIV1C",
+      "themeIds": [
+        "sole-breakdown"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R2LKHBKRWY8Z39",
+      "themeIds": [
+        "sole-breakdown",
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R1YS7RPZZEMPTB",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R23NAQZKK42V0B",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R305V7MDE8ZL9Z",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/R296E4F4BXBVYR",
+      "themeIds": [
+        "lace-loop-failure"
+      ]
+    },
+    {
+      "reviewId": "B087TPWKFJ/RTKD3FGFJOVVG",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B087TPWKFJ/R9ULLP85LDMJ4",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R2Q2MQRRVS5HSS",
+      "themeIds": [
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R1ZQ5WI41T9TQQ",
+      "themeIds": [
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R27P47WSJA9W1G",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R3QXJKIJWNU7VG",
+      "themeIds": [
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R1PI0XHPCGQTGX",
+      "themeIds": [
+        "insole-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R2DFE9YAIZJTSJ",
+      "themeIds": [
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R2HL7TLNW15DP3",
+      "themeIds": [
+        "fabric-tearing"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/RCB32K7RHQPFP",
+      "themeIds": [
+        "sizing-issues",
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R2I7N10ID9M6VK",
+      "themeIds": [
+        "insole-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R25SJ0RWEDG0MP",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R21DKWYRB89QBV",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DM37H7G6/R29DA9VKTDI2M9",
+      "themeIds": [
+        "sizing-issues",
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R2BOOMQ8X043HN",
+      "themeIds": [
+        "unusual-noises"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R2LHIGBCU6UJDB",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/RRH7OPYKQLLJG",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R10Q6NT6PSMZFM",
+      "themeIds": [
+        "sole-breakdown"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R1J0C5C1AEN93P",
+      "themeIds": [
+        "sizing-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R1A3DDNVVEISDF",
+      "themeIds": [
+        "foot-pain"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R32XEGK0KN5YQ8",
+      "themeIds": [
+        "unusual-noises"
+      ]
+    },
+    {
+      "reviewId": "B0DM37H7G6/R2OENVX8CHJ822",
+      "themeIds": [
+        "foot-pain"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "runId": "01MA3767CHRBGJ14H5DWVDC2W8",
+      "provider": "serpapi",
+      "endpoint": "/amazon/search",
+      "label": "SerpApi",
+      "priceType": "PER_CALL",
+      "priceAmount": 0.015,
+      "flatFee": null,
+      "estimatedCostUsd": 0.015,
+      "actualCostUsd": 0.015,
+      "resultCount": 1,
+      "startedAt": "2026-12-18T00:00:21.349Z",
+      "finishedAt": "2026-12-18T00:00:25.813Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": true,
+      "input": {
+        "queryParams": {
+          "k": "running shoes",
+          "amazon_domain": "amazon.com"
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA421NR4VBJQV8S28406GX50",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T07:49:43.791Z",
+      "finishedAt": "2026-12-18T07:49:53.762Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0DPHV2SVJ",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA4222SR4QGD772NXYG8VZ01",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T07:49:57.143Z",
+      "finishedAt": "2026-12-18T07:50:07.269Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B087TPWKFJ",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA422FYY8YWQW849PD47MMFH",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T07:50:11.136Z",
+      "finishedAt": "2026-12-18T07:50:34.393Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0DM37H7G6",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "simplerLayout": false,
+  "recordedAt": "2026-12-18T07:50:13.165Z"
+}

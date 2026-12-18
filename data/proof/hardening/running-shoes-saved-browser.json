@@ -1,0 +1,110 @@
+{
+  "url": "http://127.0.0.1:3455/app?q=running+shoes",
+  "sid": "demo-running-shoes-lean",
+  "firstScreenMs": 2311,
+  "notice": "Showing saved results from Dec 18",
+  "requests": [
+    {
+      "path": "/api/chat",
+      "method": "POST"
+    },
+    {
+      "path": "/api/session/demo-running-shoes-lean/board",
+      "method": "GET"
+    }
+  ],
+  "nonzeroRates": [
+    {
+      "asin": "B0DPHV2SVJ",
+      "themeId": "sizing-issues",
+      "ratePer100": 1.4
+    },
+    {
+      "asin": "B0DPHV2SVJ",
+      "themeId": "sole-breakdown",
+      "ratePer100": 2.8
+    },
+    {
+      "asin": "B0DPHV2SVJ",
+      "themeId": "fabric-tearing",
+      "ratePer100": 4.2
+    },
+    {
+      "asin": "B0DPHV2SVJ",
+      "themeId": "lace-loop-failure",
+      "ratePer100": 0.7
+    },
+    {
+      "asin": "B0DPHV2SVJ",
+      "themeId": "foot-pain",
+      "ratePer100": 1.4
+    },
+    {
+      "asin": "B0DPHV2SVJ",
+      "themeId": "unusual-noises",
+      "ratePer100": 1.4
+    },
+    {
+      "asin": "B0DPHV2SVJ",
+      "themeId": "insole-issues",
+      "ratePer100": 0.7
+    },
+    {
+      "asin": "B087TPWKFJ",
+      "themeId": "sizing-issues",
+      "ratePer100": 4.1
+    },
+    {
+      "asin": "B087TPWKFJ",
+      "themeId": "sole-breakdown",
+      "ratePer100": 0.9
+    },
+    {
+      "asin": "B087TPWKFJ",
+      "themeId": "fabric-tearing",
+      "ratePer100": 0.5
+    },
+    {
+      "asin": "B087TPWKFJ",
+      "themeId": "lace-loop-failure",
+      "ratePer100": 1.4
+    },
+    {
+      "asin": "B087TPWKFJ",
+      "themeId": "foot-pain",
+      "ratePer100": 0.5
+    },
+    {
+      "asin": "B0DM37H7G6",
+      "themeId": "sizing-issues",
+      "ratePer100": 3.3
+    },
+    {
+      "asin": "B0DM37H7G6",
+      "themeId": "sole-breakdown",
+      "ratePer100": 0.6
+    },
+    {
+      "asin": "B0DM37H7G6",
+      "themeId": "fabric-tearing",
+      "ratePer100": 0.6
+    },
+    {
+      "asin": "B0DM37H7G6",
+      "themeId": "foot-pain",
+      "ratePer100": 4.4
+    },
+    {
+      "asin": "B0DM37H7G6",
+      "themeId": "unusual-noises",
+      "ratePer100": 1.1
+    },
+    {
+      "asin": "B0DM37H7G6",
+      "themeId": "insole-issues",
+      "ratePer100": 1.1
+    }
+  ],
+  "evidenceReviewId": "B0DPHV2SVJ/RZN0R5X5IW9W2",
+  "billedMicros": 0
+}

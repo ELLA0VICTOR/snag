@@ -1,0 +1,523 @@
+{
+  "question": "running shoes",
+  "firstScreenMs": 7539,
+  "totalMs": 79627,
+  "screen": "OpenUI · Verdict\nWAIT\nWait\n\nThe leading product needs more review evidence.\n\nPrice\n$39.99\nListing says\n4.6 (59,300)\nIts most common problem\nSizing and Fit Issues · 1 in 24\nOpen on Amazon\nSee why\n\nReviews read Dec 18 · Re-ranked in 0.7 ms, with no AI call",
+  "rank": [
+    "B087TPWKFJ",
+    "B0DM37H7G6",
+    "B0DPHV2SVJ"
+  ],
+  "reviewCount": {
+    "B0DPHV2SVJ": 20,
+    "B087TPWKFJ": 20,
+    "B0DM37H7G6": 20
+  },
+  "positiveRates": 18,
+  "before": {
+    "actual": 701919,
+    "pending": 0
+  },
+  "after": {
+    "actual": 755919,
+    "pending": 0
+  },
+  "spentUsd": 0.054,
+  "receipts": [
+    {
+      "runId": "01MA3767CHRBGJ14H5DWVDC2W8",
+      "provider": "serpapi",
+      "endpoint": "/amazon/search",
+      "label": "SerpApi",
+      "priceType": "PER_CALL",
+      "priceAmount": 0.015,
+      "flatFee": null,
+      "estimatedCostUsd": 0.015,
+      "actualCostUsd": 0.015,
+      "resultCount": 1,
+      "startedAt": "2026-12-18T00:00:21.349Z",
+      "finishedAt": "2026-12-18T00:00:25.813Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": true,
+      "input": {
+        "queryParams": {
+          "k": "running shoes",
+          "amazon_domain": "amazon.com"
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA421NR4VBJQV8S28406GX50",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T07:49:43.791Z",
+      "finishedAt": "2026-12-18T07:49:53.762Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0DPHV2SVJ",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA4222SR4QGD772NXYG8VZ01",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T07:49:57.143Z",
+      "finishedAt": "2026-12-18T07:50:07.269Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B087TPWKFJ",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA422FYY8YWQW849PD47MMFH",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T07:50:11.136Z",
+      "finishedAt": "2026-12-18T07:50:34.393Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0DM37H7G6",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "layouts": [
+    {
+      "calls": 1,
+      "http429": 0,
+      "http503": 0,
+      "model": "gemini-3.5-flash-lite",
+      "listCalls": 1
+    },
+    {
+      "calls": 1,
+      "http429": 0,
+      "http503": 0,
+      "model": "gemini-3.5-flash-lite",
+      "listCalls": 1
+    }
+  ],
+  "gemini": {
+    "calls": 7,
+    "listCalls": 1,
+    "taxonomyModel": "gemini-3.5-flash-lite",
+    "model": "gemini-3.5-flash-lite",
+    "fallback": "gemini-3.8-flash",
+    "modelsListed": [
+      "gemini-2.5-flash-preview-tts",
+      "gemini-2.5-pro-preview-tts",
+      "gemma-4-26b-a4b-it",
+      "gemma-4-31b-it",
+      "gemini-flash-latest",
+      "gemini-flash-lite-latest",
+      "gemini-pro-latest",
+      "gemini-2.5-pro",
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite",
+      "gemini-2.5-flash-image",
+      "gemini-3-flash-preview",
+      "gemini-3.1-pro-preview",
+      "gemini-3.1-pro-preview-customtools",
+      "gemini-3.1-flash-lite-preview",
+      "gemini-3.1-flash-lite",
+      "gemini-3-pro-image-preview",
+      "gemini-3-pro-image",
+      "nano-banana-pro-preview",
+      "gemini-3.1-flash-image-preview",
+      "gemini-3.1-flash-image",
+      "gemini-3.1-flash-lite-image",
+      "gemini-nano-banana-2.1",
+      "gemini-nano-banana-3",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite",
+      "gemini-omni-flash-preview",
+      "gemini-omni-1.1-flash",
+      "gemini-omni-1.2-flash",
+      "gemini-3.5-transcribe",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-4-argon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen",
+      "gemini-4-neon",
+      "lyria-3-clip-preview",
+      "lyria-3-pro-preview",
+      "lyria-3.5",
+      "lyria-4",
+      "gemini-3.1-flash-tts-preview",
+      "gemini-3.8-flash-tts",
+      "gemini-3.8-flash-lite-tts",
+      "gemini-robotics-er-2-preview",
+      "gemini-2.5-computer-use-preview-10-2025",
+      "gemini-transcribe-1",
+      "antigravity-preview-05-2026",
+      "antigravity-preview-09-2026",
+      "antigravity-preview-latest",
+      "deep-research-max-preview-04-2026",
+      "deep-research-preview-04-2026",
+      "gemini-embedding-001",
+      "gemini-embedding-2-preview",
+      "gemini-embedding-2",
+      "aqa",
+      "gemini-3.5-transcribe-live",
+      "gemini-2.5-flash-native-audio-latest",
+      "gemini-2.5-flash-native-audio-preview-09-2025",
+      "gemini-2.5-flash-native-audio-preview-12-2025",
+      "gemini-3.1-flash-live-preview",
+      "gemini-3.8-live",
+      "gemini-3.8-live-extended-thinking",
+      "gemini-4-live",
+      "gemini-live-1",
+      "gemini-live-duplex-1",
+      "genie-4",
+      "gemini-robotics-er-2-streaming-preview",
+      "gemini-3.5-live-translate-preview",
+      "gemini-4-live-translate",
+      "gemini-transcribe-live-1",
+      "gemini-decision-1",
+      "gemini-decision-2"
+    ],
+    "http503": 0,
+    "http429": 0,
+    "invalidResponses": 0,
+    "connectionFailures": 0,
+    "recovered503": 0,
+    "recovered429": 0,
+    "labeledByModel": {
+      "gemini-3.5-flash-lite": 60
+    },
+    "failedBatches": [],
+    "batches": [
+      {
+        "reviewIds": [
+          "B0DPHV2SVJ/R82CAEJIQ0ULI",
+          "B0DPHV2SVJ/R2IYQ2IBO8GEC4",
+          "B0DPHV2SVJ/R2VNV08F4G2L7T",
+          "B0DPHV2SVJ/R2MEUYV8HDSYNS",
+          "B0DPHV2SVJ/R28W7YJB5S7B9C",
+          "B0DPHV2SVJ/RZN0R5X5IW9W2",
+          "B0DPHV2SVJ/R3JB2NW0K2QFVS",
+          "B0DPHV2SVJ/R2ZDCP2R7NJILX",
+          "B0DPHV2SVJ/R23783J9378U3W",
+          "B0DPHV2SVJ/R1MGPUWQBB8B91"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B0DPHV2SVJ/R3CMO9GA6Y70X3",
+          "B0DPHV2SVJ/RUBYOR5BLUSN",
+          "B0DPHV2SVJ/R14INJNAYKC07H",
+          "B0DPHV2SVJ/R1CHG15W4PY9TA",
+          "B0DPHV2SVJ/R33WQ0748IC270",
+          "B0DPHV2SVJ/R35P05T9IA1K07",
+          "B0DPHV2SVJ/R2PI2LDDCA1CY6",
+          "B0DPHV2SVJ/R28HVB7EW7GQ9K",
+          "B0DPHV2SVJ/R3CU6RUR2IAWJA",
+          "B0DPHV2SVJ/RKRZCQNIPVAEN"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B087TPWKFJ/R34DDADMS6AA3P",
+          "B087TPWKFJ/R2L2Y4INHCXWAZ",
+          "B087TPWKFJ/R18ITTW7MMCE9P",
+          "B087TPWKFJ/R3DHKUA391Z2NR",
+          "B087TPWKFJ/R1PICE6XWYMFR5",
+          "B087TPWKFJ/R2UOV4WQEF1MBQ",
+          "B087TPWKFJ/RQ35VC52ZVQ3Q",
+          "B087TPWKFJ/R1UYX2ZDWVQF46",
+          "B087TPWKFJ/RWTGMDKXYJAWV",
+          "B087TPWKFJ/R23AN370ID6YCP"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B087TPWKFJ/RUNFLRE6EMNHV",
+          "B087TPWKFJ/R1C4J149IQ1ECQ",
+          "B087TPWKFJ/R80OX5J9LIV1C",
+          "B087TPWKFJ/R2LKHBKRWY8Z39",
+          "B087TPWKFJ/R1YS7RPZZEMPTB",
+          "B087TPWKFJ/R23NAQZKK42V0B",
+          "B087TPWKFJ/R305V7MDE8ZL9Z",
+          "B087TPWKFJ/R296E4F4BXBVYR",
+          "B087TPWKFJ/RTKD3FGFJOVVG",
+          "B087TPWKFJ/R9ULLP85LDMJ4"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B0DM37H7G6/R2Q2MQRRVS5HSS",
+          "B0DM37H7G6/R1ZQ5WI41T9TQQ",
+          "B0DM37H7G6/R27P47WSJA9W1G",
+          "B0DM37H7G6/R3QXJKIJWNU7VG",
+          "B0DM37H7G6/R1PI0XHPCGQTGX",
+          "B0DM37H7G6/R2DFE9YAIZJTSJ",
+          "B0DM37H7G6/R2HL7TLNW15DP3",
+          "B0DM37H7G6/RCB32K7RHQPFP",
+          "B0DM37H7G6/R2I7N10ID9M6VK",
+          "B0DM37H7G6/R25SJ0RWEDG0MP"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B0DM37H7G6/R21DKWYRB89QBV",
+          "B0DM37H7G6/R29DA9VKTDI2M9",
+          "B0DM37H7G6/R2BOOMQ8X043HN",
+          "B0DM37H7G6/R2LHIGBCU6UJDB",
+          "B0DM37H7G6/RRH7OPYKQLLJG",
+          "B0DM37H7G6/R10Q6NT6PSMZFM",
+          "B0DM37H7G6/R1J0C5C1AEN93P",
+          "B0DM37H7G6/R1A3DDNVVEISDF",
+          "B0DM37H7G6/R32XEGK0KN5YQ8",
+          "B0DM37H7G6/R2OENVX8CHJ822"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "path": "/api/chat",
+      "method": "POST"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/candidates",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/evidence",
+      "method": "POST"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/progress",
+      "method": "GET"
+    },
+    {
+      "path": "/api/session/live-8758ce32-3542-4929-95a7-4b30ac11b427/board",
+      "method": "GET"
+    },
+    {
+      "path": "/api/chat",
+      "method": "POST"
+    }
+  ]
+}

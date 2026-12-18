@@ -47,6 +47,12 @@ The browser runs and saved-data re-labels recorded **64 generation calls** and *
 
 When the budget cannot cover a fresh read, Snag shows a dated, compatible saved board and the reason, or links to the saved categories if there is no close match.
 
-Running shoes still needs a review-backed saved session. Lean sessions remain marked thin because they have 20 critical reviews per product and the original threshold is 40. The forced failures cover the v4 path. No keys or billing changes were needed.
+Running shoes still needed a review-backed saved session at the end of the original hardening pass. Lean sessions remain marked thin because they have 20 critical reviews per product and the original threshold is 40. The forced failures cover the v4 path. No keys or billing changes were needed.
 
 All 55 tests passed. `npm run typecheck` and `npm run build` passed.
+
+## Running-shoe follow-up
+
+The separate $0.07 follow-up reused the recovered SerpApi shortlist after collapsing listing variants. The lean plan appeared in 7.54 seconds. The live board appeared after 79.63 seconds, including collection and labeling. Axesso returned 20 critical reviews each for Nike Revolution 8, Under Armour Charged Assert 9, and Brooks Adrenaline GTS 25. Flash-Lite built the taxonomy, labeled all 60 reviews, and composed both live views with zero 429s or 503s. The hand check scored **9/10**. [Saved session](../../sessions/demo-running-shoes-lean.json) · [Live browser log](running-shoes-live-browser.json) · [Hand check](LABEL-CHECK.md#running-shoes--910)
+
+Three review runs billed **$0.054000** in total and each charge matched the ledger. The wallet went from **$0.298081** to **$0.244081**. Repeating `running shoes` in saved-only mode opened the dated board without new charges. The evidence drawer displayed an actual saved quote and its Axesso receipt. [Billing reconciliation](running-shoes-billing.json) · [Saved browser log](running-shoes-saved-browser.json) · [Board screenshot](running-shoes-board.png) · [Evidence screenshot](running-shoes-evidence.png)

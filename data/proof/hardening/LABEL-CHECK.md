@@ -138,3 +138,20 @@ The six batch calls reused the saved taxonomy. Of the ten audited reviews, the l
 | R6A93MKZ9YREM | Small sizing | The seat is too small. | Yes |
 | R17L5JTN52H168 | Color mismatch | Dark gray instead of light gray. | Yes |
 | R3KOX57L0VPDZ3 | Assembly and alignment issues | The repeated concrete issue is bolts and holes that do not line up. | Yes |
+
+## Running shoes · 9/10
+
+Sampled ten from `demo-running-shoes-lean.json` using the same hashed-ID order as the other categories.
+
+| Review | Flash-Lite labels | My reading | Right? |
+| --- | --- | --- | --- |
+| R14INJNAYKC07H | None | The shopper ordered the wrong size and says they never wore the shoes. | Yes |
+| R28HVB7EW7GQ9K | None | The shoes fit and matched the listing. The complaint is about shipping packaging. | Yes |
+| R29DA9VKTDI2M9 | Sizing and fit, foot pain | Poor fit and heel pain while trying the shoes on. | Yes |
+| R3JB2NW0K2QFVS | Fabric and mesh tearing | The buyer reports an actual hole in the material. | Yes |
+| RKRZCQNIPVAEN | Sole and outsole degradation, fabric and mesh tearing | The soles disintegrated and the upper threads shredded after four months of ordinary wear. | Yes |
+| R21DKWYRB89QBV | None | The title reports strong discomfort. That fits the foot discomfort definition. The body offers an unverified theory about the maker. | No |
+| R25SJ0RWEDG0MP | Sizing and fit | The shoes were too narrow despite good build quality. | Yes |
+| RTKD3FGFJOVVG | None | The shopper praises the model. The seller sent a used pair in place of new. | Yes |
+| R1PICE6XWYMFR5 | Lace loop and eyelet breakage | The lace support blew out after three weeks. | Yes |
+| RWTGMDKXYJAWV | Sizing and fit | The buyer's normal size runs tight. The suggested size is a prediction rather than a second failure. | Yes |
