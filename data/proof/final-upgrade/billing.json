@@ -1,0 +1,288 @@
+{
+  "walletBeforeUsd": 1,
+  "walletAfterUsd": 0.55885,
+  "spentUsd": 0.44115,
+  "capUsd": 0.45,
+  "reserveUsd": 0.15,
+  "runs": [
+    {
+      "category": "electric-toothbrush",
+      "runId": "01MA434RD5FQ3JZQ55X3TX9N01",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "electric-toothbrush",
+      "runId": "01MA435BMZ2M3VP3RDR0WKVHN9",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "electric-toothbrush",
+      "runId": "01MA435SJ04WZRJGYB4W7AME3X",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "kids-tablet",
+      "runId": "01MA43809S03EMF28RKAEQ69NS",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "kids-tablet",
+      "runId": "01MA438DTQRVQK0KY19QFKB21N",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "kids-tablet",
+      "runId": "01MA438VD5QH5GWFGRCBQNR0XP",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "office-chair",
+      "runId": "01MA43EW9SQBNP5JY9PMGT07Y4",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "office-chair",
+      "runId": "01MA43F9QVGW38N6SN3M6TWQHA",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "office-chair",
+      "runId": "01MA43FQ1HD905CANEYV4FXEEF",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "office-chair",
+      "runId": "01MA4334PXKXFZV9G91XZY28WR",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "office-chair",
+      "runId": "01MA433J18P2KZPEWW28WVJF9T",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "office-chair",
+      "runId": "01MA433ZM2CPDFMB0YTDZ4WB2W",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "Pasted link",
+      "runId": "01MA43QE1G22EFZCWB4YM8HYVE",
+      "status": 200,
+      "resultCount": 1,
+      "billedMicros": 150,
+      "ledgerMicros": 150,
+      "match": true
+    },
+    {
+      "category": "Pasted link",
+      "runId": "01MA43QWDDXR3YW04V0CZTQGJH",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "portable-blender",
+      "runId": "01MA436EDMBRAG0HD3AH7NCVDA",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "portable-blender",
+      "runId": "01MA436WFDSAXTXDM4P2VFN1KK",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "portable-blender",
+      "runId": "01MA437AHZJZX0NPC83SDBBNZ7",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "robot-vacuums",
+      "runId": "01MA43B5RX6BXVPW2BBPBCVBPN",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "robot-vacuums",
+      "runId": "01MA43BMDRG657SNZ8HK1PPVWT",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "robot-vacuums",
+      "runId": "01MA43C22CGYAFG34C8EWTBM94",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "robot-vacuums",
+      "runId": "01MA42ZTSK9E3M8AMVTF8C677T",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "robot-vacuums",
+      "runId": "01MA4308AF49CW4M8A0990BHHX",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "robot-vacuums",
+      "runId": "01MA430TX6D8N8BQW65S93ZXQV",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA43CJY04JQK8V4JE80A4BPN",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA43D0M3AEBR3X974FN63EGY",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA43DE7E4RN07M750Y157P47",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA43DW4NN8HFNE0ETCT9YW75",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA43EAVVS1H6DRQ5AXTR5CYY",
+      "status": 200,
+      "resultCount": 10,
+      "billedMicros": 9000,
+      "ledgerMicros": 9000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA431G8KQ0N2WVZ5GC9DCXC2",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA4323D3J7Z85X2SVWSH3GN8",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    },
+    {
+      "category": "running-shoes",
+      "runId": "01MA432GTY9Q2BZQGTHZ7PY64P",
+      "status": 200,
+      "resultCount": 20,
+      "billedMicros": 18000,
+      "ledgerMicros": 18000,
+      "match": true
+    }
+  ]
+}

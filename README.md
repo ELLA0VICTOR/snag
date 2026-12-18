@@ -82,6 +82,8 @@ npm run dev
 
 Open [the landing page](http://localhost:3000). To open a recorded comparison without service keys, use [the saved air-fryer board](http://localhost:3000/app?s=clear). Set **Awkward controls** to **Deal-breaker** to move Ninja ahead of Cosori, then open a rate in the problem matrix. The saved board works without a Monid or Gemini account.
 
+The [public judge preview](https://snag-judge.vercel.app/) serves the saved categories without sign-in. Fresh reads are paused on that deployment. [Live deployment setup](design/deploy.md)
+
 For the question-to-plan flow with saved reviews, copy [`.env.example`](.env.example) to `.env.local` if the file does not already exist and set `DEMO_MODE=1`. Open `/app` or submit a question from the landing page. Set `DEMO_MODE=0` with a Monid key for live shopping. Gemini is optional for both modes.
 
 ## Configuration
@@ -214,6 +216,7 @@ tests/                    Vitest suite
 | [Design v4 report](data/proof/design-v4/REPORT.md) | Browser screenshots, responsive and motion verification, and the forced Flash quota limit. |
 | [Design v4 fix report](data/proof/design-v4-fix/REPORT.md) | Responsive comparison pairs, remaining visual differences, and Flash-Lite browser verification. |
 | [Real-world hardening report](data/proof/hardening/REPORT.md) | Nine browser checks, per-search billing, and the handwritten review-label audit. |
+| [Final upgrade report](data/proof/final-upgrade/REPORT.md) | Public preview and local browser checks, Lighthouse, review depth, and wallet reconciliation. |
 
 ## Contributing and maintenance
 

@@ -1,0 +1,16 @@
+{
+  "width": 390,
+  "question": "Something for my kitchen",
+  "selected": "Air fryers",
+  "rows": 3,
+  "actions": [
+    {
+      "method": "POST",
+      "path": "/api/chat"
+    },
+    {
+      "method": "GET",
+      "path": "/api/session/demo-airfryer-axesso/board"
+    }
+  ]
+}
