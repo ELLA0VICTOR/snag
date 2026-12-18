@@ -2,8 +2,9 @@ import { mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 import { dirname, join } from "node:path";
 import { randomUUID } from "node:crypto";
+import { searchCapUsd } from "./review-source";
 
-export const cap = 500_000;
+export const cap = searchCapUsd * 1_000_000;
 export const dollars = (micros: number) => micros / 1_000_000;
 
 export type Price = { type: "PER_CALL" | "PER_RESULT"; amount: number; flatFee?: number | null; currency?: string };

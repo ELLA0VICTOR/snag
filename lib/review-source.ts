@@ -1,3 +1,4 @@
+export const searchCapUsd = 0.50;
 export const axessoReviewsTool = {
   provider: "apify",
   endpoint: "/axesso_data/amazon-reviews-scraper",

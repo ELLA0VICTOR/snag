@@ -15,7 +15,7 @@ export function EmptyState({ onSearch, recent, reopen }: { onSearch: (value: str
         <Icon name="arrow" className="size-4 shrink-0 text-body group-hover:text-lime"/>{visibleQuestion(text)}
       </button>)}
     </div>
-    <p className="mt-[22px] text-[13.5px] text-body">Each search reads about 150 bad reviews and costs about $0.15 of review data. You see the cost and approve it before reviews are read.</p>
+    <p className="mt-[22px] text-[13.5px] text-body">You see the planned review count and cost before approving a fresh read.</p>
     {!!recent.length && <div className="mt-8">
       <h2 className="border-b border-hairline pb-3 font-mono text-[11px] tracking-[.14em] text-body uppercase">Recent searches</h2>
       {recent.map(item => <button key={item.sid} onClick={() => reopen(item)} className="flex min-h-[54px] w-full items-center gap-3 border-b border-hairline py-2 text-left text-sm text-secondary hover:text-ink">

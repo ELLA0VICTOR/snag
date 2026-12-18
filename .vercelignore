@@ -1,0 +1,9 @@
+.env*
+.git
+.next
+node_modules
+data/proof
+data/monid-cache
+data/spend.*
+data/public-usage.*
+data/sessions/live-*
