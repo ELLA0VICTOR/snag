@@ -15,6 +15,13 @@ export function categoryFor(question: string) {
 
 export const asinFrom = (value: string) => value.match(/\/(?:dp|gp\/product)\/([a-z0-9]{10})\b/i)?.[1]?.toUpperCase();
 
+export function savedLinkAsin(question: string) {
+  const value = question.match(/(?:https?:\/\/|(?:www\.)?amazon\.com\/)[^\s]+/i)?.[0];
+  if (!value) return;
+  const url = URL.parse(/^https?:\/\//i.test(value) ? value : "https://" + value);
+  if (url && /^(?:www\.)?amazon\.com$/i.test(url.hostname)) return asinFrom(url.pathname);
+}
+
 export function budgetFor(question: string) {
   const amount = question.match(/\b(?:under|below|up to|max(?:imum)?|budget(?: of)?)\s*\$\s*(\d+(?:\.\d{1,2})?)/i)?.[1];
   return amount ? Number(amount) : /\bbudget\b/i.test(question) ? 100 : undefined;

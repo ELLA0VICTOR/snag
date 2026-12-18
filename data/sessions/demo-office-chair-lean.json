@@ -1,0 +1,1405 @@
+{
+  "query": "office chair under $200",
+  "category": "office chair",
+  "budgetUsd": 200,
+  "products": [
+    {
+      "asin": "B09XR1JD6F",
+      "title": "Velvet Office Desk Chair, Upholstered Home Office Desk Chairs with Adjustable Swivel Wheels, Ergonomic Office Chair for Living Room, Bedroom, Office, Vanity Study (Beige)",
+      "priceUsd": 59.99,
+      "stars": 4.5,
+      "ratingsTotal": 1600,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.05,
+        "2": 0.02,
+        "3": 0.05,
+        "4": 0.09,
+        "5": 0.79
+      },
+      "url": "https://www.amazon.com/dp/B09XR1JD6F",
+      "imageUrl": "https://m.media-amazon.com/images/I/51ii8GOowVL._AC_UL320_.jpg"
+    },
+    {
+      "asin": "B0FQDM23S4",
+      "title": "BestOffice Ergonomic Office Chair | Mid-Back Swivel Desk Chair | Dark Black",
+      "priceUsd": 39.88,
+      "stars": 4.2,
+      "ratingsTotal": 65600,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.07,
+        "2": 0.03,
+        "3": 0.09,
+        "4": 0.16,
+        "5": 0.65
+      },
+      "url": "https://www.amazon.com/dp/B0FQDM23S4",
+      "imageUrl": "https://m.media-amazon.com/images/I/71pJG761-UL._AC_UL320_.jpg"
+    },
+    {
+      "asin": "B0GT4J72LW",
+      "title": "GTPLAYER PU Leather Office Chair, Home Desk Chairs with Memory Foam, Black",
+      "priceUsd": 79.97,
+      "stars": 4.3,
+      "ratingsTotal": 1200,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.08,
+        "2": 0.04,
+        "3": 0.06,
+        "4": 0.13,
+        "5": 0.69
+      },
+      "url": "https://www.amazon.com/dp/B0GT4J72LW",
+      "imageUrl": "https://m.media-amazon.com/images/I/61w81ZwW6zL._AC_UL320_.jpg"
+    }
+  ],
+  "reviews": {
+    "B09XR1JD6F/RUMSN82TO193C": {
+      "id": "B09XR1JD6F/RUMSN82TO193C",
+      "asin": "B09XR1JD6F",
+      "title": "0/5 don’t recommend",
+      "text": "I have tried for many weeks to return this chair because the metal beads that make the wheels roll so that the rolling chair is rolling, have all fallen out and there’s gotta be something missing because that shouldn’t be normal— also one of the wheels fell off like two weeks after the purchase and returning the chair was never an option to at least get some of my money back… even with a mat and when it did have a wheel, it hardly rolled or when it did it was super tough to get it to move in the right direction.. it also gets caught on EVERYTHING that’s why I got a mat",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RUMSN82TO193C",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R2NIWK6VIBT0CT": {
+      "id": "B09XR1JD6F/R2NIWK6VIBT0CT",
+      "asin": "B09XR1JD6F",
+      "title": "Wrong Color",
+      "text": "I ordered the rose color and it's more of a mauve. Extremely disappointed, plastic packaging also came torn. Its the right style and I didn't bother putting it together so idk about assembly and stuff.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 3, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2NIWK6VIBT0CT",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R1TE5A5K9SH39F": {
+      "id": "B09XR1JD6F/R1TE5A5K9SH39F",
+      "asin": "B09XR1JD6F",
+      "title": "Poor color quality, chair feels cheap for $90",
+      "text": "I bought this chair because of the good reviews, but I feel that it is uncomfortable and off-color. The color is much duller than in the photos - it's more of a purplish brown than pink. It wobbles a bit if you lean, which I dislike, but is otherwise quiet. The metal legs are nice and heavy, and I like the wheels. I think the chair itself feels a little cheap. The fabric is soft but the seat feels cardboard-y and light. The size runs a bit small. If it was any smaller it would not work for most adults. Maybe this is just me, but the back looks higher in the listing than in person. I purchased this as a desk chair, but will use it elsewhere. It is definitely not suitable for use all day long.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1TE5A5K9SH39F",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R3V5CG9R849DX9": {
+      "id": "B09XR1JD6F/R3V5CG9R849DX9",
+      "asin": "B09XR1JD6F",
+      "title": "Cushion didnt last long and all the wheel bearings keep fall",
+      "text": "Cushion didnt last long and all the wheel bearings keep falling out of the wheels. It was nice for like 5 months",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3V5CG9R849DX9",
+      "variant": "Color: Black",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R1V65AGHD9PIOZ": {
+      "id": "B09XR1JD6F/R1V65AGHD9PIOZ",
+      "asin": "B09XR1JD6F",
+      "title": "Oils good time will tell",
+      "text": "Easy assembly. Bought this to use for my granddaughters makeup vanity. The wheels are a little stiff and it’s hard to roll into position when you’re sitting on it. It tips slightly when using lifting the wheels off the floor of opposite side. I weigh 145lbs for reference, might not be suitable for much more weight. The material is nice and it looks good. I see having to replace in the future.",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 6, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1V65AGHD9PIOZ",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/RTCFC0U288NRS": {
+      "id": "B09XR1JD6F/RTCFC0U288NRS",
+      "asin": "B09XR1JD6F",
+      "title": "Not what I expected",
+      "text": "Color was more gray than beige. The chair leans back an awkward amount and makes you feel unstable. Not thrilled with it but put it together so stuck!",
+      "rating": 3,
+      "date": "Reviewed in the United States on September 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RTCFC0U288NRS",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R23PKUBATF1K8Q": {
+      "id": "B09XR1JD6F/R23PKUBATF1K8Q",
+      "asin": "B09XR1JD6F",
+      "title": "Not the same color",
+      "text": "Definitely darker than pictured!! Put pumpkin in there that more of the color it shows!",
+      "rating": 1,
+      "date": "Reviewed in the United States on September 9, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R23PKUBATF1K8Q",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R18IR4DXKT574S": {
+      "id": "B09XR1JD6F/R18IR4DXKT574S",
+      "asin": "B09XR1JD6F",
+      "title": "Rose not rose more mauve",
+      "text": "Chair is nice but the rose color is not rose it is a muted mauve. It doesn’t match what I need and they do not offer free returns. Very disappointed",
+      "rating": 2,
+      "date": "Reviewed in the United States on August 27, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R18IR4DXKT574S",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R7QXSMBAO1U24": {
+      "id": "B09XR1JD6F/R7QXSMBAO1U24",
+      "asin": "B09XR1JD6F",
+      "title": "Broke after 8 months.",
+      "text": "Bought this chair 8 months ago for my daughter to use at her vanity. Wheel has already broken off and can not be fixed making the chair no longer usable.",
+      "rating": 1,
+      "date": "Reviewed in the United States on August 17, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R7QXSMBAO1U24",
+      "variant": "Color: Grey",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R2MWNWGGX89XTV": {
+      "id": "B09XR1JD6F/R2MWNWGGX89XTV",
+      "asin": "B09XR1JD6F",
+      "title": "Annoying.",
+      "text": "BEAUTIFUL and my daughter finds it comfy (has only sat it in a minute). But the height adjuster doesn’t work. The troubleshooting advice was not helpful. & when I tried to make a return request, they expect me to take it apart and repackage it which is not worth the hassle. Definitely wouldn’t buy from this company again. But at least it’ll match my daughter’s room!",
+      "rating": 2,
+      "date": "Reviewed in the United States on August 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2MWNWGGX89XTV",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R3HHISNGK8VTEB": {
+      "id": "B09XR1JD6F/R3HHISNGK8VTEB",
+      "asin": "B09XR1JD6F",
+      "title": "Not sturdy",
+      "text": "It bent after several months of use. The material got dirty fast.",
+      "rating": 2,
+      "date": "Reviewed in the United States on August 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3HHISNGK8VTEB",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R11XGEQEVJ8D08": {
+      "id": "B09XR1JD6F/R11XGEQEVJ8D08",
+      "asin": "B09XR1JD6F",
+      "title": "Wouldn’t recommend if you’re picky with the coloring",
+      "text": "The chair is a great quality and it’s nice but the gold accents are not really gold. They’re more like a copper looking. The gold legs don’t match the wheel gold covering nor the shock portion of the chair. I am going to have to end up spray, painting it to match the correct gold. And it wasn’t a cheap chair. The only reason why I’m not returning it is because I refuse to take it apart.",
+      "rating": 2,
+      "date": "Reviewed in the United States on July 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R11XGEQEVJ8D08",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R1W1YCFUY1XRMP": {
+      "id": "B09XR1JD6F/R1W1YCFUY1XRMP",
+      "asin": "B09XR1JD6F",
+      "title": "Wheels break easily",
+      "text": "Very cute chair, but cheaply made. Two of the wheels broke off after 5 months and there’s no way to fix it unless you weld. My daughter doesn’t even sit in it every day. It’s used at her vanity.",
+      "rating": 2,
+      "date": "Reviewed in the United States on June 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1W1YCFUY1XRMP",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R72NXFRX658VN": {
+      "id": "B09XR1JD6F/R72NXFRX658VN",
+      "asin": "B09XR1JD6F",
+      "title": "Looks Nice, But Not Ideal for Heavy Daily Use",
+      "text": "Chair has an attractive design and the velvet material feels soft and comfortable. It looks great in a home office or workspace and was fairly easy to assemble. However, I would not recommend it for heavier users or for heavy daily use. The metal legs feel somewhat flimsy and don't inspire a lot of confidence in terms of long-term durability. The chair is comfortable for light use, but if you're looking for something more robust and sturdy, you may want to consider other options. Overall, it's a decent chair for the price, but its durability may be a concern for some users.",
+      "rating": 3,
+      "date": "Reviewed in the United States on June 4, 2026",
+      "verified": true,
+      "helpfulVotes": 3,
+      "url": "https://www.amazon.com/gp/customer-reviews/R72NXFRX658VN",
+      "variant": "Color: Black",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R33X6Q5MZ3I9OR": {
+      "id": "B09XR1JD6F/R33X6Q5MZ3I9OR",
+      "asin": "B09XR1JD6F",
+      "title": "No padding",
+      "text": "Had the chair a little over two months and there is not padding left on the seat",
+      "rating": 1,
+      "date": "Reviewed in the United States on May 29, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R33X6Q5MZ3I9OR",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R1UXXZFEL4R90J": {
+      "id": "B09XR1JD6F/R1UXXZFEL4R90J",
+      "asin": "B09XR1JD6F",
+      "title": "Received Scratched",
+      "text": "It is a pretty chair but mine came scratched. I think the photos speak for themselves. I am going to repurchase it and hope for the best!",
+      "rating": 2,
+      "date": "Reviewed in the United States on May 27, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1UXXZFEL4R90J",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R1QRSS324XHJNP": {
+      "id": "B09XR1JD6F/R1QRSS324XHJNP",
+      "asin": "B09XR1JD6F",
+      "title": "Lasted less than a year",
+      "text": "I have had this product less than a year and the ball bearings are starting to fall out of the caster wheels. It’s becoming harder and harder to roll around at my desk and there’s no way to tighten the casters to keep the ball bearings from falling out.",
+      "rating": 2,
+      "date": "Reviewed in the United States on April 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1QRSS324XHJNP",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R27A7SCLSFXILF": {
+      "id": "B09XR1JD6F/R27A7SCLSFXILF",
+      "asin": "B09XR1JD6F",
+      "title": "Will not buy again",
+      "text": "The chair is a darker than it appears in the photo. It also has a weird scent and the fabric is messed up on the back of the chair. Additionally, they charged an additional fee for shipping so the charge comes up to $100 not what is listed online.",
+      "rating": 2,
+      "date": "Reviewed in the United States on April 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R27A7SCLSFXILF",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/R2ALQDN8XAKVBM": {
+      "id": "B09XR1JD6F/R2ALQDN8XAKVBM",
+      "asin": "B09XR1JD6F",
+      "title": "Instructions",
+      "text": "The package did not come with instructions.",
+      "rating": 3,
+      "date": "Reviewed in the United States on March 25, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2ALQDN8XAKVBM",
+      "variant": "Color: Rose",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B09XR1JD6F/RP9ML6BNZSINZ": {
+      "id": "B09XR1JD6F/RP9ML6BNZSINZ",
+      "asin": "B09XR1JD6F",
+      "title": "Broken within 3 months",
+      "text": "My daughter received this chair as a Christmas gift and it was broken by March. She’s no more than 120 lbs and the chair was used in her bedroom which has hardwood floors. To find one of the support legs completely cracked off is very disappointing. I would not recommend this product.",
+      "rating": 1,
+      "date": "Reviewed in the United States on March 23, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RP9ML6BNZSINZ",
+      "variant": "Color: Beige",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD"
+    },
+    "B0FQDM23S4/R1C4QTHTMD58S9": {
+      "id": "B0FQDM23S4/R1C4QTHTMD58S9",
+      "asin": "B0FQDM23S4",
+      "title": "the base snapped off by the center",
+      "text": "We got this chair July 2026 and the base snapped off by the center! Wife's back hurts now!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 16, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1C4QTHTMD58S9",
+      "variant": "",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/RUVL7ZHZ4NWD2": {
+      "id": "B0FQDM23S4/RUVL7ZHZ4NWD2",
+      "asin": "B0FQDM23S4",
+      "title": "Cheaply made for what I paid",
+      "text": "This chair is very cheaply made. Strapless fell out where fabric was stapled. The intruction manual was too basic so what should only take a half hour to build or less took well over 2 hours",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RUVL7ZHZ4NWD2",
+      "variant": "Color: Green, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R1T4ZX7DZ6PA6G": {
+      "id": "B0FQDM23S4/R1T4ZX7DZ6PA6G",
+      "asin": "B0FQDM23S4",
+      "title": "leans to one side - bad product",
+      "text": "The chair leans to one side - awful product, waste of money, go for a more reliable one",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1T4ZX7DZ6PA6G",
+      "variant": "Color: Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/RQGZW7S5NXFDD": {
+      "id": "B0FQDM23S4/RQGZW7S5NXFDD",
+      "asin": "B0FQDM23S4",
+      "title": "Very cheap quality chair",
+      "text": "Trash! Wobbly holes doesn’t line up with the screws. It took so long to attach the wheels. Very cheap quality chair. Do not recommend!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RQGZW7S5NXFDD",
+      "variant": "Color: Dark Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R13C7KBROKOAKF": {
+      "id": "B0FQDM23S4/R13C7KBROKOAKF",
+      "asin": "B0FQDM23S4",
+      "title": "Not as ideal for long time work",
+      "text": "Size too small , No back support as mentioned",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R13C7KBROKOAKF",
+      "variant": "Color: Grey, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R1MHLLA1ZSY081": {
+      "id": "B0FQDM23S4/R1MHLLA1ZSY081",
+      "asin": "B0FQDM23S4",
+      "title": "Almost finished??  Not quite!",
+      "text": "It is a beautiful chair. Unfortunately after a full day of effort by four adults, three of the wheels will not attach. The assembly was fairly simple overall, read all before starting to clarify. I will be forced to get a replacement for the base. I do not relish wasting a day to undo and redo the assembly. Materials look and feel fine.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1MHLLA1ZSY081",
+      "variant": "Color: Red, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R3MTWPSAA7P6V9": {
+      "id": "B0FQDM23S4/R3MTWPSAA7P6V9",
+      "asin": "B0FQDM23S4",
+      "title": "The chair overall is more flimsy than expected",
+      "text": "The chair overall is more flimsy than expected. The stated 250 pound max load seems wrong. Not sure how long will last. The seat is a board with minimal foam cloth covering. Installation screw holes don't line up very well. If it lasts a year that would be okay for price paid.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3MTWPSAA7P6V9",
+      "variant": "Color: Dark Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R2C4SIZNX0CC": {
+      "id": "B0FQDM23S4/R2C4SIZNX0CC",
+      "asin": "B0FQDM23S4",
+      "title": "Quite uncomfortable... too heavy to return",
+      "text": "Quite uncomfortable... too heavy to return. I'll gift it to someone who doesn't mind.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2C4SIZNX0CC",
+      "variant": "Color: Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R2SALAUVME12FR": {
+      "id": "B0FQDM23S4/R2SALAUVME12FR",
+      "asin": "B0FQDM23S4",
+      "title": "cheap chair, leg bent and plastic broke after a month",
+      "text": "cheap chair, leg bent and plastic broke after a month",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2SALAUVME12FR",
+      "variant": "Color: Green, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R32Q35OST6WIH3": {
+      "id": "B0FQDM23S4/R32Q35OST6WIH3",
+      "asin": "B0FQDM23S4",
+      "title": "Very weak small sized poor quality chair",
+      "text": "Poor quality. Very small sized. We feel like the chair will break down. Even for that price I would not recommend it.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R32Q35OST6WIH3",
+      "variant": "Color: Dark Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R1OVQIQV2XVFA5": {
+      "id": "B0FQDM23S4/R1OVQIQV2XVFA5",
+      "asin": "B0FQDM23S4",
+      "title": "Super uncomfortable to sit",
+      "text": "The back is extra curved and super uncomfortable to sit. Armrests so short I can't rest my arms. Seat is also very tiny. Feels like it was made as a child size.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1OVQIQV2XVFA5",
+      "variant": "Color: Dark Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/RNNSUZCWVO7W": {
+      "id": "B0FQDM23S4/RNNSUZCWVO7W",
+      "asin": "B0FQDM23S4",
+      "title": "Cheep chairs",
+      "text": "They are cheep and fall apart. Never purchase again.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RNNSUZCWVO7W",
+      "variant": "Color: Blue, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R2CL9O8NJ07KGA": {
+      "id": "B0FQDM23S4/R2CL9O8NJ07KGA",
+      "asin": "B0FQDM23S4",
+      "title": "Poor Quality and no customer service",
+      "text": "Wheel snapped the first time I sat down. Unable to contact customer service.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2CL9O8NJ07KGA",
+      "variant": "Color: Dark Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R17L5JTN52H168": {
+      "id": "B0FQDM23S4/R17L5JTN52H168",
+      "asin": "B0FQDM23S4",
+      "title": "Color is off",
+      "text": "I ordered a light grey, like picture shows. The grey is a dark gray almost black. Not happy with the color at all",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R17L5JTN52H168",
+      "variant": "Color: Grey, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R6A93MKZ9YREM": {
+      "id": "B0FQDM23S4/R6A93MKZ9YREM",
+      "asin": "B0FQDM23S4",
+      "title": "It’s small. It’s not what I expected",
+      "text": "It’s small. It’s not what I expected. If you have hips etc, then this is not the chair for you.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R6A93MKZ9YREM",
+      "variant": "Color: Dark Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R21F8QT6LGXWQY": {
+      "id": "B0FQDM23S4/R21F8QT6LGXWQY",
+      "asin": "B0FQDM23S4",
+      "title": "Chair broke after 9 months, DO NOT BUY",
+      "text": "Chair broke after 9 months, DO NOT BUY",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R21F8QT6LGXWQY",
+      "variant": "Color: Green, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R2S3DS1500NFF1": {
+      "id": "B0FQDM23S4/R2S3DS1500NFF1",
+      "asin": "B0FQDM23S4",
+      "title": "Disappointing",
+      "text": "I began writing a five-star review in my mind as I began to put this chair together, but unfortunately, I couldn't finish it. When I flipped the seat over to bolt the back on, there were no visible holes! I was able to find four in the center for attaching the base easily enough by feel, but the ones along the edge of the seat, for the arms, were covered with multiple layers of fabric, and I had to resort to exploratory surgery to find them. I at least was able to cut neater holes on the other side of the seat. It's a decent chair for the price and surprisingly comfortable, but this manufacturing oversight is bizarre, and speaks to lack of quality control.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2S3DS1500NFF1",
+      "variant": "Color: Dark Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R22NUCKBLAWPUT": {
+      "id": "B0FQDM23S4/R22NUCKBLAWPUT",
+      "asin": "B0FQDM23S4",
+      "title": "Buyer beware!",
+      "text": "The amount of good reviews this chair has is insane to me, this chair is awful! Not comfortable at all. The pad you sit on is very very thin lightweight foam, any adult will sink right through it to the hard bottom of the chair. The lumbar support is hard plastic that digs into your back and starts hurting almost immediately. The arms can't be removed so if you have a lowered desk (for gaming for example) the chair won't fit under it because of the arms. If you want to return the chair because it's uncomfortable you will have to pay shipping and restocking fees. I sat in this chair for one day and now it's either going into storage or the dumpster. Don't buy this hot garbage.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R22NUCKBLAWPUT",
+      "variant": "Color: Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R1S14TSNSGEX6L": {
+      "id": "B0FQDM23S4/R1S14TSNSGEX6L",
+      "asin": "B0FQDM23S4",
+      "title": "The arm rests are way too low",
+      "text": "The arm rests are way too low, my arms can’t rest on them while I’m working. Who was this even made for?",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1S14TSNSGEX6L",
+      "variant": "Color: Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0FQDM23S4/R235OV1OAG3T2Z": {
+      "id": "B0FQDM23S4/R235OV1OAG3T2Z",
+      "asin": "B0FQDM23S4",
+      "title": "Not for me.",
+      "text": "Maybe for some this would be good, but for me, it didn't help my back. It tips easily when you lean forward. Bummer it didn't work out.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R235OV1OAG3T2Z",
+      "variant": "Color: Black, Style: pack of 1",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71"
+    },
+    "B0GT4J72LW/R1D8HMHX7R60OA": {
+      "id": "B0GT4J72LW/R1D8HMHX7R60OA",
+      "asin": "B0GT4J72LW",
+      "title": "Too big for a small chair",
+      "text": "Too big for a small chair!!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1D8HMHX7R60OA",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R1DTE2TLTR8HUB": {
+      "id": "B0GT4J72LW/R1DTE2TLTR8HUB",
+      "asin": "B0GT4J72LW",
+      "title": "Not what I was expecting.",
+      "text": "It creaks, it rattles, it is uncomfortable and it slowly slips down in height as you use it. I thought it was fine the first few days and then these issues began showing them selves. I am already shopping for a replacement.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1DTE2TLTR8HUB",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R3J3IKBLW6HJSJ": {
+      "id": "B0GT4J72LW/R3J3IKBLW6HJSJ",
+      "asin": "B0GT4J72LW",
+      "title": "sturdy construction",
+      "text": "Strong, easy to assemble. Great purchase.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3J3IKBLW6HJSJ",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R33C8RH6XHA614": {
+      "id": "B0GT4J72LW/R33C8RH6XHA614",
+      "asin": "B0GT4J72LW",
+      "title": "Comfortable and firm, with one frustrating screw during setup",
+      "text": "Overall, this is a comfortable chair, and I would recommend it. The seat and back are firm and supportive, it is very affordable, and setup was pretty simple with one exception. To be clear, the armrests themselves are fine. The problem was with the left and right brackets that hold the armrests in place. When I attached them, one of the screws would not go in all the way. I don't remember which side it was. The screw fits the hole perfectly, and I checked the alignment of the bracket several times, but the bracket puts constant pressure on the screw at an angle. As a result, I can't fully twist it in. It still holds, but it was annoying and is still an issue. This is also why I recommend two people build this chair instead of one. Having a second person to hold the brackets steady and in line while the screws go in would make the job much easier and more efficient. My other note is the height of the backrest. I wish it were taller so it could support your neck when you lean back. As it is, it only supports your back. It also doesn't hug your body the way my current chair does, but that chair is also very easy to move and set up, so this one holds up well by comparison. Even with the stubborn screw, this is a great chair, especially for how affordable it is.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": false,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R33C8RH6XHA614",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R2SO46XBV78YND": {
+      "id": "B0GT4J72LW/R2SO46XBV78YND",
+      "asin": "B0GT4J72LW",
+      "title": "An Ok purchase",
+      "text": "Pieces came broken. Instructions don’t seem super clear.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2SO46XBV78YND",
+      "variant": "Color: White",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R21GVANN7M1TWU": {
+      "id": "B0GT4J72LW/R21GVANN7M1TWU",
+      "asin": "B0GT4J72LW",
+      "title": "Disappointed",
+      "text": "Nice looking chair and easy to put together. However the chair is not as thick and comfortable as it appears in the photos. It’s smaller in person and barley reclines like it states. Not what I need for work and had to return.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R21GVANN7M1TWU",
+      "variant": "Color: Dark",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R2TXSM0TCEW7ZU": {
+      "id": "B0GT4J72LW/R2TXSM0TCEW7ZU",
+      "asin": "B0GT4J72LW",
+      "title": "the back is way to short",
+      "text": "the back is way to short",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2TXSM0TCEW7ZU",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/RR4IGAAKP8RQE": {
+      "id": "B0GT4J72LW/RR4IGAAKP8RQE",
+      "asin": "B0GT4J72LW",
+      "title": "Smaller than what I expected",
+      "text": "Smaller than what I expected.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RR4IGAAKP8RQE",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/RM55AIRM4PR1G": {
+      "id": "B0GT4J72LW/RM55AIRM4PR1G",
+      "asin": "B0GT4J72LW",
+      "title": "Falling apart",
+      "text": "Bought these for my boys because they do school online. They have just fallen apart. Started to fall apart after a year and now two years are garbage.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RM55AIRM4PR1G",
+      "variant": "",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/RYBBX793KZGN0": {
+      "id": "B0GT4J72LW/RYBBX793KZGN0",
+      "asin": "B0GT4J72LW",
+      "title": "Very short back",
+      "text": "This is a short back chair. I am 5'6\" and the bump at the top where I thought my head would rest hits me right at my shoulder blades. It does make you sit up straight",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RYBBX793KZGN0",
+      "variant": "Color: Brown",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/RCROTRJBL1WO9": {
+      "id": "B0GT4J72LW/RCROTRJBL1WO9",
+      "asin": "B0GT4J72LW",
+      "title": "Rip",
+      "text": "It sucks. I feel like it’s going to break every time I sit in it and I am not at the maximum weight.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RCROTRJBL1WO9",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R1UH6QHW7H7Q8F": {
+      "id": "B0GT4J72LW/R1UH6QHW7H7Q8F",
+      "asin": "B0GT4J72LW",
+      "title": "intentionally and deceptively short chair back",
+      "text": "intentionally and deceptively short chair back",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1UH6QHW7H7Q8F",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R16V9TU5ETBKEV": {
+      "id": "B0GT4J72LW/R16V9TU5ETBKEV",
+      "asin": "B0GT4J72LW",
+      "title": "This is so terribly uncomfortable and improperly sized",
+      "text": "This is so terribly uncomfortable and improperly sized. I’m 5’4” and the upper cushion hits at my shoulder blades. The back is too short to properly fit or conform to your body. But obviously too difficult to disassemble and rebox it to return. What a waste of money.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R16V9TU5ETBKEV",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R1XTK2VVJ6OBMJ": {
+      "id": "B0GT4J72LW/R1XTK2VVJ6OBMJ",
+      "asin": "B0GT4J72LW",
+      "title": "Not recommended",
+      "text": "Extremely uncomfortable. Might work for a kid but for an average sized adult, this chair is too small and feels terrible on my back.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1XTK2VVJ6OBMJ",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R31UIAXUMH871R": {
+      "id": "B0GT4J72LW/R31UIAXUMH871R",
+      "asin": "B0GT4J72LW",
+      "title": "Decent Budget Office Chair, but Not Ideal for Extended Use",
+      "text": "As a bigger and taller guy, I found this chair to be surprisingly comfortable for the price. My biggest complaint is that one of the armrests keeps coming off when adjusting it up and down, depending on how I’m sitting. The locking mechanism doesn’t actually secure the armrest in place; it more or less just sits there. The backrest is also a little smaller than I would prefer. That being said, for a chair that costs less than $100, I really can’t complain too much. It offers decent comfort and functionality for the price. I would recommend it for a child’s study desk or someone who only needs a chair for occasional use. However, if you’re planning on working from home or gaming for extended periods, I would recommend spending the extra money on a higher-quality chair with better support and durability. Overall, it’s a decent budget-friendly option, but you definitely get what you pay for.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R31UIAXUMH871R",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R3KOX57L0VPDZ3": {
+      "id": "B0GT4J72LW/R3KOX57L0VPDZ3",
+      "asin": "B0GT4J72LW",
+      "title": "My chair came out the box broken",
+      "text": "My chair came out the box broken. The screws were not fitting in with the frame. Terrible setup. The bolts are not aligned with the frame.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 26, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3KOX57L0VPDZ3",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R36DL6GSZBA4D3": {
+      "id": "B0GT4J72LW/R36DL6GSZBA4D3",
+      "asin": "B0GT4J72LW",
+      "title": "A bit on the small side and doesn’t recline like other office chairs I’ve had in the past.",
+      "text": "Not a bad chair but it was smaller than expected. The seat doesn’t go out far enough toward your knees when sitting in our opinion. It looked like a typical office chair I’ve had in various offices over the years but the seat and back height are smaller than what I’m used to. It says it reclines but I wouldn’t really call it that. This is made for a much shorter person.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 25, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R36DL6GSZBA4D3",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R27P8TZZHMV75K": {
+      "id": "B0GT4J72LW/R27P8TZZHMV75K",
+      "asin": "B0GT4J72LW",
+      "title": "Not at all what I ordered.",
+      "text": "This chair is cheap looking and the arms don’t flip up like description. No comfort at all and not even close to the description of what was listed.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 25, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R27P8TZZHMV75K",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/RZYEIALFX4WLD": {
+      "id": "B0GT4J72LW/RZYEIALFX4WLD",
+      "asin": "B0GT4J72LW",
+      "title": "The seat is hard as a rock and the chair is very uncomfortable",
+      "text": "I was so excited and bought the chair based on reviews. The seat is hard as a rock and the chair is very uncomfortable.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RZYEIALFX4WLD",
+      "variant": "Color: White",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    },
+    "B0GT4J72LW/R2IZZWASJCNZ59": {
+      "id": "B0GT4J72LW/R2IZZWASJCNZ59",
+      "asin": "B0GT4J72LW",
+      "title": "Don’t buy",
+      "text": "Not recommended to buy. Most of the holes didn’t line up and the chair looks like it would be small for an average sized 5th grader.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 14, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2IZZWASJCNZ59",
+      "variant": "Color: Black",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z"
+    }
+  },
+  "themes": [
+    {
+      "id": "wheel-and-bearing-failure",
+      "label": "Wheel and Bearing Failure",
+      "description": "Wheels or ball bearings break, fall off, or fail during use.",
+      "example": {
+        "reviewId": "B09XR1JD6F/RUMSN82TO193C",
+        "quote": "metal beads that make the wheels roll"
+      }
+    },
+    {
+      "id": "color-mismatch",
+      "label": "Color Mismatch",
+      "description": "The product color differs significantly from listing photos or descriptions.",
+      "example": {
+        "reviewId": "B09XR1JD6F/R2NIWK6VIBT0CT",
+        "quote": "ordered the rose color and it's more of a mauve"
+      }
+    },
+    {
+      "id": "uncomfortable-seating",
+      "label": "Uncomfortable Seating",
+      "description": "Lack of proper padding, hard seats, or overall body discomfort.",
+      "example": {
+        "reviewId": "B0GT4J72LW/RZYEIALFX4WLD",
+        "quote": "The seat is hard as a rock"
+      }
+    },
+    {
+      "id": "structural-breakage",
+      "label": "Structural Breakage",
+      "description": "Legs, bases, or frames snap, bend, or crack under normal use.",
+      "example": {
+        "reviewId": "B0FQDM23S4/R1C4QTHTMD58S9",
+        "quote": "the base snapped off by the center"
+      }
+    },
+    {
+      "id": "assembly-and-alignment-issues",
+      "label": "Assembly and Alignment Issues",
+      "description": "Difficulty assembling the product due to misaligned holes, missing hardware, or poor instructions.",
+      "example": {
+        "reviewId": "B0FQDM23S4/RQGZW7S5NXFDD",
+        "quote": "Wobbly holes doesn’t line up with the screws"
+      }
+    },
+    {
+      "id": "small-sizing",
+      "label": "Small Sizing",
+      "description": "The chair is too small or undersized for average adults.",
+      "example": {
+        "reviewId": "B0FQDM23S4/R6A93MKZ9YREM",
+        "quote": "If you have hips etc, then this is not the chair for you"
+      }
+    },
+    {
+      "id": "height-adjustment-failure",
+      "label": "Height Adjustment Failure",
+      "description": "The height adjustment mechanism fails to hold its position or work properly.",
+      "example": {
+        "reviewId": "B0GT4J72LW/R1DTE2TLTR8HUB",
+        "quote": "slowly slips down in height as you use it"
+      }
+    },
+    {
+      "id": "other",
+      "label": "Other Product Issues",
+      "description": "Observed product defects that do not fit into the other specific categories.",
+      "example": {
+        "reviewId": "B09XR1JD6F/R27A7SCLSFXILF",
+        "quote": "It also has a weird scent and the fabric is messed up"
+      }
+    }
+  ],
+  "labels": [
+    {
+      "reviewId": "B09XR1JD6F/RUMSN82TO193C",
+      "themeIds": [
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R2NIWK6VIBT0CT",
+      "themeIds": [
+        "color-mismatch"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R1TE5A5K9SH39F",
+      "themeIds": [
+        "color-mismatch",
+        "uncomfortable-seating",
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R3V5CG9R849DX9",
+      "themeIds": [
+        "wheel-and-bearing-failure",
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R1V65AGHD9PIOZ",
+      "themeIds": [
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/RTCFC0U288NRS",
+      "themeIds": [
+        "color-mismatch"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R23PKUBATF1K8Q",
+      "themeIds": [
+        "color-mismatch"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R18IR4DXKT574S",
+      "themeIds": [
+        "color-mismatch"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R7QXSMBAO1U24",
+      "themeIds": [
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R2MWNWGGX89XTV",
+      "themeIds": [
+        "height-adjustment-failure"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R3HHISNGK8VTEB",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R11XGEQEVJ8D08",
+      "themeIds": [
+        "color-mismatch"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R1W1YCFUY1XRMP",
+      "themeIds": [
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R72NXFRX658VN",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B09XR1JD6F/R33X6Q5MZ3I9OR",
+      "themeIds": [
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R1UXXZFEL4R90J",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R1QRSS324XHJNP",
+      "themeIds": [
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R27A7SCLSFXILF",
+      "themeIds": [
+        "color-mismatch"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/R2ALQDN8XAKVBM",
+      "themeIds": [
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B09XR1JD6F/RP9ML6BNZSINZ",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R1C4QTHTMD58S9",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/RUVL7ZHZ4NWD2",
+      "themeIds": [
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R1T4ZX7DZ6PA6G",
+      "themeIds": [
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/RQGZW7S5NXFDD",
+      "themeIds": [
+        "assembly-and-alignment-issues",
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R13C7KBROKOAKF",
+      "themeIds": [
+        "small-sizing",
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R1MHLLA1ZSY081",
+      "themeIds": [
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R3MTWPSAA7P6V9",
+      "themeIds": [
+        "uncomfortable-seating",
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R2C4SIZNX0CC",
+      "themeIds": [
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R2SALAUVME12FR",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R32Q35OST6WIH3",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R1OVQIQV2XVFA5",
+      "themeIds": [
+        "uncomfortable-seating",
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/RNNSUZCWVO7W",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R2CL9O8NJ07KGA",
+      "themeIds": [
+        "wheel-and-bearing-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R17L5JTN52H168",
+      "themeIds": [
+        "color-mismatch"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R6A93MKZ9YREM",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R21F8QT6LGXWQY",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R2S3DS1500NFF1",
+      "themeIds": [
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R22NUCKBLAWPUT",
+      "themeIds": [
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R1S14TSNSGEX6L",
+      "themeIds": [
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B0FQDM23S4/R235OV1OAG3T2Z",
+      "themeIds": [
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R1D8HMHX7R60OA",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0GT4J72LW/R1DTE2TLTR8HUB",
+      "themeIds": [
+        "uncomfortable-seating",
+        "height-adjustment-failure"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R3J3IKBLW6HJSJ",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0GT4J72LW/R33C8RH6XHA614",
+      "themeIds": [
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R2SO46XBV78YND",
+      "themeIds": [
+        "structural-breakage",
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R21GVANN7M1TWU",
+      "themeIds": [
+        "uncomfortable-seating",
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R2TXSM0TCEW7ZU",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/RR4IGAAKP8RQE",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/RM55AIRM4PR1G",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/RYBBX793KZGN0",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/RCROTRJBL1WO9",
+      "themeIds": [
+        "structural-breakage"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R1UH6QHW7H7Q8F",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R16V9TU5ETBKEV",
+      "themeIds": [
+        "uncomfortable-seating",
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R1XTK2VVJ6OBMJ",
+      "themeIds": [
+        "uncomfortable-seating",
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R31UIAXUMH871R",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R3KOX57L0VPDZ3",
+      "themeIds": [
+        "assembly-and-alignment-issues"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R36DL6GSZBA4D3",
+      "themeIds": [
+        "small-sizing"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R27P8TZZHMV75K",
+      "themeIds": [
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/RZYEIALFX4WLD",
+      "themeIds": [
+        "uncomfortable-seating"
+      ]
+    },
+    {
+      "reviewId": "B0GT4J72LW/R2IZZWASJCNZ59",
+      "themeIds": [
+        "assembly-and-alignment-issues",
+        "small-sizing"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "runId": "01MA373SP6AAJ4GVNY6WTFDPB5",
+      "provider": "serpapi",
+      "endpoint": "/amazon/search",
+      "label": "SerpApi",
+      "priceType": "PER_CALL",
+      "priceAmount": 0.015,
+      "flatFee": null,
+      "estimatedCostUsd": 0.015,
+      "actualCostUsd": 0.015,
+      "resultCount": 1,
+      "startedAt": "2026-12-17T23:59:01.646Z",
+      "finishedAt": "2026-12-17T23:59:06.032Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": true,
+      "input": {
+        "queryParams": {
+          "k": "office chair under $200",
+          "amazon_domain": "amazon.com"
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T00:06:43.390Z",
+      "finishedAt": "2026-12-18T00:06:56.142Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B09XR1JD6F",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA37JF05Y98F2YT57X9TWB71",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T00:07:02.470Z",
+      "finishedAt": "2026-12-18T00:07:16.176Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0FQDM23S4",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T00:07:24.381Z",
+      "finishedAt": "2026-12-18T00:07:35.275Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0GT4J72LW",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "simplerLayout": false,
+  "sid": "demo-office-chair-lean",
+  "recordedAt": "2026-12-18T00:07:11.181Z"
+}

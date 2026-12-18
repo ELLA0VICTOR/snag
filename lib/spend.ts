@@ -1,4 +1,5 @@
-import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
+import { setTimeout as delay } from "node:timers/promises";
 import { dirname } from "node:path";
 import { randomUUID } from "node:crypto";
 
@@ -33,7 +34,17 @@ export async function saveJson(file: string, value: unknown) {
   await mkdir(dirname(file), { recursive: true });
   const temp = `${file}.${randomUUID()}.tmp`;
   await writeFile(temp, JSON.stringify(value, null, 2) + "\n");
-  await rename(temp, file);
+  try {
+    for (let attempt = 0; ; attempt++) {
+      try { await rename(temp,file); break; }
+      catch (error) {
+        if (attempt === 5 || !["EPERM","EBUSY","EACCES"].includes((error as NodeJS.ErrnoException).code ?? "")) throw error;
+        await delay(25 * 2 ** attempt);
+      }
+    }
+  } finally {
+    await unlink(temp).catch(() => {});
+  }
 }
 
 export async function readSpend(): Promise<Ledger> {

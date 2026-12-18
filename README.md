@@ -172,7 +172,7 @@ The server owns provider credentials, review collection, validation, and billing
 - **Search and product detail.** Live candidate searches use SerpApi through Monid. The single-listing flow uses Litescrape. The Checkpoint D search receipt recorded **$0.015**.
 - **Review evidence.** Snag inspects **Amazon Reviews Scraper (Axesso)** before planning a live read. Checkpoint D recorded **$0.0009 per review**. At that price, 150 review results estimate to **$0.135** before search charges. A helpful-sort retry or an approved extra pass can add to the cost.
 - **Spend guard.** The server checks wallet balance, protects **$0.15** by default, and applies a **$0.50** cap per search. The ledger tracks billed costs and outstanding reservations. If the wallet cannot cover fresh evidence, Snag opens the closest saved category that fits the requested budget, or offers the saved categories. Receipts include the run ID, result count, and billed amount. [Checkpoint D billing reconciliation](data/proof/checkpoint-d/billing-check.json)
-- **Storage.** The portable air-fryer session is checked in. New live sessions, Monid caches, the spend ledger, and Gemini batch cache are local and git-ignored. Recent-search metadata is stored in the browser. Reopening a live session by link requires the same server to retain that session.
+- **Storage.** Recorded air-fryer, earbuds, robot-vacuum, electric-toothbrush, portable-blender, office-chair, and kids-tablet sessions are checked in. New live sessions, Monid caches, the spend ledger, and Gemini caches are local and git-ignored. Recent-search metadata is stored in the browser. Reopening a live session by link requires the same server to retain that session.
 - **Hosting.** Run the production build on a Node.js server with a writable, persistent `data/` directory for live evidence jobs and receipts. Live mode uses the server's provider keys and has no sign-in layer, so run it in an environment where you control access.
 
 ## Testing and CI
@@ -213,6 +213,7 @@ tests/                    Vitest suite
 | [Checkpoint D report](data/proof/checkpoint-d/REPORT.md) | Recorded live earbuds run, review counts, rank change, and reconciled spend. |
 | [Design v4 report](data/proof/design-v4/REPORT.md) | Browser screenshots, responsive and motion verification, and the forced Flash quota limit. |
 | [Design v4 fix report](data/proof/design-v4-fix/REPORT.md) | Responsive comparison pairs, remaining visual differences, and Flash-Lite browser verification. |
+| [Real-world hardening report](data/proof/hardening/REPORT.md) | Nine browser checks, per-search billing, and the handwritten review-label audit. |
 
 ## Contributing and maintenance
 

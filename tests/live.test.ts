@@ -3,7 +3,7 @@ import { shoppingRequest, liveCandidates, liveProgress, createLiveSession, readL
 import { situationFixture } from "../lib/fixtures";
 import { demoBoard } from "../lib/demo";
 import { axessoReviewsTool } from "../lib/review-source";
-import { linkedProduct } from "../scripts/amazon";
+import { candidates, linkedProduct } from "../scripts/amazon";
 
 const state = vi.hoisted(() => ({ files: new Map<string, unknown>(), calls: [] as string[] }));
 vi.mock("../lib/spend", async importOriginal => ({
@@ -84,6 +84,14 @@ it("reads the product detail format without misrepresenting an overseas listing 
   expect(linkedProduct({ product_results: product }, product.asin))
     .toMatchObject({ role: "chosen", priceUsd: null, stars: 4.7, ratingsTotal: 11420 });
   expect(linkedProduct({ product_results: { ...product, price: "$84.40" } }, product.asin).priceUsd).toBe(84.4);
+});
+
+it("filters accessories and color variants while allowing an unspecified product budget", () => {
+  const products = ["Ninja Blast Portable Blender, Black", "Ninja Blast Portable Blender, Pink",
+    "Ninja Blast Max Portable Blender, Grey", "Cover for Portable Blender", "Vitamix Personal Blender"];
+  const output = { organic_results: products.map((title,index) => ({ asin:"B00000000" + index, title, extracted_price:120 + index, rating:4, reviews:2_000 })) };
+  expect(candidates(output,"portable blender").map(row => row.title)).toEqual([products[0],products[2],products[4]]);
+  expect(candidates(output,"portable blender",100)).toHaveLength(0);
 });
 
 it("opens a pasted link as a single shortlisted product and waits for Fetch", async () => {

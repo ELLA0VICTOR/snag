@@ -8,6 +8,7 @@ import { sessionError } from "../../../lib/session-api";
 import { situationFixture } from "../../../lib/fixtures";
 import { compositionPrompt, layoutSchema, openUIProgram, type CompositionEvent } from "../../../lib/ui-composition";
 import { findSaved, readSavedSession } from "../../../lib/saved";
+import { savedLinkAsin } from "../../../lib/shopping";
 
 const chatInput = z.object({
   sid: z.string().optional(),
@@ -92,7 +93,7 @@ export async function POST(request: Request) {
       if (recorded) return composeV4(request,recorded,phase,question,true);
       if (!sid && phase !== "candidates") throw new SessionError("Open a comparison first.", 400);
       if (!sid && process.env.SNAG_SAVED_ONLY === "1") return savedAnswer(question,"Fresh review reads are paused.");
-      if (!sid && /amazon\.com\/(?:[^\s]+\/)?(?:dp|gp\/product)\//i.test(question)) {
+      if (!sid && savedLinkAsin(question)) {
         const { session } = await findSaved(question);
         if (session) return savedV4({ reason:"This listing already has saved review evidence.", date:demoEvidence(session).recordedAt },session);
       }

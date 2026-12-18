@@ -1,6 +1,6 @@
 import { readdir } from "node:fs/promises";
 import { demoEvidence } from "./demo";
-import { asinFrom, budgetFor, categoryFor } from "./shopping";
+import { budgetFor, categoryFor, savedLinkAsin } from "./shopping";
 import { readJson } from "./spend";
 import type { DemoSession } from "./store";
 
@@ -46,7 +46,7 @@ export async function readSavedSession(sid: string) {
 
 export async function findSaved(question: string) {
   const sessions = await savedSessions();
-  const asin = /amazon\.com\//i.test(question) ? asinFrom(question) : undefined;
+  const asin = savedLinkAsin(question);
   const category = categoryFor(question);
   const budget = budgetFor(question);
   const session = asin ? forLink(sessions,asin) : sessions.find(row => (categoryFor(row.category) ?? row.category) === category &&

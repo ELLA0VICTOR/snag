@@ -1,0 +1,407 @@
+[
+  {
+    "question": "office chair under $200",
+    "firstScreenMs": 8569,
+    "totalMs": 83096,
+    "screen": "OpenUI · Verdict\nWAIT\nWait\n\nThe leading product needs more review evidence.\n\nPrice\n$59.99\nListing says\n4.5 (1,600)\nIts most common problem\nColor Mismatch · 1 in 24\nOpen on Amazon\nSee why\n\nReviews read Dec 18 · Re-ranked in 0.7 ms, with no AI call",
+    "notice": [],
+    "calls": [
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      },
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      }
+    ],
+    "spent": 0.054,
+    "rankings": [
+      "B09XR1JD6F",
+      "B0GT4J72LW",
+      "B0FQDM23S4"
+    ],
+    "sid": "live-39f3ea9b-3be2-4400-b536-d9ccf43bf2f0",
+    "stage": "ready",
+    "products": [
+      {
+        "asin": "B09XR1JD6F",
+        "title": "Velvet Office Desk Chair, Upholstered Home Office Desk Chairs with Adjustable Swivel Wheels, Ergonomic Office Chair for Living Room, Bedroom, Office, Vanity Study (Beige)",
+        "priceUsd": 59.99,
+        "stars": 4.5,
+        "ratingsTotal": 1600,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.05,
+          "2": 0.02,
+          "3": 0.05,
+          "4": 0.09,
+          "5": 0.79
+        },
+        "url": "https://www.amazon.com/dp/B09XR1JD6F",
+        "imageUrl": "https://m.media-amazon.com/images/I/51ii8GOowVL._AC_UL320_.jpg"
+      },
+      {
+        "asin": "B0FQDM23S4",
+        "title": "BestOffice Ergonomic Office Chair | Mid-Back Swivel Desk Chair | Dark Black",
+        "priceUsd": 39.88,
+        "stars": 4.2,
+        "ratingsTotal": 65600,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.07,
+          "2": 0.03,
+          "3": 0.09,
+          "4": 0.16,
+          "5": 0.65
+        },
+        "url": "https://www.amazon.com/dp/B0FQDM23S4",
+        "imageUrl": "https://m.media-amazon.com/images/I/71pJG761-UL._AC_UL320_.jpg"
+      },
+      {
+        "asin": "B0GT4J72LW",
+        "title": "GTPLAYER PU Leather Office Chair, Home Desk Chairs with Memory Foam, Black",
+        "priceUsd": 79.97,
+        "stars": 4.3,
+        "ratingsTotal": 1200,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.08,
+          "2": 0.04,
+          "3": 0.06,
+          "4": 0.13,
+          "5": 0.69
+        },
+        "url": "https://www.amazon.com/dp/B0GT4J72LW",
+        "imageUrl": "https://m.media-amazon.com/images/I/61w81ZwW6zL._AC_UL320_.jpg"
+      }
+    ],
+    "reviewCounts": [
+      20,
+      20,
+      20
+    ],
+    "gemini": {
+      "calls": 8,
+      "listCalls": 1,
+      "taxonomyModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "fallback": "gemini-3.8-flash",
+      "modelsListed": [
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro-preview-tts",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-pro-latest",
+        "gemini-2.5-pro",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash-image",
+        "gemini-3-flash-preview",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image-preview",
+        "gemini-3-pro-image",
+        "nano-banana-pro-preview",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-lite-image",
+        "gemini-nano-banana-2.1",
+        "gemini-nano-banana-3",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-omni-flash-preview",
+        "gemini-omni-1.1-flash",
+        "gemini-omni-1.2-flash",
+        "gemini-3.5-transcribe",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "lyria-3-clip-preview",
+        "lyria-3-pro-preview",
+        "lyria-3.5",
+        "lyria-4",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-robotics-er-2-preview",
+        "gemini-2.5-computer-use-preview-10-2025",
+        "gemini-transcribe-1",
+        "antigravity-preview-05-2026",
+        "antigravity-preview-09-2026",
+        "antigravity-preview-latest",
+        "deep-research-max-preview-04-2026",
+        "deep-research-preview-04-2026",
+        "gemini-embedding-001",
+        "gemini-embedding-2-preview",
+        "gemini-embedding-2",
+        "aqa",
+        "gemini-3.5-transcribe-live",
+        "gemini-2.5-flash-native-audio-latest",
+        "gemini-2.5-flash-native-audio-preview-09-2025",
+        "gemini-2.5-flash-native-audio-preview-12-2025",
+        "gemini-3.1-flash-live-preview",
+        "gemini-3.8-live",
+        "gemini-3.8-live-extended-thinking",
+        "gemini-4-live",
+        "gemini-live-1",
+        "gemini-live-duplex-1",
+        "genie-4",
+        "gemini-robotics-er-2-streaming-preview",
+        "gemini-3.5-live-translate-preview",
+        "gemini-4-live-translate",
+        "gemini-transcribe-live-1",
+        "gemini-decision-1",
+        "gemini-decision-2"
+      ],
+      "http503": 1,
+      "http429": 0,
+      "invalidResponses": 0,
+      "connectionFailures": 0,
+      "recovered503": 0,
+      "recovered429": 0,
+      "labeledByModel": {
+        "gemini-3.5-flash-lite": 60
+      },
+      "failedBatches": [],
+      "batches": [
+        {
+          "reviewIds": [
+            "B09XR1JD6F/RUMSN82TO193C",
+            "B09XR1JD6F/R2NIWK6VIBT0CT",
+            "B09XR1JD6F/R1TE5A5K9SH39F",
+            "B09XR1JD6F/R3V5CG9R849DX9",
+            "B09XR1JD6F/R1V65AGHD9PIOZ",
+            "B09XR1JD6F/RTCFC0U288NRS",
+            "B09XR1JD6F/R23PKUBATF1K8Q",
+            "B09XR1JD6F/R18IR4DXKT574S",
+            "B09XR1JD6F/R7QXSMBAO1U24",
+            "B09XR1JD6F/R2MWNWGGX89XTV"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B09XR1JD6F/R3HHISNGK8VTEB",
+            "B09XR1JD6F/R11XGEQEVJ8D08",
+            "B09XR1JD6F/R1W1YCFUY1XRMP",
+            "B09XR1JD6F/R72NXFRX658VN",
+            "B09XR1JD6F/R33X6Q5MZ3I9OR",
+            "B09XR1JD6F/R1UXXZFEL4R90J",
+            "B09XR1JD6F/R1QRSS324XHJNP",
+            "B09XR1JD6F/R27A7SCLSFXILF",
+            "B09XR1JD6F/R2ALQDN8XAKVBM",
+            "B09XR1JD6F/RP9ML6BNZSINZ"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0FQDM23S4/R1C4QTHTMD58S9",
+            "B0FQDM23S4/RUVL7ZHZ4NWD2",
+            "B0FQDM23S4/R1T4ZX7DZ6PA6G",
+            "B0FQDM23S4/RQGZW7S5NXFDD",
+            "B0FQDM23S4/R13C7KBROKOAKF",
+            "B0FQDM23S4/R1MHLLA1ZSY081",
+            "B0FQDM23S4/R3MTWPSAA7P6V9",
+            "B0FQDM23S4/R2C4SIZNX0CC",
+            "B0FQDM23S4/R2SALAUVME12FR",
+            "B0FQDM23S4/R32Q35OST6WIH3"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0FQDM23S4/R1OVQIQV2XVFA5",
+            "B0FQDM23S4/RNNSUZCWVO7W",
+            "B0FQDM23S4/R2CL9O8NJ07KGA",
+            "B0FQDM23S4/R17L5JTN52H168",
+            "B0FQDM23S4/R6A93MKZ9YREM",
+            "B0FQDM23S4/R21F8QT6LGXWQY",
+            "B0FQDM23S4/R2S3DS1500NFF1",
+            "B0FQDM23S4/R22NUCKBLAWPUT",
+            "B0FQDM23S4/R1S14TSNSGEX6L",
+            "B0FQDM23S4/R235OV1OAG3T2Z"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0GT4J72LW/R1D8HMHX7R60OA",
+            "B0GT4J72LW/R1DTE2TLTR8HUB",
+            "B0GT4J72LW/R3J3IKBLW6HJSJ",
+            "B0GT4J72LW/R33C8RH6XHA614",
+            "B0GT4J72LW/R2SO46XBV78YND",
+            "B0GT4J72LW/R21GVANN7M1TWU",
+            "B0GT4J72LW/R2TXSM0TCEW7ZU",
+            "B0GT4J72LW/RR4IGAAKP8RQE",
+            "B0GT4J72LW/RM55AIRM4PR1G",
+            "B0GT4J72LW/RYBBX793KZGN0"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0GT4J72LW/RCROTRJBL1WO9",
+            "B0GT4J72LW/R1UH6QHW7H7Q8F",
+            "B0GT4J72LW/R16V9TU5ETBKEV",
+            "B0GT4J72LW/R1XTK2VVJ6OBMJ",
+            "B0GT4J72LW/R31UIAXUMH871R",
+            "B0GT4J72LW/R3KOX57L0VPDZ3",
+            "B0GT4J72LW/R36DL6GSZBA4D3",
+            "B0GT4J72LW/R27P8TZZHMV75K",
+            "B0GT4J72LW/RZYEIALFX4WLD",
+            "B0GT4J72LW/R2IZZWASJCNZ59"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "runId": "01MA373SP6AAJ4GVNY6WTFDPB5",
+        "provider": "serpapi",
+        "endpoint": "/amazon/search",
+        "label": "SerpApi",
+        "priceType": "PER_CALL",
+        "priceAmount": 0.015,
+        "flatFee": null,
+        "estimatedCostUsd": 0.015,
+        "actualCostUsd": 0.015,
+        "resultCount": 1,
+        "startedAt": "2026-12-17T23:59:01.646Z",
+        "finishedAt": "2026-12-17T23:59:06.032Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": true,
+        "input": {
+          "queryParams": {
+            "k": "office chair under $200",
+            "amazon_domain": "amazon.com"
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA37HVCGSDPJVR6RPHFNVWYD",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-18T00:06:43.390Z",
+        "finishedAt": "2026-12-18T00:06:56.142Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B09XR1JD6F",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA37JF05Y98F2YT57X9TWB71",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-18T00:07:02.470Z",
+        "finishedAt": "2026-12-18T00:07:16.176Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0FQDM23S4",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA37K40THA6TQ9W5AXMH9G7Z",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-18T00:07:24.381Z",
+        "finishedAt": "2026-12-18T00:07:35.275Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0GT4J72LW",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      }
+    ],
+    "screenshot": "office-chair.png"
+  }
+]

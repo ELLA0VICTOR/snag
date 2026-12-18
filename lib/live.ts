@@ -155,6 +155,7 @@ export async function startEvidence(sid: string, extraAsin?: string) {
     if (!session) throw new SessionError("Session not found.", 404);
     if (session.halted) throw new SessionError(session.error ?? "Monid stopped live calls.", 409);
     if (session.stage === "ready" && !extraAsin) return;
+    if (process.env.SNAG_SAVED_ONLY === "1") throw new SessionError("Fresh review reads are paused.",409);
     if (extraAsin && (!session.products.some(product => product.asin === extraAsin) || !session.passes.includes(extraAsin + ":helpful"))) {
       throw new SessionError("That product has no additional planned review pass.", 400);
     }

@@ -1,0 +1,1659 @@
+[
+  {
+    "question": "robot vacuum under $300",
+    "firstScreenMs": 12755,
+    "totalMs": 183018,
+    "screen": "OpenUI · Verdict\nWAIT\nWait\n\nThe leading product needs more review evidence.\n\nPrice\n$137.96\nListing says\n4.3 (2,900)\nIts most common problem\nStopped working · 1 in 28\nOpen on Amazon\nSee why\n\nReviews read Dec 17 · Re-ranked in 0.8 ms, with no AI call",
+    "notice": [],
+    "calls": [
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      },
+      {
+        "calls": 0,
+        "http429": 0,
+        "http503": 0,
+        "model": "template"
+      }
+    ],
+    "spent": 0.069,
+    "rankings": [
+      "B0GDXV2KJ4",
+      "B0DV53XDDJ",
+      "B08R9LK9K3"
+    ],
+    "sid": "live-bc8343c5-4ccd-42bc-a5be-4a8518b3d3ae",
+    "stage": "ready",
+    "products": [
+      {
+        "asin": "B0GDXV2KJ4",
+        "title": "ROPVACNIC Robot Vacuum and Mop Combo 5200Pa Suction Robotic Cleaner",
+        "priceUsd": 137.96,
+        "stars": 4.3,
+        "ratingsTotal": 2900,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.09,
+          "2": 0.04,
+          "3": 0.05,
+          "4": 0.12,
+          "5": 0.7
+        },
+        "url": "https://www.amazon.com/dp/B0GDXV2KJ4",
+        "imageUrl": "https://m.media-amazon.com/images/I/61by1q-GmjL._AC_UY218_.jpg"
+      },
+      {
+        "asin": "B0DV53XDDJ",
+        "title": "Tikom Robot Vacuum and Mop Combo, 5000Pa Robotic Vacuum Cleaner, 150 Min Max, App & Remote Control, Ideal for Hard Floor, Carpet, Pet Hair, Self-Charge(G8000 Max)",
+        "priceUsd": 129.99,
+        "stars": 4.4,
+        "ratingsTotal": 5100,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.07,
+          "2": 0.03,
+          "3": 0.07,
+          "4": 0.1,
+          "5": 0.73
+        },
+        "url": "https://www.amazon.com/dp/B0DV53XDDJ",
+        "imageUrl": "https://m.media-amazon.com/images/I/71lOhFFaWuL._AC_UY218_.jpg"
+      },
+      {
+        "asin": "B08R9LK9K3",
+        "title": "Lefant Robot Vacuum Cleaner, Strong Suction, 120 Mins Runtime, Slim, Low Noise, Automatic Self-Charging, Wi-Fi/App/Alexa Control, Ideal for Pet Hair Hard Floor and Daily Cleaning, M210",
+        "priceUsd": 109.99,
+        "stars": 4.1,
+        "ratingsTotal": 16400,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.1,
+          "2": 0.04,
+          "3": 0.09,
+          "4": 0.16,
+          "5": 0.61
+        },
+        "url": "https://www.amazon.com/dp/B08R9LK9K3",
+        "imageUrl": "https://m.media-amazon.com/images/I/61SeSmghSVL._AC_UY218_.jpg"
+      }
+    ],
+    "reviewCounts": [
+      20,
+      20,
+      20
+    ],
+    "gemini": {
+      "calls": 11,
+      "listCalls": 1,
+      "model": "gemini-3.5-flash-lite",
+      "fallback": "gemini-3.8-flash",
+      "modelsListed": [
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro-preview-tts",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-pro-latest",
+        "gemini-2.5-pro",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash-image",
+        "gemini-3-flash-preview",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image-preview",
+        "gemini-3-pro-image",
+        "nano-banana-pro-preview",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-lite-image",
+        "gemini-nano-banana-2.1",
+        "gemini-nano-banana-3",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-omni-flash-preview",
+        "gemini-omni-1.1-flash",
+        "gemini-omni-1.2-flash",
+        "gemini-3.5-transcribe",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "lyria-3-clip-preview",
+        "lyria-3-pro-preview",
+        "lyria-3.5",
+        "lyria-4",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-robotics-er-2-preview",
+        "gemini-2.5-computer-use-preview-10-2025",
+        "gemini-transcribe-1",
+        "antigravity-preview-05-2026",
+        "antigravity-preview-09-2026",
+        "antigravity-preview-latest",
+        "deep-research-max-preview-04-2026",
+        "deep-research-preview-04-2026",
+        "gemini-embedding-001",
+        "gemini-embedding-2-preview",
+        "gemini-embedding-2",
+        "aqa",
+        "gemini-3.5-transcribe-live",
+        "gemini-2.5-flash-native-audio-latest",
+        "gemini-2.5-flash-native-audio-preview-09-2025",
+        "gemini-2.5-flash-native-audio-preview-12-2025",
+        "gemini-3.1-flash-live-preview",
+        "gemini-3.8-live",
+        "gemini-3.8-live-extended-thinking",
+        "gemini-4-live",
+        "gemini-live-1",
+        "gemini-live-duplex-1",
+        "genie-4",
+        "gemini-robotics-er-2-streaming-preview",
+        "gemini-3.5-live-translate-preview",
+        "gemini-4-live-translate",
+        "gemini-transcribe-live-1",
+        "gemini-decision-1",
+        "gemini-decision-2"
+      ],
+      "http503": 2,
+      "http429": 2,
+      "invalidResponses": 4,
+      "connectionFailures": 2,
+      "recovered503": 0,
+      "recovered429": 0,
+      "labeledByModel": {
+        "keywords": 60
+      },
+      "failedBatches": [],
+      "batches": [
+        {
+          "reviewIds": [
+            "B0GDXV2KJ4/R2J0AU88MYXBLD",
+            "B0GDXV2KJ4/R1SGD40HK2W5Y3",
+            "B0GDXV2KJ4/RIEEN96G46ADW",
+            "B0GDXV2KJ4/R2NY3X07TMOM4B",
+            "B0GDXV2KJ4/R8XDIROSLHSY7",
+            "B0GDXV2KJ4/R3LKNC6RL008FS",
+            "B0GDXV2KJ4/R1C5ON2G1WI8RJ",
+            "B0GDXV2KJ4/RKR4S5RXKE556",
+            "B0GDXV2KJ4/RNFPWOXNNJV2U",
+            "B0GDXV2KJ4/R3G9L0ZJ0QF8SO"
+          ],
+          "failures": [],
+          "model": "keywords",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0GDXV2KJ4/R1Q4C3D1C74R7I",
+            "B0GDXV2KJ4/R2EGRH2QE480GV",
+            "B0GDXV2KJ4/R33ARST0IWUODD",
+            "B0GDXV2KJ4/R29Z48RLNB35LY",
+            "B0GDXV2KJ4/R39D5XUG5ZRUSE",
+            "B0GDXV2KJ4/R3V3255WQFA0ZX",
+            "B0GDXV2KJ4/R2BFUU0NJ85HF6",
+            "B0GDXV2KJ4/R3I2VBLCNSD738",
+            "B0GDXV2KJ4/R2VPMWSW37ZAQG",
+            "B0GDXV2KJ4/R2EDD29NSUEG2J"
+          ],
+          "failures": [],
+          "model": "keywords",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0DV53XDDJ/R3LSEAFP1Q6D9D",
+            "B0DV53XDDJ/R23ON00W0MFIWV",
+            "B0DV53XDDJ/R3AFNBVQRQJLEE",
+            "B0DV53XDDJ/R1J72RRNAUIYU5",
+            "B0DV53XDDJ/R6TA6PX18DZBY",
+            "B0DV53XDDJ/ROI4LK90EXERJ",
+            "B0DV53XDDJ/R2D9YA5HJJB1EU",
+            "B0DV53XDDJ/R26YQJH2Z15NB5",
+            "B0DV53XDDJ/R394D300C5JTS0",
+            "B0DV53XDDJ/R8NJUEDZDKCXN"
+          ],
+          "failures": [],
+          "model": "keywords",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0DV53XDDJ/R2HWCZOJZLI0NQ",
+            "B0DV53XDDJ/R1LW0BTE6FPORK",
+            "B0DV53XDDJ/R36S10Y0W6090K",
+            "B0DV53XDDJ/RX8F0V6Y1JZK3",
+            "B0DV53XDDJ/R3BRJS5ZD9TSH1",
+            "B0DV53XDDJ/R2MDN5UPXSH7MI",
+            "B0DV53XDDJ/R2POH2D6GJTP9Z",
+            "B0DV53XDDJ/R2QWLJO1KJBX5G",
+            "B0DV53XDDJ/R16AI3NWIU4IYF",
+            "B0DV53XDDJ/R2N7VI0XT28S7P"
+          ],
+          "failures": [],
+          "model": "keywords",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B08R9LK9K3/R1IUCZFKGV3EW6",
+            "B08R9LK9K3/R2SACKYV6VHFMC",
+            "B08R9LK9K3/R2XAMUCZYLJDCW",
+            "B08R9LK9K3/RYYHOOWSF3I2L",
+            "B08R9LK9K3/RU1YV6XK7LEK1",
+            "B08R9LK9K3/R35T0RY4KB9LJM",
+            "B08R9LK9K3/RBP14YJ8UEWFF",
+            "B08R9LK9K3/R15TLY2FEXK5JV",
+            "B08R9LK9K3/R36RN2X2NXAWK5",
+            "B08R9LK9K3/RZIVYFIFDMQ0S"
+          ],
+          "failures": [],
+          "model": "keywords",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B08R9LK9K3/R22ZNOG27B2TC0",
+            "B08R9LK9K3/R3L2T9WI98Q425",
+            "B08R9LK9K3/R1ODWZHPVZN5XN",
+            "B08R9LK9K3/R30IUBM6695WD3",
+            "B08R9LK9K3/R229I34G4IDYXS",
+            "B08R9LK9K3/R3NP55Z9QC2PDN",
+            "B08R9LK9K3/R1SBPNPST82YZ2",
+            "B08R9LK9K3/R1L3TNS8KF1NE0",
+            "B08R9LK9K3/R2JV2VRDMC07A3",
+            "B08R9LK9K3/RVMQO2RNS4X6N"
+          ],
+          "failures": [],
+          "model": "keywords",
+          "status": "labeled"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "runId": "01MA36SY1B7FBTNMVNTYEKFQP4",
+        "provider": "serpapi",
+        "endpoint": "/amazon/search",
+        "label": "SerpApi",
+        "priceType": "PER_CALL",
+        "priceAmount": 0.015,
+        "flatFee": null,
+        "estimatedCostUsd": 0.015,
+        "actualCostUsd": 0.015,
+        "resultCount": 1,
+        "startedAt": "2026-12-17T23:53:38.444Z",
+        "finishedAt": "2026-12-17T23:53:40.855Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "queryParams": {
+            "k": "robot vacuum under $300",
+            "amazon_domain": "amazon.com"
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:53:45.693Z",
+        "finishedAt": "2026-12-17T23:53:55.691Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0GDXV2KJ4",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA36TJ3E64GSB9D7VF88XXAF",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:53:59.876Z",
+        "finishedAt": "2026-12-17T23:54:10.167Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0DV53XDDJ",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA36V049CK71E7XQHAH884J1",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:54:13.694Z",
+        "finishedAt": "2026-12-17T23:54:25.788Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B08R9LK9K3",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      }
+    ],
+    "screenshot": "robot-vacuums.png"
+  },
+  {
+    "question": "electric toothbrush",
+    "firstScreenMs": 11039,
+    "totalMs": 67413,
+    "screen": "OpenUI · Verdict\nWAIT\nWait\n\nThe leading product needs more review evidence.\n\nPrice\n$35.95\nListing says\n4.6 (140,200)\nIts most common problem\nShort Product Lifespan · 1 in 50\nOpen on Amazon\nSee why\n\nReviews read Dec 17 · Re-ranked in 0.7 ms, with no AI call",
+    "notice": [],
+    "calls": [
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      },
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      }
+    ],
+    "spent": 0.069,
+    "rankings": [
+      "B072YVWBXH",
+      "B0DLLGG2Z8",
+      "B0B5HRWH1S"
+    ],
+    "sid": "live-48b8bb30-3453-428f-a116-4cf6947d7318",
+    "stage": "ready",
+    "products": [
+      {
+        "asin": "B072YVWBXH",
+        "title": "Aquasonic Black Series Ultra Whitening Toothbrush – ADA Accepted Electric Toothbrush- 8 Brush Heads & Travel Case – 40,000 VPM Electric Motor & Wireless Charging - 4 Modes w Smart Timer",
+        "priceUsd": 35.95,
+        "stars": 4.6,
+        "ratingsTotal": 140200,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.04,
+          "2": 0.02,
+          "3": 0.04,
+          "4": 0.13,
+          "5": 0.77
+        },
+        "url": "https://www.amazon.com/dp/B072YVWBXH",
+        "imageUrl": "https://m.media-amazon.com/images/I/71EyxXMoLgL._AC_UL320_.jpg"
+      },
+      {
+        "asin": "B0B5HRWH1S",
+        "title": "Oral-B iO Series 3 Limited Deep Clean Rechargeable Electric Toothbrush for Adults, Black, 3 Modes, Smart Pressure Sensor, Plaque Removal and Gum Care, 2 Replacement Brush Heads, Travel Case",
+        "priceUsd": 69.99,
+        "stars": 4.3,
+        "ratingsTotal": 19900,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.1,
+          "2": 0.03,
+          "3": 0.04,
+          "4": 0.11,
+          "5": 0.72
+        },
+        "url": "https://www.amazon.com/dp/B0B5HRWH1S",
+        "imageUrl": "https://m.media-amazon.com/images/I/71aoOJcISNL._AC_UL320_.jpg"
+      },
+      {
+        "asin": "B0DLLGG2Z8",
+        "title": "Oral-B iO Series 2 Limited Simple Clean Rechargeable Electric Toothbrush for Adults, Night Black, 3 Modes, Automatic Pressure Sensor for Gum Care, Travel Case",
+        "priceUsd": 49.99,
+        "stars": 4.4,
+        "ratingsTotal": 2800,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.08,
+          "2": 0.03,
+          "3": 0.05,
+          "4": 0.1,
+          "5": 0.74
+        },
+        "url": "https://www.amazon.com/dp/B0DLLGG2Z8",
+        "imageUrl": "https://m.media-amazon.com/images/I/71oF3gIE1EL._AC_UL320_.jpg"
+      }
+    ],
+    "reviewCounts": [
+      20,
+      20,
+      20
+    ],
+    "gemini": {
+      "calls": 7,
+      "listCalls": 1,
+      "model": "gemini-3.5-flash-lite",
+      "fallback": "gemini-3.8-flash",
+      "modelsListed": [
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro-preview-tts",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-pro-latest",
+        "gemini-2.5-pro",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash-image",
+        "gemini-3-flash-preview",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image-preview",
+        "gemini-3-pro-image",
+        "nano-banana-pro-preview",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-lite-image",
+        "gemini-nano-banana-2.1",
+        "gemini-nano-banana-3",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-omni-flash-preview",
+        "gemini-omni-1.1-flash",
+        "gemini-omni-1.2-flash",
+        "gemini-3.5-transcribe",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "lyria-3-clip-preview",
+        "lyria-3-pro-preview",
+        "lyria-3.5",
+        "lyria-4",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-robotics-er-2-preview",
+        "gemini-2.5-computer-use-preview-10-2025",
+        "gemini-transcribe-1",
+        "antigravity-preview-05-2026",
+        "antigravity-preview-09-2026",
+        "antigravity-preview-latest",
+        "deep-research-max-preview-04-2026",
+        "deep-research-preview-04-2026",
+        "gemini-embedding-001",
+        "gemini-embedding-2-preview",
+        "gemini-embedding-2",
+        "aqa",
+        "gemini-3.5-transcribe-live",
+        "gemini-2.5-flash-native-audio-latest",
+        "gemini-2.5-flash-native-audio-preview-09-2025",
+        "gemini-2.5-flash-native-audio-preview-12-2025",
+        "gemini-3.1-flash-live-preview",
+        "gemini-3.8-live",
+        "gemini-3.8-live-extended-thinking",
+        "gemini-4-live",
+        "gemini-live-1",
+        "gemini-live-duplex-1",
+        "genie-4",
+        "gemini-robotics-er-2-streaming-preview",
+        "gemini-3.5-live-translate-preview",
+        "gemini-4-live-translate",
+        "gemini-transcribe-live-1",
+        "gemini-decision-1",
+        "gemini-decision-2"
+      ],
+      "http503": 0,
+      "http429": 0,
+      "invalidResponses": 0,
+      "connectionFailures": 0,
+      "recovered503": 0,
+      "recovered429": 0,
+      "labeledByModel": {
+        "gemini-3.5-flash-lite": 60
+      },
+      "failedBatches": [],
+      "batches": [
+        {
+          "reviewIds": [
+            "B072YVWBXH/R76OCVHRH00EY",
+            "B072YVWBXH/ROBZK9SLETZJR",
+            "B072YVWBXH/RGTOO7VF2DFHY",
+            "B072YVWBXH/R3477X8V6RGZG3",
+            "B072YVWBXH/R1YTOU91KH74DV",
+            "B072YVWBXH/R2XNNSX2LGUSDQ",
+            "B072YVWBXH/R34WC10JGKAB6H",
+            "B072YVWBXH/R1V6MAZTNOYHVT",
+            "B072YVWBXH/RLBZ5V229V6MY",
+            "B072YVWBXH/RFPDK2Y4YMTC0"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B072YVWBXH/R1W1F6X57S8XR2",
+            "B072YVWBXH/R2F1BZ2UP42IX6",
+            "B072YVWBXH/R15207I8MLN8KT",
+            "B072YVWBXH/R2631ESWB3QSE3",
+            "B072YVWBXH/R3NOW3FG6DLK8P",
+            "B072YVWBXH/RXNL2LD54LM0W",
+            "B072YVWBXH/RMRFQJ600DG67",
+            "B072YVWBXH/R39J47DT30JJ0D",
+            "B072YVWBXH/R142GFSP3GPYJP",
+            "B072YVWBXH/RVQ6GMB0G36GT"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0B5HRWH1S/RFA7G0E2XXAMA",
+            "B0B5HRWH1S/R14Q3MKEBYJG9S",
+            "B0B5HRWH1S/R3U16QG7YPW7IS",
+            "B0B5HRWH1S/R3L8F1HF8I2UYG",
+            "B0B5HRWH1S/R28D4OK6S8ZKGZ",
+            "B0B5HRWH1S/R8DV15FOE5X0E",
+            "B0B5HRWH1S/R3G7DP48EQEV5J",
+            "B0B5HRWH1S/R1QUIPVJYZSVGX",
+            "B0B5HRWH1S/R3Q2LFEYKHUJCV",
+            "B0B5HRWH1S/R1XCU67L6Q9HYT"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0B5HRWH1S/RVSHH8GO15WIX",
+            "B0B5HRWH1S/R3C6I7L25O49Z5",
+            "B0B5HRWH1S/R3JHMCXMOFJH87",
+            "B0B5HRWH1S/R6X8M7YWGAUSQ",
+            "B0B5HRWH1S/RC2LI7LISYWBE",
+            "B0B5HRWH1S/R2N8FWRSDQWVBC",
+            "B0B5HRWH1S/R2BJAR1BGB2GTW",
+            "B0B5HRWH1S/R3VCU74BWK4TI7",
+            "B0B5HRWH1S/RRUOIEWLFV3SA",
+            "B0B5HRWH1S/RZ93KHUID846L"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0DLLGG2Z8/RN85N038VLALW",
+            "B0DLLGG2Z8/R15I21WHSI0CM0",
+            "B0DLLGG2Z8/R37B17X01LX0SU",
+            "B0DLLGG2Z8/R3M4RRT1XBDU5Q",
+            "B0DLLGG2Z8/R2VYVXM7I3R2C1",
+            "B0DLLGG2Z8/R1FV7GXFOTE7HI",
+            "B0DLLGG2Z8/RNSN2EMXHMQ5F",
+            "B0DLLGG2Z8/R1CVNBLSCR0HK3",
+            "B0DLLGG2Z8/R3RPHC5L0CN4Y8",
+            "B0DLLGG2Z8/R1QZGQJPPF2VMG"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0DLLGG2Z8/RW26IRRSJ6MS",
+            "B0DLLGG2Z8/R1S24BP77FGSGE",
+            "B0DLLGG2Z8/R1MWOIWV5WB9J0",
+            "B0DLLGG2Z8/R25FC6MJZNUUBV",
+            "B0DLLGG2Z8/RMW7PVHEQQZB3",
+            "B0DLLGG2Z8/R1EFGGDFCR8Y4Q",
+            "B0DLLGG2Z8/R31KMPS1HPL73O",
+            "B0DLLGG2Z8/R1KQK3GVDX4YYJ",
+            "B0DLLGG2Z8/R10R5VI0AWBWAK",
+            "B0DLLGG2Z8/R1E0ENTJIDX0SR"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "runId": "01MA36ZFE5VZHPCKMQFYGY4EZY",
+        "provider": "serpapi",
+        "endpoint": "/amazon/search",
+        "label": "SerpApi",
+        "priceType": "PER_CALL",
+        "priceAmount": 0.015,
+        "flatFee": null,
+        "estimatedCostUsd": 0.015,
+        "actualCostUsd": 0.015,
+        "resultCount": 1,
+        "startedAt": "2026-12-17T23:56:40.080Z",
+        "finishedAt": "2026-12-17T23:56:42.630Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "queryParams": {
+            "k": "electric toothbrush",
+            "amazon_domain": "amazon.com"
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA36ZPFHGS36A00C0JSB5X19",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:56:47.760Z",
+        "finishedAt": "2026-12-17T23:56:57.779Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B072YVWBXH",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA3703RBHEHP566SXHGQ70ET",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:57:01.340Z",
+        "finishedAt": "2026-12-17T23:57:11.355Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0B5HRWH1S",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA370H11EJ7X6H006V9X3C8R",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:57:14.852Z",
+        "finishedAt": "2026-12-17T23:57:22.715Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0DLLGG2Z8",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      }
+    ],
+    "screenshot": "electric-toothbrush.png"
+  },
+  {
+    "question": "portable blender",
+    "firstScreenMs": 12017,
+    "totalMs": 73974,
+    "screen": "OpenUI · Verdict\nWAIT\nWait\n\nThe leading product needs more review evidence.\n\nPrice\n$69.99\nListing says\n4.2 (3,500)\nIts most common problem\nCharging Failures · 1 in 17\nOpen on Amazon\nSee why\n\nReviews read Dec 17 · Re-ranked in 0.5 ms, with no AI call",
+    "notice": [],
+    "calls": [
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      },
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      }
+    ],
+    "spent": 0.069,
+    "rankings": [
+      "B0DB6KW9SQ",
+      "B0C2FF4JD1",
+      "B0C2FRWBD6"
+    ],
+    "sid": "live-431813cc-9506-4457-991c-a58314afe3e6",
+    "stage": "ready",
+    "products": [
+      {
+        "asin": "B0C2FF4JD1",
+        "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Black, BC151BK",
+        "priceUsd": 49.99,
+        "stars": 4.3,
+        "ratingsTotal": 14800,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.1,
+          "2": 0.03,
+          "3": 0.05,
+          "4": 0.1,
+          "5": 0.72
+        },
+        "url": "https://www.amazon.com/dp/B0C2FF4JD1",
+        "imageUrl": "https://m.media-amazon.com/images/I/710pmzvXYrL._AC_UY218_.jpg"
+      },
+      {
+        "asin": "B0C2FRWBD6",
+        "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Cranberry Red, BC151CR",
+        "priceUsd": 39.99,
+        "stars": 4.3,
+        "ratingsTotal": 14800,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.1,
+          "2": 0.03,
+          "3": 0.05,
+          "4": 0.1,
+          "5": 0.72
+        },
+        "url": "https://www.amazon.com/dp/B0C2FRWBD6",
+        "imageUrl": "https://m.media-amazon.com/images/I/71-8B4e3zWL._AC_UY218_.jpg"
+      },
+      {
+        "asin": "B0DB6KW9SQ",
+        "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Grey, BC251GY",
+        "priceUsd": 69.99,
+        "stars": 4.2,
+        "ratingsTotal": 3500,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.11,
+          "2": 0.04,
+          "3": 0.05,
+          "4": 0.08,
+          "5": 0.72
+        },
+        "url": "https://www.amazon.com/dp/B0DB6KW9SQ",
+        "imageUrl": "https://m.media-amazon.com/images/I/71Gll2KaQfL._AC_UY218_.jpg"
+      }
+    ],
+    "reviewCounts": [
+      20,
+      20,
+      20
+    ],
+    "gemini": {
+      "calls": 7,
+      "listCalls": 1,
+      "model": "gemini-3.5-flash-lite",
+      "fallback": "gemini-3.8-flash",
+      "modelsListed": [
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro-preview-tts",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-pro-latest",
+        "gemini-2.5-pro",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash-image",
+        "gemini-3-flash-preview",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image-preview",
+        "gemini-3-pro-image",
+        "nano-banana-pro-preview",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-lite-image",
+        "gemini-nano-banana-2.1",
+        "gemini-nano-banana-3",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-omni-flash-preview",
+        "gemini-omni-1.1-flash",
+        "gemini-omni-1.2-flash",
+        "gemini-3.5-transcribe",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "lyria-3-clip-preview",
+        "lyria-3-pro-preview",
+        "lyria-3.5",
+        "lyria-4",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-robotics-er-2-preview",
+        "gemini-2.5-computer-use-preview-10-2025",
+        "gemini-transcribe-1",
+        "antigravity-preview-05-2026",
+        "antigravity-preview-09-2026",
+        "antigravity-preview-latest",
+        "deep-research-max-preview-04-2026",
+        "deep-research-preview-04-2026",
+        "gemini-embedding-001",
+        "gemini-embedding-2-preview",
+        "gemini-embedding-2",
+        "aqa",
+        "gemini-3.5-transcribe-live",
+        "gemini-2.5-flash-native-audio-latest",
+        "gemini-2.5-flash-native-audio-preview-09-2025",
+        "gemini-2.5-flash-native-audio-preview-12-2025",
+        "gemini-3.1-flash-live-preview",
+        "gemini-3.8-live",
+        "gemini-3.8-live-extended-thinking",
+        "gemini-4-live",
+        "gemini-live-1",
+        "gemini-live-duplex-1",
+        "genie-4",
+        "gemini-robotics-er-2-streaming-preview",
+        "gemini-3.5-live-translate-preview",
+        "gemini-4-live-translate",
+        "gemini-transcribe-live-1",
+        "gemini-decision-1",
+        "gemini-decision-2"
+      ],
+      "http503": 0,
+      "http429": 0,
+      "invalidResponses": 0,
+      "connectionFailures": 0,
+      "recovered503": 0,
+      "recovered429": 0,
+      "labeledByModel": {
+        "gemini-3.5-flash-lite": 60
+      },
+      "failedBatches": [],
+      "batches": [
+        {
+          "reviewIds": [
+            "B0C2FF4JD1/R3LAED3TD42S2P",
+            "B0C2FF4JD1/R2WR3K9ROF5TUN",
+            "B0C2FF4JD1/R16E6WF8Q7Z7D9",
+            "B0C2FF4JD1/R3JZ393LBNN7Z8",
+            "B0C2FF4JD1/R2PPLA61JC2KGL",
+            "B0C2FF4JD1/R20IOO50EQJC5",
+            "B0C2FF4JD1/R17EI1HQJQTKJ6",
+            "B0C2FF4JD1/R3KKCHCMXDOKCQ",
+            "B0C2FF4JD1/R2REE84QTZGFTO",
+            "B0C2FF4JD1/R3K63QQQAJYEMR"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0C2FF4JD1/RW9M0T8X9R188",
+            "B0C2FF4JD1/RW6S8DI09FKXY",
+            "B0C2FF4JD1/R3QN50KKLHVVFN",
+            "B0C2FF4JD1/R3ZOSRX8W9L37",
+            "B0C2FF4JD1/RR47J515Y2SZP",
+            "B0C2FF4JD1/R3LVZGQI0A6FXR",
+            "B0C2FF4JD1/R13PQ60E9JVTST",
+            "B0C2FF4JD1/R3U32AF6ZMTD1G",
+            "B0C2FF4JD1/R20HCNYMFTBA5G",
+            "B0C2FF4JD1/R20W1E8EKLX5VB"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0C2FRWBD6/R3LAED3TD42S2P",
+            "B0C2FRWBD6/R2WR3K9ROF5TUN",
+            "B0C2FRWBD6/R16E6WF8Q7Z7D9",
+            "B0C2FRWBD6/R3JZ393LBNN7Z8",
+            "B0C2FRWBD6/R2PPLA61JC2KGL",
+            "B0C2FRWBD6/R20IOO50EQJC5",
+            "B0C2FRWBD6/R17EI1HQJQTKJ6",
+            "B0C2FRWBD6/R3KKCHCMXDOKCQ",
+            "B0C2FRWBD6/R2REE84QTZGFTO",
+            "B0C2FRWBD6/R3K63QQQAJYEMR"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0C2FRWBD6/RW9M0T8X9R188",
+            "B0C2FRWBD6/RW6S8DI09FKXY",
+            "B0C2FRWBD6/R3QN50KKLHVVFN",
+            "B0C2FRWBD6/R3ZOSRX8W9L37",
+            "B0C2FRWBD6/RR47J515Y2SZP",
+            "B0C2FRWBD6/R3LVZGQI0A6FXR",
+            "B0C2FRWBD6/R13PQ60E9JVTST",
+            "B0C2FRWBD6/R3U32AF6ZMTD1G",
+            "B0C2FRWBD6/R20HCNYMFTBA5G",
+            "B0C2FRWBD6/R20W1E8EKLX5VB"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0DB6KW9SQ/R5ZFHML9T8X2G",
+            "B0DB6KW9SQ/RA0CSK63VWYRU",
+            "B0DB6KW9SQ/RR1SN4E3FIGX8",
+            "B0DB6KW9SQ/R1FKJPVRKR28RQ",
+            "B0DB6KW9SQ/R3V1A3W8HZ4HOK",
+            "B0DB6KW9SQ/R1UPRKSIYFJGIU",
+            "B0DB6KW9SQ/R3S8X5SYYYJ04I",
+            "B0DB6KW9SQ/R3839UF76X4OGE",
+            "B0DB6KW9SQ/R1291WVY8J2YQ1",
+            "B0DB6KW9SQ/RXMARNZQ4NYHV"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0DB6KW9SQ/R31W2M9WX00742",
+            "B0DB6KW9SQ/R3H70IB7GHO0F6",
+            "B0DB6KW9SQ/R314NCMN90GNX5",
+            "B0DB6KW9SQ/R3LADOO7QMB52X",
+            "B0DB6KW9SQ/R23HDOEY21Z1WV",
+            "B0DB6KW9SQ/R35NVLPFQ8MFB7",
+            "B0DB6KW9SQ/R1FMM02OW4KLXU",
+            "B0DB6KW9SQ/R2S4N62UMZI4IT",
+            "B0DB6KW9SQ/RB8SPXLSFD4HQ",
+            "B0DB6KW9SQ/R1LQO9DNJ8KX27"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "runId": "01MA371H9X1E68FPVSA2AA3HRT",
+        "provider": "serpapi",
+        "endpoint": "/amazon/search",
+        "label": "SerpApi",
+        "priceType": "PER_CALL",
+        "priceAmount": 0.015,
+        "flatFee": null,
+        "estimatedCostUsd": 0.015,
+        "actualCostUsd": 0.015,
+        "resultCount": 1,
+        "startedAt": "2026-12-17T23:57:47.512Z",
+        "finishedAt": "2026-12-17T23:57:50.952Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "queryParams": {
+            "k": "portable blender",
+            "amazon_domain": "amazon.com"
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA371SZH8CPPWCKDHGQ9GQ45",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:57:56.804Z",
+        "finishedAt": "2026-12-17T23:58:06.870Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0C2FF4JD1",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA37284K5Y5MWX8BC88GCM0A",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:58:11.373Z",
+        "finishedAt": "2026-12-17T23:58:23.600Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0C2FRWBD6",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA372TZYQ620S0KY4ECSRZB5",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:58:30.891Z",
+        "finishedAt": "2026-12-17T23:58:40.907Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0DB6KW9SQ",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      }
+    ],
+    "screenshot": "portable-blender.png"
+  },
+  {
+    "question": "office chair under $200",
+    "firstScreenMs": 11441,
+    "totalMs": 11588,
+    "screen": "No close saved comparison for this question.",
+    "notice": [
+      "No close saved comparison for this question."
+    ],
+    "calls": [
+      {
+        "calls": 0,
+        "http429": 0,
+        "http503": 0,
+        "model": "saved"
+      }
+    ],
+    "spent": 0.015,
+    "rankings": [],
+    "products": [],
+    "screenshot": "office-chair.png"
+  },
+  {
+    "question": "kids tablet",
+    "firstScreenMs": 11554,
+    "totalMs": 67492,
+    "screen": "OpenUI · Verdict\nWAIT\nWait\n\nThe leading product needs more review evidence.\n\nPrice\n$89.99\nListing says\n4.2 (2,900)\nIts most common problem\nPower Failure and Won't Turn On · 1 in 13\nOpen on Amazon\nSee why\n\nReviews read Dec 18 · Re-ranked in 0.6 ms, with no AI call",
+    "notice": [],
+    "calls": [
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      },
+      {
+        "calls": 1,
+        "http429": 0,
+        "http503": 0,
+        "model": "gemini-3.5-flash-lite",
+        "listCalls": 1
+      }
+    ],
+    "spent": 0.069,
+    "rankings": [
+      "B0D1BTG3RK",
+      "B0C4T8QFSF",
+      "B0CTQGMC9M"
+    ],
+    "sid": "live-ceb80ca1-72b7-43f6-ae4a-db1642cff12e",
+    "stage": "ready",
+    "products": [
+      {
+        "asin": "B0CTQGMC9M",
+        "title": "Kids Tablet 7 inch Android, 4GB RAM 32GB ROM, 1TB Expandsion, with Parental Control, WiFi, Bluetooth, Dual Camera with Silicone Case, 1PCS (Blue)",
+        "priceUsd": 45.99,
+        "stars": 4,
+        "ratingsTotal": 1700,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.14,
+          "2": 0.05,
+          "3": 0.1,
+          "4": 0.1,
+          "5": 0.61
+        },
+        "url": "https://www.amazon.com/dp/B0CTQGMC9M",
+        "imageUrl": "https://m.media-amazon.com/images/I/61Ba19KWxLL._AC_UY218_.jpg"
+      },
+      {
+        "asin": "B0D1BTG3RK",
+        "title": "COLORROOM 2026 Upgraded Android 15 Tablet, 10inch Kids Tablet, Octa-core CPU, 10GB+64GB+1TB Expand Tablets for Kids with Kids Space, Parental Control, 6000mAh Big Battery,Touchscreen Tableta,Blue",
+        "priceUsd": 89.99,
+        "stars": 4.2,
+        "ratingsTotal": 2900,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.14,
+          "2": 0.03,
+          "3": 0.05,
+          "4": 0.08,
+          "5": 0.7
+        },
+        "url": "https://www.amazon.com/dp/B0D1BTG3RK",
+        "imageUrl": "https://m.media-amazon.com/images/I/71Mw9L1ay1L._AC_UY218_.jpg"
+      },
+      {
+        "asin": "B0C4T8QFSF",
+        "title": "7 inch Kids Tablet with Case, WiFi Tablets for Kids, Android Toddler Tablet, 32GB Storage, Dual Camera, Shockproof Case, Parental Controls Tablets Support Netflix YouTube (Green)",
+        "priceUsd": 47.99,
+        "stars": 3.9,
+        "ratingsTotal": 3300,
+        "role": "alternative",
+        "ratingHistogram": {
+          "1": 0.15,
+          "2": 0.05,
+          "3": 0.08,
+          "4": 0.11,
+          "5": 0.61
+        },
+        "url": "https://www.amazon.com/dp/B0C4T8QFSF",
+        "imageUrl": "https://m.media-amazon.com/images/I/71+iL3JMkOL._AC_UY218_.jpg"
+      }
+    ],
+    "reviewCounts": [
+      20,
+      20,
+      20
+    ],
+    "gemini": {
+      "calls": 7,
+      "listCalls": 1,
+      "model": "gemini-3.5-flash-lite",
+      "fallback": "gemini-3.8-flash",
+      "modelsListed": [
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro-preview-tts",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-pro-latest",
+        "gemini-2.5-pro",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash-image",
+        "gemini-3-flash-preview",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image-preview",
+        "gemini-3-pro-image",
+        "nano-banana-pro-preview",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-lite-image",
+        "gemini-nano-banana-2.1",
+        "gemini-nano-banana-3",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-omni-flash-preview",
+        "gemini-omni-1.1-flash",
+        "gemini-omni-1.2-flash",
+        "gemini-3.5-transcribe",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "lyria-3-clip-preview",
+        "lyria-3-pro-preview",
+        "lyria-3.5",
+        "lyria-4",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-robotics-er-2-preview",
+        "gemini-2.5-computer-use-preview-10-2025",
+        "gemini-transcribe-1",
+        "antigravity-preview-05-2026",
+        "antigravity-preview-09-2026",
+        "antigravity-preview-latest",
+        "deep-research-max-preview-04-2026",
+        "deep-research-preview-04-2026",
+        "gemini-embedding-001",
+        "gemini-embedding-2-preview",
+        "gemini-embedding-2",
+        "aqa",
+        "gemini-3.5-transcribe-live",
+        "gemini-2.5-flash-native-audio-latest",
+        "gemini-2.5-flash-native-audio-preview-09-2025",
+        "gemini-2.5-flash-native-audio-preview-12-2025",
+        "gemini-3.1-flash-live-preview",
+        "gemini-3.8-live",
+        "gemini-3.8-live-extended-thinking",
+        "gemini-4-live",
+        "gemini-live-1",
+        "gemini-live-duplex-1",
+        "genie-4",
+        "gemini-robotics-er-2-streaming-preview",
+        "gemini-3.5-live-translate-preview",
+        "gemini-4-live-translate",
+        "gemini-transcribe-live-1",
+        "gemini-decision-1",
+        "gemini-decision-2"
+      ],
+      "http503": 0,
+      "http429": 0,
+      "invalidResponses": 0,
+      "connectionFailures": 0,
+      "recovered503": 0,
+      "recovered429": 0,
+      "labeledByModel": {
+        "gemini-3.5-flash-lite": 60
+      },
+      "failedBatches": [],
+      "batches": [
+        {
+          "reviewIds": [
+            "B0CTQGMC9M/R2I67NR0CHHQSP",
+            "B0CTQGMC9M/R3QSKY56GL9OC2",
+            "B0CTQGMC9M/R1S4VTBAYXP2R2",
+            "B0CTQGMC9M/R1ZKKDNZ34UQOW",
+            "B0CTQGMC9M/R7UANKFPY29ND",
+            "B0CTQGMC9M/R2O2U69YHWSTMJ",
+            "B0CTQGMC9M/R1AYKMFEHG8GE3",
+            "B0CTQGMC9M/R39KXFA7F6MAK",
+            "B0CTQGMC9M/R147HMOQY35ZN7",
+            "B0CTQGMC9M/R3QZCNEZKVYP4W"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0CTQGMC9M/RCXJ9FFQGESRF",
+            "B0CTQGMC9M/R2VI87LZ8DHNGU",
+            "B0CTQGMC9M/R3ALP5EQN8RA66",
+            "B0CTQGMC9M/R3G5LCMUDW8JV1",
+            "B0CTQGMC9M/R2BLZBGQLNLM23",
+            "B0CTQGMC9M/R2RT2T48020YY7",
+            "B0CTQGMC9M/R1M75BH9DEV8CL",
+            "B0CTQGMC9M/R2ETEJNSHFR8EG",
+            "B0CTQGMC9M/RVNRJOEPYV9L",
+            "B0CTQGMC9M/R3G0HZF18KE05L"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0D1BTG3RK/R36OPYIU6Y4SNP",
+            "B0D1BTG3RK/R197XTLJ6YE7HP",
+            "B0D1BTG3RK/R1JJPXC3QB6CIY",
+            "B0D1BTG3RK/R18L4ZR9OSQOB9",
+            "B0D1BTG3RK/R3OQPEP3KGLBWB",
+            "B0D1BTG3RK/R25SYQAMBXRAZI",
+            "B0D1BTG3RK/R1TFMEXCI1J80D",
+            "B0D1BTG3RK/R31P3C4V4K0FHN",
+            "B0D1BTG3RK/R2L0PJFFHTHIXV",
+            "B0D1BTG3RK/RA4467ISB70RS"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0D1BTG3RK/R2UQYZR9O3T68D",
+            "B0D1BTG3RK/R10V5ZRWI42DBA",
+            "B0D1BTG3RK/R13RW8PD285J3O",
+            "B0D1BTG3RK/R3VV4MDR8RKR76",
+            "B0D1BTG3RK/R2HWFW4VPZD2ND",
+            "B0D1BTG3RK/RKPL1GOV114Q0",
+            "B0D1BTG3RK/R2MRHLJGH5OZQ",
+            "B0D1BTG3RK/R117LJ8YJ9ZUGT",
+            "B0D1BTG3RK/R2G73ZWVBGIECK",
+            "B0D1BTG3RK/R2FZ9CWTDNEGAC"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0C4T8QFSF/R241845GQJ1AQ6",
+            "B0C4T8QFSF/R1SR4CXIKVUIIQ",
+            "B0C4T8QFSF/R2CRBWYWKEMPG2",
+            "B0C4T8QFSF/R1D80EONWDHO0K",
+            "B0C4T8QFSF/R1FLLMTNIFN4QA",
+            "B0C4T8QFSF/RXC1NO21AZ8BK",
+            "B0C4T8QFSF/RB9LXIGF67N3L",
+            "B0C4T8QFSF/RTHD1IWZK3Y6",
+            "B0C4T8QFSF/R4O05RX09W6NS",
+            "B0C4T8QFSF/R2IP76AA4IOPUK"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        },
+        {
+          "reviewIds": [
+            "B0C4T8QFSF/RUQVX6LUJ5SL9",
+            "B0C4T8QFSF/R36TNQAMMFA9ZG",
+            "B0C4T8QFSF/RSL6I8UUMC4RD",
+            "B0C4T8QFSF/R2LHZJWW9H3VCI",
+            "B0C4T8QFSF/R2ZF5PZTXEC8CH",
+            "B0C4T8QFSF/R15KVWNHRXCWUC",
+            "B0C4T8QFSF/RNIIN1GG63SDC",
+            "B0C4T8QFSF/RST36D3ZQ6XK9",
+            "B0C4T8QFSF/R1797RMLVLM590",
+            "B0C4T8QFSF/R3H7BZ2CHGYN3I"
+          ],
+          "failures": [],
+          "model": "gemini-3.5-flash-lite",
+          "status": "labeled"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "runId": "01MA37454QR85YK72JTVSH44MT",
+        "provider": "serpapi",
+        "endpoint": "/amazon/search",
+        "label": "SerpApi",
+        "priceType": "PER_CALL",
+        "priceAmount": 0.015,
+        "flatFee": null,
+        "estimatedCostUsd": 0.015,
+        "actualCostUsd": 0.015,
+        "resultCount": 1,
+        "startedAt": "2026-12-17T23:59:13.362Z",
+        "finishedAt": "2026-12-17T23:59:15.874Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "queryParams": {
+            "k": "kids tablet",
+            "amazon_domain": "amazon.com"
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA374DQ0KPT4MYFPTPX7P8FG",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:59:22.520Z",
+        "finishedAt": "2026-12-17T23:59:32.502Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0CTQGMC9M",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA374VKZHFPTTPJ4980680R9",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:59:36.732Z",
+        "finishedAt": "2026-12-17T23:59:46.699Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0D1BTG3RK",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      },
+      {
+        "runId": "01MA3758XB1KAFWFPSADT77161",
+        "provider": "apify",
+        "endpoint": "/axesso_data/amazon-reviews-scraper",
+        "label": "Amazon Reviews Scraper (Axesso)",
+        "priceType": "PER_RESULT",
+        "priceAmount": 0.0009,
+        "flatFee": null,
+        "estimatedCostUsd": 0.018,
+        "actualCostUsd": 0.018,
+        "resultCount": 20,
+        "startedAt": "2026-12-17T23:59:50.320Z",
+        "finishedAt": "2026-12-18T00:00:00.553Z",
+        "status": "COMPLETED",
+        "providerHttpStatus": 200,
+        "cached": false,
+        "input": {
+          "body": {
+            "input": [
+              {
+                "asin": "B0C4T8QFSF",
+                "domainCode": "com",
+                "maxPages": 2,
+                "sortBy": "recent",
+                "filterByStar": "critical"
+              }
+            ]
+          }
+        },
+        "billingSource": "cost.value"
+      }
+    ],
+    "screenshot": "kids-tablet.png"
+  },
+  {
+    "question": "running shoes",
+    "firstScreenMs": 11490,
+    "totalMs": 11688,
+    "screen": "No close saved comparison for this question.",
+    "notice": [
+      "No close saved comparison for this question."
+    ],
+    "calls": [
+      {
+        "calls": 0,
+        "http429": 0,
+        "http503": 0,
+        "model": "saved"
+      }
+    ],
+    "spent": 0.015,
+    "rankings": [],
+    "products": [],
+    "screenshot": "running-shoes.png"
+  }
+]

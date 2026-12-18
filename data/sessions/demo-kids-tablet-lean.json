@@ -1,0 +1,1397 @@
+{
+  "query": "kids tablet",
+  "category": "kids tablet",
+  "products": [
+    {
+      "asin": "B0CTQGMC9M",
+      "title": "Kids Tablet 7 inch Android, 4GB RAM 32GB ROM, 1TB Expandsion, with Parental Control, WiFi, Bluetooth, Dual Camera with Silicone Case, 1PCS (Blue)",
+      "priceUsd": 45.99,
+      "stars": 4,
+      "ratingsTotal": 1700,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.14,
+        "2": 0.05,
+        "3": 0.1,
+        "4": 0.1,
+        "5": 0.61
+      },
+      "url": "https://www.amazon.com/dp/B0CTQGMC9M",
+      "imageUrl": "https://m.media-amazon.com/images/I/61Ba19KWxLL._AC_UY218_.jpg"
+    },
+    {
+      "asin": "B0D1BTG3RK",
+      "title": "COLORROOM 2026 Upgraded Android 15 Tablet, 10inch Kids Tablet, Octa-core CPU, 10GB+64GB+1TB Expand Tablets for Kids with Kids Space, Parental Control, 6000mAh Big Battery,Touchscreen Tableta,Blue",
+      "priceUsd": 89.99,
+      "stars": 4.2,
+      "ratingsTotal": 2900,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.14,
+        "2": 0.03,
+        "3": 0.05,
+        "4": 0.08,
+        "5": 0.7
+      },
+      "url": "https://www.amazon.com/dp/B0D1BTG3RK",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Mw9L1ay1L._AC_UY218_.jpg"
+    },
+    {
+      "asin": "B0C4T8QFSF",
+      "title": "7 inch Kids Tablet with Case, WiFi Tablets for Kids, Android Toddler Tablet, 32GB Storage, Dual Camera, Shockproof Case, Parental Controls Tablets Support Netflix YouTube (Green)",
+      "priceUsd": 47.99,
+      "stars": 3.9,
+      "ratingsTotal": 3300,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.15,
+        "2": 0.05,
+        "3": 0.08,
+        "4": 0.11,
+        "5": 0.61
+      },
+      "url": "https://www.amazon.com/dp/B0C4T8QFSF",
+      "imageUrl": "https://m.media-amazon.com/images/I/71+iL3JMkOL._AC_UY218_.jpg"
+    }
+  ],
+  "reviews": {
+    "B0CTQGMC9M/R2I67NR0CHHQSP": {
+      "id": "B0CTQGMC9M/R2I67NR0CHHQSP",
+      "asin": "B0CTQGMC9M",
+      "title": "they overheat and crack which is dangerous around children",
+      "text": "I bought a total of four of these have had to return two twice and finally return three total for a refund, they overheat and crack which is dangerous around children. Would not recommend this specific product.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2I67NR0CHHQSP",
+      "variant": "Color: Purple",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R3QSKY56GL9OC2": {
+      "id": "B0CTQGMC9M/R3QSKY56GL9OC2",
+      "asin": "B0CTQGMC9M",
+      "title": "Do NOT buy",
+      "text": "Broke right after return window, costs more to fix than to buy a better brand. Do NOT BUY",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3QSKY56GL9OC2",
+      "variant": "Color: Pink",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R1S4VTBAYXP2R2": {
+      "id": "B0CTQGMC9M/R1S4VTBAYXP2R2",
+      "asin": "B0CTQGMC9M",
+      "title": "They are cheap but it does not respond",
+      "text": "They are cheap my kids used it like 3 times and it does not respond they do not work",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1S4VTBAYXP2R2",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R1ZKKDNZ34UQOW": {
+      "id": "B0CTQGMC9M/R1ZKKDNZ34UQOW",
+      "asin": "B0CTQGMC9M",
+      "title": "Lasted about 5 weeks and Black Death screen",
+      "text": "Lasted about 5 weeks and Black Death screen. Can’t boot up or reset tablet.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 26, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1ZKKDNZ34UQOW",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R7UANKFPY29ND": {
+      "id": "B0CTQGMC9M/R7UANKFPY29ND",
+      "asin": "B0CTQGMC9M",
+      "title": "Slow",
+      "text": "Slow, broken.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 26, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R7UANKFPY29ND",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R2O2U69YHWSTMJ": {
+      "id": "B0CTQGMC9M/R2O2U69YHWSTMJ",
+      "asin": "B0CTQGMC9M",
+      "title": "My daughters tablet does not work",
+      "text": "My daughters tablet does not work",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2O2U69YHWSTMJ",
+      "variant": "Color: Pink",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R1AYKMFEHG8GE3": {
+      "id": "B0CTQGMC9M/R1AYKMFEHG8GE3",
+      "asin": "B0CTQGMC9M",
+      "title": "Runs slow and battery life is low",
+      "text": "Cute color but battery life is crap and there is connectivity issues even though I have high quality wifi. The tablet runs slow from the start.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1AYKMFEHG8GE3",
+      "variant": "Color: Pink",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R39KXFA7F6MAK": {
+      "id": "B0CTQGMC9M/R39KXFA7F6MAK",
+      "asin": "B0CTQGMC9M",
+      "title": "Does not turn on, is not responding to charge",
+      "text": "Does not turn on, is not responding to charge",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R39KXFA7F6MAK",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R147HMOQY35ZN7": {
+      "id": "B0CTQGMC9M/R147HMOQY35ZN7",
+      "asin": "B0CTQGMC9M",
+      "title": "Slow system",
+      "text": "The system is too slow",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R147HMOQY35ZN7",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R3QZCNEZKVYP4W": {
+      "id": "B0CTQGMC9M/R3QZCNEZKVYP4W",
+      "asin": "B0CTQGMC9M",
+      "title": "Cheap.",
+      "text": "Less than two weeks of use and the screen has already stopped working.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3QZCNEZKVYP4W",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/RCXJ9FFQGESRF": {
+      "id": "B0CTQGMC9M/RCXJ9FFQGESRF",
+      "asin": "B0CTQGMC9M",
+      "title": "Keeps freezing on my baby",
+      "text": "Keeps freezing on my baby😩",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 31, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RCXJ9FFQGESRF",
+      "variant": "Color: Purple",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R2VI87LZ8DHNGU": {
+      "id": "B0CTQGMC9M/R2VI87LZ8DHNGU",
+      "asin": "B0CTQGMC9M",
+      "title": "Slow",
+      "text": "Very slow",
+      "rating": 2,
+      "date": "Reviewed in the United States on October 31, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2VI87LZ8DHNGU",
+      "variant": "Color: Purple",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R3ALP5EQN8RA66": {
+      "id": "B0CTQGMC9M/R3ALP5EQN8RA66",
+      "asin": "B0CTQGMC9M",
+      "title": "Tablets",
+      "text": "This tablet is ok. I bought this one and a pink one for my grandbabies. The only problem that I have with it is that after a while it starts acting up until it breaks down. I purchased this product 3 times and the same problem occurred each time. Other thank that it was ok. They loved it, it was easy to use, and the screen was very clear. They enjoyed using their tablets, and the colors I requested was what I got. I don't think I will buy this again, but thank you.",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3ALP5EQN8RA66",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R3G5LCMUDW8JV1": {
+      "id": "B0CTQGMC9M/R3G5LCMUDW8JV1",
+      "asin": "B0CTQGMC9M",
+      "title": "I need another tablet..",
+      "text": "My tablet just blinked out abs all it do now is keep flashing it's no good to me at all.. I just waste my money.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 30, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3G5LCMUDW8JV1",
+      "variant": "Color: Purple",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R2BLZBGQLNLM23": {
+      "id": "B0CTQGMC9M/R2BLZBGQLNLM23",
+      "asin": "B0CTQGMC9M",
+      "title": "Could be better",
+      "text": "Good",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2BLZBGQLNLM23",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R2RT2T48020YY7": {
+      "id": "B0CTQGMC9M/R2RT2T48020YY7",
+      "asin": "B0CTQGMC9M",
+      "title": "Tablet is not durable!",
+      "text": "I got this tablet for my 4 years old son in June. It stopped working by September! Screen just went blank and won't come on barely 3 months of usage. Horrible!",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 29, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2RT2T48020YY7",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R1M75BH9DEV8CL": {
+      "id": "B0CTQGMC9M/R1M75BH9DEV8CL",
+      "asin": "B0CTQGMC9M",
+      "title": "Quality",
+      "text": "You get what you pay for they aren't bad for the price but durability isn't the best",
+      "rating": 3,
+      "date": "Reviewed in the United States on October 29, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1M75BH9DEV8CL",
+      "variant": "Color: Pink",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R2ETEJNSHFR8EG": {
+      "id": "B0CTQGMC9M/R2ETEJNSHFR8EG",
+      "asin": "B0CTQGMC9M",
+      "title": "You get what you pay for",
+      "text": "I got this as an inexpensive way for my son to communicate with his dad and also play a few games on it occasionally. He can use it for messaging, but anything else is more frustration than it's worth. I should have spent a little more and gotten a better one. It's glitchy and lags when he does even small things. And when I turn off parental it still keeps the tablet locked until he restarts the entire thing. I'd send it back if I hadn't missed the return window. Lesson learned...",
+      "rating": 2,
+      "date": "Reviewed in the United States on October 25, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2ETEJNSHFR8EG",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/RVNRJOEPYV9L": {
+      "id": "B0CTQGMC9M/RVNRJOEPYV9L",
+      "asin": "B0CTQGMC9M",
+      "title": "Naomi",
+      "text": "El programa y el precio está bueno pero es muy lenta",
+      "rating": 2,
+      "date": "Reviewed in the United States on October 25, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RVNRJOEPYV9L",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0CTQGMC9M/R3G0HZF18KE05L": {
+      "id": "B0CTQGMC9M/R3G0HZF18KE05L",
+      "asin": "B0CTQGMC9M",
+      "title": "0/10 don’t recommend",
+      "text": "This tablet started off good then it went bad very quickly. It stops working alllll the time and has to be reset over and over. My son enjoys it but it’s frustrating having to keep resetting it then setting it up again.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 22, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3G0HZF18KE05L",
+      "variant": "Color: Blue",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG"
+    },
+    "B0D1BTG3RK/R36OPYIU6Y4SNP": {
+      "id": "B0D1BTG3RK/R36OPYIU6Y4SNP",
+      "asin": "B0D1BTG3RK",
+      "title": "TABLET WILL NOT TURN ON.",
+      "text": "TABLET WILL NOT TURN ON.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R36OPYIU6Y4SNP",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R197XTLJ6YE7HP": {
+      "id": "B0D1BTG3RK/R197XTLJ6YE7HP",
+      "asin": "B0D1BTG3RK",
+      "title": "Precio/calidad",
+      "text": "Es un poquito lenta y la resolución no es buena, supongo que es por los valores",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R197XTLJ6YE7HP",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R1JJPXC3QB6CIY": {
+      "id": "B0D1BTG3RK/R1JJPXC3QB6CIY",
+      "asin": "B0D1BTG3RK",
+      "title": "No recourse",
+      "text": "The tablet quit working. It is still under manufacture warranty so the asurion plan won’t cover it. There is no name or contact information for tablet or warranty.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1JJPXC3QB6CIY",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R18L4ZR9OSQOB9": {
+      "id": "B0D1BTG3RK/R18L4ZR9OSQOB9",
+      "asin": "B0D1BTG3RK",
+      "title": "Only had tablet for 9 months and the battery stopped charging",
+      "text": "Only had tablet for 9 months and the battery stopped charging. There's no 1 year manufactured warranty. I would not recommend this tablet to anyone unless you have money to waste.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R18L4ZR9OSQOB9",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R3OQPEP3KGLBWB": {
+      "id": "B0D1BTG3RK/R3OQPEP3KGLBWB",
+      "asin": "B0D1BTG3RK",
+      "title": "This product is not working properly out of the box the screen is broken",
+      "text": "This product is not working properly out of the box the screen is broken the touch screen does not respond",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3OQPEP3KGLBWB",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R25SYQAMBXRAZI": {
+      "id": "B0D1BTG3RK/R25SYQAMBXRAZI",
+      "asin": "B0D1BTG3RK",
+      "title": "It’s not working after 2 months",
+      "text": "It’s not working after 2 months",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R25SYQAMBXRAZI",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R1TFMEXCI1J80D": {
+      "id": "B0D1BTG3RK/R1TFMEXCI1J80D",
+      "asin": "B0D1BTG3RK",
+      "title": "Worst purchase ever",
+      "text": "Worst purchase ever. Keeps lagging and constantly frustrates my child. The screen keeps jumping from app to app. I wish I could return it!!! I will have to purchase another tablet, sigh",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1TFMEXCI1J80D",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R31P3C4V4K0FHN": {
+      "id": "B0D1BTG3RK/R31P3C4V4K0FHN",
+      "asin": "B0D1BTG3RK",
+      "title": "Connecting problem",
+      "text": "Keep disconnecting from WiFi",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R31P3C4V4K0FHN",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R2L0PJFFHTHIXV": {
+      "id": "B0D1BTG3RK/R2L0PJFFHTHIXV",
+      "asin": "B0D1BTG3RK",
+      "title": "Charging port stopped working after four months",
+      "text": "Charging port stopped working after four months. The warranties basically useless. No response from seller.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2L0PJFFHTHIXV",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/RA4467ISB70RS": {
+      "id": "B0D1BTG3RK/RA4467ISB70RS",
+      "asin": "B0D1BTG3RK",
+      "title": "Worked for 4 months",
+      "text": "Bought it 4 months ago it was working good and now it no longer charges and warranty was like 1 month and I looked around the internet and they don’t sell parts for this so if one thing breaks it’s trash",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RA4467ISB70RS",
+      "variant": "Color: Purple",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R2UQYZR9O3T68D": {
+      "id": "B0D1BTG3RK/R2UQYZR9O3T68D",
+      "asin": "B0D1BTG3RK",
+      "title": "Very disappointing",
+      "text": "It’s unfortunate that I have to write a disappointing review of this tablet because I was looking forward to having it long term. In less than 2 months this tablet stopped working after it kept shutting down on its own numerous times, it finally shut off and never came on back. So after paying $112 dollar for a tablet it’s useless after a month and I’m having to seek money to buy back a different device.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2UQYZR9O3T68D",
+      "variant": "Color: Green",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R10V5ZRWI42DBA": {
+      "id": "B0D1BTG3RK/R10V5ZRWI42DBA",
+      "asin": "B0D1BTG3RK",
+      "title": "El protector de caídas no sirve",
+      "text": "Se supone que trae la funda protectora de caídas. A mi hija se le cayó y se rompió la pantalla en la primera caída. Le duro menos de 2 meses",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R10V5ZRWI42DBA",
+      "variant": "Color: Purple",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R13RW8PD285J3O": {
+      "id": "B0D1BTG3RK/R13RW8PD285J3O",
+      "asin": "B0D1BTG3RK",
+      "title": "6 months and dead.",
+      "text": "6 months later, tablet won’t charge. Manufacturer doesn’t respond. Tablet speed is massively reduced after adding games. No amount of “cleaning” or deleting, makes it faster. Positive things is that it comes with Google kids space and it’s super easy to connect it to an existing parent account. Case is protective and it comes with 2 screen protectors.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R13RW8PD285J3O",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R3VV4MDR8RKR76": {
+      "id": "B0D1BTG3RK/R3VV4MDR8RKR76",
+      "asin": "B0D1BTG3RK",
+      "title": "One week after I got it and can't charge it again",
+      "text": "One week after I got it and can't charge it again What a waste",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3VV4MDR8RKR76",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R2HWFW4VPZD2ND": {
+      "id": "B0D1BTG3RK/R2HWFW4VPZD2ND",
+      "asin": "B0D1BTG3RK",
+      "title": "Very disappointed the tablet came damaged and without a power button",
+      "text": "Very disappointed the tablet came damaged and without a power button!!! Not to mention that it wasn't cheap and I really needed it and now I have to wait again.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 25, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2HWFW4VPZD2ND",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/RKPL1GOV114Q0": {
+      "id": "B0D1BTG3RK/RKPL1GOV114Q0",
+      "asin": "B0D1BTG3RK",
+      "title": "You get what you pay for",
+      "text": "You get what you pay for, I bought it for my toddler. She uses it with ease, but the the touch screen randomly stops working during YouTube sessions and I get called over to fix it lol.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 24, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RKPL1GOV114Q0",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R2MRHLJGH5OZQ": {
+      "id": "B0D1BTG3RK/R2MRHLJGH5OZQ",
+      "asin": "B0D1BTG3RK",
+      "title": "my granddaughter’s table doesn’t work anymore",
+      "text": "I payed $92.00 and my granddaughter’s table doesn’t work anymore and Now I’m stuck with it I paid less for my grandsons and his workers very good.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 23, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2MRHLJGH5OZQ",
+      "variant": "Color: Pink",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R117LJ8YJ9ZUGT": {
+      "id": "B0D1BTG3RK/R117LJ8YJ9ZUGT",
+      "asin": "B0D1BTG3RK",
+      "title": "Horrible",
+      "text": "First tablet wouldn’t charge. Second one came broken",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 23, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R117LJ8YJ9ZUGT",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R2G73ZWVBGIECK": {
+      "id": "B0D1BTG3RK/R2G73ZWVBGIECK",
+      "asin": "B0D1BTG3RK",
+      "title": "Battery life has been fine",
+      "text": "We've had this for 10 months. Battery life has been fine and my wife and I have been happy with the buy. There are obnoxious ads which are awful and inconvenient, they slow the processor down and make it pretty slow when you boot up an app. For the price, I would normally give it a 3 star due to the apps... However, just recently there must have been an update and now tiny adds pop up while you're using an app. There's one that I've seen a few times now of an add for a vampire game that is a thumbnail of A MAN AND A WOMAN HAVING SEX. They know kids use this!!! DO NOT BUY. This is from malware built into the pads hardware and you're unable to prevent these pop ups. Having this product being an Amazon choice for kids is completely unacceptable.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 15,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2G73ZWVBGIECK",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0D1BTG3RK/R2FZ9CWTDNEGAC": {
+      "id": "B0D1BTG3RK/R2FZ9CWTDNEGAC",
+      "asin": "B0D1BTG3RK",
+      "title": "ZEROOOO STARS.DO NOT BUY",
+      "text": "DO NOT BUY THIS TABLET. THAT MY SECOND TIME BUYING THIS TABLET. THE FIRST ONE WONT EVEN TURN ON AFTER 4 MONTHS, I JUST PURCHASED THIS ONE AND IT CAME TODAY, IT IS EXTREMELY DEFECTIVE, AS YOU CAN SEE IN THE VIDEO IT HAS BEEN STUCK IN THIS SCREEN FOR HOURS, THE “PUSH” DOES NOT WORK, AND THATS JUST ME TRYING TO SET IT UP FOR MY KID. I AM VERY DISAPPOINTED. SUCH A WASTE OF TIME. I NEED A REFUND ASAP!",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 20, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2FZ9CWTDNEGAC",
+      "variant": "Color: Blue",
+      "runId": "01MA374VKZHFPTTPJ4980680R9"
+    },
+    "B0C4T8QFSF/R241845GQJ1AQ6": {
+      "id": "B0C4T8QFSF/R241845GQJ1AQ6",
+      "asin": "B0C4T8QFSF",
+      "title": "I guess you get what you pay for",
+      "text": "I ordered three of these for my classroom as replacement tablets of the same kind that have stopped working over the past year. When I received them, two worked and one didn’t. I guess you get what you pay for.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R241845GQJ1AQ6",
+      "variant": "Color: Purple",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R1SR4CXIKVUIIQ": {
+      "id": "B0C4T8QFSF/R1SR4CXIKVUIIQ",
+      "asin": "B0C4T8QFSF",
+      "title": "You get what you pay, cheap garbage.",
+      "text": "Totally garbage, it just worked 2 days and it didn’t turn on again.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1SR4CXIKVUIIQ",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R2CRBWYWKEMPG2": {
+      "id": "B0C4T8QFSF/R2CRBWYWKEMPG2",
+      "asin": "B0C4T8QFSF",
+      "title": "This product will work for a few days,then it won't charge",
+      "text": "This product will work for a few days,then it won't charge. I tried to reset it with the rest button and still no power. It was replaced once by the seller. I say it's a waste of money. I dont recommend this product to anyone unless you want to waste your money.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2CRBWYWKEMPG2",
+      "variant": "Color: Purple",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R1D80EONWDHO0K": {
+      "id": "B0C4T8QFSF/R1D80EONWDHO0K",
+      "asin": "B0C4T8QFSF",
+      "title": "Don’t buy",
+      "text": "Very slow, all apps are slow to use and the battery does not last! Hated it. Don’t buy!",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1D80EONWDHO0K",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R1FLLMTNIFN4QA": {
+      "id": "B0C4T8QFSF/R1FLLMTNIFN4QA",
+      "asin": "B0C4T8QFSF",
+      "title": "Don’t recommend",
+      "text": "They did last long they look cute but I don’t recommend",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1FLLMTNIFN4QA",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/RXC1NO21AZ8BK": {
+      "id": "B0C4T8QFSF/RXC1NO21AZ8BK",
+      "asin": "B0C4T8QFSF",
+      "title": "Defective device",
+      "text": "After it went dead it never came back on .",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RXC1NO21AZ8BK",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/RB9LXIGF67N3L": {
+      "id": "B0C4T8QFSF/RB9LXIGF67N3L",
+      "asin": "B0C4T8QFSF",
+      "title": "Extra charges",
+      "text": "Not quite what I expected, and it asks you to purchase a subscription",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RB9LXIGF67N3L",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/RTHD1IWZK3Y6": {
+      "id": "B0C4T8QFSF/RTHD1IWZK3Y6",
+      "asin": "B0C4T8QFSF",
+      "title": "Disappointed – Stopped Working",
+      "text": "I am disappointed with this tablet. It is not good quality and it stopped working. I do not recommend this product.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RTHD1IWZK3Y6",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R4O05RX09W6NS": {
+      "id": "B0C4T8QFSF/R4O05RX09W6NS",
+      "asin": "B0C4T8QFSF",
+      "title": "The battery life only lasts around 3 hours",
+      "text": "The battery life only lasts around 3 hours, I expected it to last a while longer at the very least.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R4O05RX09W6NS",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R2IP76AA4IOPUK": {
+      "id": "B0C4T8QFSF/R2IP76AA4IOPUK",
+      "asin": "B0C4T8QFSF",
+      "title": "Ugh waste of money",
+      "text": "Charging port stopped working",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2IP76AA4IOPUK",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/RUQVX6LUJ5SL9": {
+      "id": "B0C4T8QFSF/RUQVX6LUJ5SL9",
+      "asin": "B0C4T8QFSF",
+      "title": "charging barely works if you charge it when it’s on, it loses its battery",
+      "text": "Have this tablet for less than a year? And about six months in the charging barely works if you charge it when it’s on, it loses its battery. You have to sit there and hold the charge. The downloading takes forever.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RUQVX6LUJ5SL9",
+      "variant": "Color: Pink",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R36TNQAMMFA9ZG": {
+      "id": "B0C4T8QFSF/R36TNQAMMFA9ZG",
+      "asin": "B0C4T8QFSF",
+      "title": "Waste of money!",
+      "text": "Does not work!!!!",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R36TNQAMMFA9ZG",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/RSL6I8UUMC4RD": {
+      "id": "B0C4T8QFSF/RSL6I8UUMC4RD",
+      "asin": "B0C4T8QFSF",
+      "title": "Esta algo delicada pa ninos",
+      "text": "Estaba biem pero se rimpio.muy rapido",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RSL6I8UUMC4RD",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R2LHZJWW9H3VCI": {
+      "id": "B0C4T8QFSF/R2LHZJWW9H3VCI",
+      "asin": "B0C4T8QFSF",
+      "title": "Not worth it do not buy",
+      "text": "Literally only had it for two weeks!!! And the screen stop working! I’ve tried to reset, look up YouTube videos and nothing still charges turn on and off but the screen is frozen it won’t unlock! I want my money back!",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2LHZJWW9H3VCI",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R2ZF5PZTXEC8CH": {
+      "id": "B0C4T8QFSF/R2ZF5PZTXEC8CH",
+      "asin": "B0C4T8QFSF",
+      "title": "Tablet has terrible battery life",
+      "text": "If I could give no stars I absolutely would... Tablet has terrible battery life... Does not stayed charged for longer than 2 hrs TOPS... Screen was scratched upon receiving item..",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2ZF5PZTXEC8CH",
+      "variant": "Color: Purple",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R15KVWNHRXCWUC": {
+      "id": "B0C4T8QFSF/R15KVWNHRXCWUC",
+      "asin": "B0C4T8QFSF",
+      "title": "Do not buy these. They last for like a week and then they’re junk",
+      "text": "Do not buy these. They last for like a week and then they’re junk. They don’t turn on, they start flashing, the batteries die, they’ll replace them, but how many times do you wanna keep putting in all your information?",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 3,
+      "url": "https://www.amazon.com/gp/customer-reviews/R15KVWNHRXCWUC",
+      "variant": "Color: Purple",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/RNIIN1GG63SDC": {
+      "id": "B0C4T8QFSF/RNIIN1GG63SDC",
+      "asin": "B0C4T8QFSF",
+      "title": "Works for a moment.",
+      "text": "Broke within a month. Won’t stay connected to WiFi longer than 15 minutes before it broke. Easy for kids to use, decent screen size, not slow. But again easy to break. My kid loved it while it lasted. Dropped the tablet once and the screen broke.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 25, 2026",
+      "verified": true,
+      "helpfulVotes": 7,
+      "url": "https://www.amazon.com/gp/customer-reviews/RNIIN1GG63SDC",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/RST36D3ZQ6XK9": {
+      "id": "B0C4T8QFSF/RST36D3ZQ6XK9",
+      "asin": "B0C4T8QFSF",
+      "title": "Won’t charge anymore",
+      "text": "Had for 2 weeks and now won’t charge at all. Disappointed. Tablet was really cute.",
+      "rating": 2,
+      "date": "Reviewed in the United States on October 11, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RST36D3ZQ6XK9",
+      "variant": "Color: Purple",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R1797RMLVLM590": {
+      "id": "B0C4T8QFSF/R1797RMLVLM590",
+      "asin": "B0C4T8QFSF",
+      "title": "Good item bad service",
+      "text": "Item arrived cracked and damaged",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 10, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1797RMLVLM590",
+      "variant": "Color: Pink",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    },
+    "B0C4T8QFSF/R3H7BZ2CHGYN3I": {
+      "id": "B0C4T8QFSF/R3H7BZ2CHGYN3I",
+      "asin": "B0C4T8QFSF",
+      "title": "Didn't last long",
+      "text": "Liked the tablet but after less then 3 months we can't get it to charge.",
+      "rating": 2,
+      "date": "Reviewed in the United States on October 10, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3H7BZ2CHGYN3I",
+      "variant": "Color: Green",
+      "runId": "01MA3758XB1KAFWFPSADT77161"
+    }
+  },
+  "themes": [
+    {
+      "id": "power-failure",
+      "label": "Power Failure and Won't Turn On",
+      "description": "Tablets fail to power on, won't boot up, or suddenly stop working completely after short periods of use.",
+      "example": {
+        "reviewId": "B0C4T8QFSF/R1SR4CXIKVUIIQ",
+        "quote": "Totally garbage, it just worked 2 days and it didn’t turn on again."
+      }
+    },
+    {
+      "id": "charging-issues",
+      "label": "Charging Problems",
+      "description": "The device fails to charge, loses battery while plugged in, or the charging port breaks.",
+      "example": {
+        "reviewId": "B0D1BTG3RK/R3VV4MDR8RKR76",
+        "quote": "One week after I got it and can't charge it again What a waste"
+      }
+    },
+    {
+      "id": "screen-touch-malfunction",
+      "label": "Screen and Touch Malfunctions",
+      "description": "Screens freeze, go blank, become unresponsive to touch, or stop working entirely.",
+      "example": {
+        "reviewId": "B0CTQGMC9M/R3QZCNEZKVYP4W",
+        "quote": "Less than two weeks of use and the screen has already stopped working."
+      }
+    },
+    {
+      "id": "poor-battery-life",
+      "label": "Poor Battery Life",
+      "description": "The battery drains rapidly and fails to hold a charge for a reasonable amount of time.",
+      "example": {
+        "reviewId": "B0C4T8QFSF/R4O05RX09W6NS",
+        "quote": "The battery life only lasts around 3 hours, I expected it to last a while longer at the very least."
+      }
+    },
+    {
+      "id": "sluggish-performance",
+      "label": "Sluggish Performance and Lag",
+      "description": "The system runs extremely slow, lags during basic tasks, and freezes frequently.",
+      "example": {
+        "reviewId": "B0CTQGMC9M/R147HMOQY35ZN7",
+        "quote": "The system is too slow"
+      }
+    },
+    {
+      "id": "connectivity-issues",
+      "label": "Wi-Fi Connectivity Issues",
+      "description": "The device constantly drops Wi-Fi signals or fails to maintain an internet connection.",
+      "example": {
+        "reviewId": "B0D1BTG3RK/R31P3C4V4K0FHN",
+        "quote": "Keep disconnecting from WiFi"
+      }
+    },
+    {
+      "id": "overheating-safety",
+      "label": "Overheating and Physical Damage",
+      "description": "The device overheats during use and cracks or suffers from severe structural failure.",
+      "example": {
+        "reviewId": "B0CTQGMC9M/R2I67NR0CHHQSP",
+        "quote": "they overheat and crack which is dangerous around children."
+      }
+    },
+    {
+      "id": "other",
+      "label": "Other Functional Defects",
+      "description": "Observed firsthand product issues that do not fall under the primary named categories.",
+      "example": {
+        "reviewId": "B0D1BTG3RK/R2G73ZWVBGIECK",
+        "quote": "just recently there must have been an update and now tiny adds pop up while you're using an app."
+      }
+    }
+  ],
+  "labels": [
+    {
+      "reviewId": "B0CTQGMC9M/R2I67NR0CHHQSP",
+      "themeIds": [
+        "overheating-safety"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R3QSKY56GL9OC2",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R1S4VTBAYXP2R2",
+      "themeIds": [
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R1ZKKDNZ34UQOW",
+      "themeIds": [
+        "screen-touch-malfunction",
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R7UANKFPY29ND",
+      "themeIds": [
+        "sluggish-performance",
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R2O2U69YHWSTMJ",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R1AYKMFEHG8GE3",
+      "themeIds": [
+        "poor-battery-life",
+        "connectivity-issues",
+        "sluggish-performance"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R39KXFA7F6MAK",
+      "themeIds": [
+        "power-failure",
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R147HMOQY35ZN7",
+      "themeIds": [
+        "sluggish-performance"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R3QZCNEZKVYP4W",
+      "themeIds": [
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/RCXJ9FFQGESRF",
+      "themeIds": [
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R2VI87LZ8DHNGU",
+      "themeIds": [
+        "sluggish-performance"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R3ALP5EQN8RA66",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R3G5LCMUDW8JV1",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R2BLZBGQLNLM23",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R2RT2T48020YY7",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R1M75BH9DEV8CL",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R2ETEJNSHFR8EG",
+      "themeIds": [
+        "sluggish-performance"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/RVNRJOEPYV9L",
+      "themeIds": [
+        "sluggish-performance"
+      ]
+    },
+    {
+      "reviewId": "B0CTQGMC9M/R3G0HZF18KE05L",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R36OPYIU6Y4SNP",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R197XTLJ6YE7HP",
+      "themeIds": [
+        "sluggish-performance",
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R1JJPXC3QB6CIY",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R18L4ZR9OSQOB9",
+      "themeIds": [
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R3OQPEP3KGLBWB",
+      "themeIds": [
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R25SYQAMBXRAZI",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R1TFMEXCI1J80D",
+      "themeIds": [
+        "sluggish-performance",
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R31P3C4V4K0FHN",
+      "themeIds": [
+        "connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R2L0PJFFHTHIXV",
+      "themeIds": [
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/RA4467ISB70RS",
+      "themeIds": [
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R2UQYZR9O3T68D",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R10V5ZRWI42DBA",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R13RW8PD285J3O",
+      "themeIds": [
+        "charging-issues",
+        "sluggish-performance"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R3VV4MDR8RKR76",
+      "themeIds": [
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R2HWFW4VPZD2ND",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/RKPL1GOV114Q0",
+      "themeIds": [
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R2MRHLJGH5OZQ",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R117LJ8YJ9ZUGT",
+      "themeIds": [
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R2G73ZWVBGIECK",
+      "themeIds": [
+        "sluggish-performance",
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0D1BTG3RK/R2FZ9CWTDNEGAC",
+      "themeIds": [
+        "power-failure",
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R241845GQJ1AQ6",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R1SR4CXIKVUIIQ",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R2CRBWYWKEMPG2",
+      "themeIds": [
+        "charging-issues",
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R1D80EONWDHO0K",
+      "themeIds": [
+        "sluggish-performance",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R1FLLMTNIFN4QA",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0C4T8QFSF/RXC1NO21AZ8BK",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/RB9LXIGF67N3L",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/RTHD1IWZK3Y6",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R4O05RX09W6NS",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R2IP76AA4IOPUK",
+      "themeIds": [
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/RUQVX6LUJ5SL9",
+      "themeIds": [
+        "charging-issues",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R36TNQAMMFA9ZG",
+      "themeIds": [
+        "power-failure"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/RSL6I8UUMC4RD",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R2LHZJWW9H3VCI",
+      "themeIds": [
+        "screen-touch-malfunction"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R2ZF5PZTXEC8CH",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R15KVWNHRXCWUC",
+      "themeIds": [
+        "power-failure",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/RNIIN1GG63SDC",
+      "themeIds": [
+        "connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/RST36D3ZQ6XK9",
+      "themeIds": [
+        "charging-issues"
+      ]
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R1797RMLVLM590",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0C4T8QFSF/R3H7BZ2CHGYN3I",
+      "themeIds": [
+        "charging-issues"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "runId": "01MA37454QR85YK72JTVSH44MT",
+      "provider": "serpapi",
+      "endpoint": "/amazon/search",
+      "label": "SerpApi",
+      "priceType": "PER_CALL",
+      "priceAmount": 0.015,
+      "flatFee": null,
+      "estimatedCostUsd": 0.015,
+      "actualCostUsd": 0.015,
+      "resultCount": 1,
+      "startedAt": "2026-12-17T23:59:13.362Z",
+      "finishedAt": "2026-12-17T23:59:15.874Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "queryParams": {
+          "k": "kids tablet",
+          "amazon_domain": "amazon.com"
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:59:22.520Z",
+      "finishedAt": "2026-12-17T23:59:32.502Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0CTQGMC9M",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA374VKZHFPTTPJ4980680R9",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:59:36.732Z",
+      "finishedAt": "2026-12-17T23:59:46.699Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0D1BTG3RK",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA3758XB1KAFWFPSADT77161",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:59:50.320Z",
+      "finishedAt": "2026-12-18T00:00:00.553Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0C4T8QFSF",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "simplerLayout": false,
+  "sid": "demo-kids-tablet-lean",
+  "recordedAt": "2026-12-17T23:59:46.901Z"
+}

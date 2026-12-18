@@ -1,0 +1,239 @@
+{
+  "walletBeforeUsd": 0.658081,
+  "walletAfterUsd": 0.298081,
+  "currency": "USD",
+  "billedUsd": 0.36,
+  "runs": [
+    {
+      "question": "robot vacuum under $300",
+      "runId": "01MA36SY1B7FBTNMVNTYEKFQP4",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 1,
+      "source": "cost.value",
+      "microUsd": 15000,
+      "local": 15000,
+      "match": true
+    },
+    {
+      "question": "robot vacuum under $300",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "robot vacuum under $300",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "robot vacuum under $300",
+      "runId": "01MA36V049CK71E7XQHAH884J1",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "electric toothbrush",
+      "runId": "01MA36ZFE5VZHPCKMQFYGY4EZY",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 1,
+      "source": "cost.value",
+      "microUsd": 15000,
+      "local": 15000,
+      "match": true
+    },
+    {
+      "question": "electric toothbrush",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "electric toothbrush",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "electric toothbrush",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "portable blender",
+      "runId": "01MA371H9X1E68FPVSA2AA3HRT",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 1,
+      "source": "cost.value",
+      "microUsd": 15000,
+      "local": 15000,
+      "match": true
+    },
+    {
+      "question": "portable blender",
+      "runId": "01MA371SZH8CPPWCKDHGQ9GQ45",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "portable blender",
+      "runId": "01MA37284K5Y5MWX8BC88GCM0A",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "portable blender",
+      "runId": "01MA372TZYQ620S0KY4ECSRZB5",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "kids tablet",
+      "runId": "01MA37454QR85YK72JTVSH44MT",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 1,
+      "source": "cost.value",
+      "microUsd": 15000,
+      "local": 15000,
+      "match": true
+    },
+    {
+      "question": "kids tablet",
+      "runId": "01MA374DQ0KPT4MYFPTPX7P8FG",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "kids tablet",
+      "runId": "01MA374VKZHFPTTPJ4980680R9",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "kids tablet",
+      "runId": "01MA3758XB1KAFWFPSADT77161",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "office chair under $200",
+      "runId": "01MA373SP6AAJ4GVNY6WTFDPB5",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 1,
+      "source": "cost.value",
+      "microUsd": 15000,
+      "local": 15000,
+      "match": true
+    },
+    {
+      "question": "office chair under $200",
+      "runId": "01MA37HVCGSDPJVR6RPHFNVWYD",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "office chair under $200",
+      "runId": "01MA37JF05Y98F2YT57X9TWB71",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "office chair under $200",
+      "runId": "01MA37K40THA6TQ9W5AXMH9G7Z",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 20,
+      "source": "cost.value",
+      "microUsd": 18000,
+      "local": 18000,
+      "match": true
+    },
+    {
+      "question": "running shoes",
+      "runId": "01MA3767CHRBGJ14H5DWVDC2W8",
+      "http": 200,
+      "status": "COMPLETED",
+      "results": 1,
+      "source": "cost.value",
+      "microUsd": 15000,
+      "local": 15000,
+      "match": true
+    }
+  ]
+}

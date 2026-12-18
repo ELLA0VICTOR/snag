@@ -1,0 +1,3118 @@
+{
+  "sid": "demo-earbuds-axesso",
+  "category": "wireless earbuds",
+  "query": "Best budget wireless earbuds",
+  "products": [
+    {
+      "asin": "B09FT58QQP",
+      "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones",
+      "priceUsd": 14.99,
+      "stars": 4.3,
+      "ratingsTotal": 120300,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.06,
+        "2": 0.04,
+        "3": 0.09,
+        "4": 0.15,
+        "5": 0.66
+      },
+      "url": "https://www.amazon.com/dp/B09FT58QQP",
+      "imageUrl": "https://m.media-amazon.com/images/I/81+4jNKVFgL._AC_UY218_.jpg"
+    },
+    {
+      "asin": "B0F53L8J78",
+      "title": "TOZO T6 Wireless Earbuds Bluetooth 5.3 Stereo Sound in Ear Headphones",
+      "priceUsd": 19.91,
+      "stars": 4.4,
+      "ratingsTotal": 226000,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.05,
+        "2": 0.03,
+        "3": 0.07,
+        "4": 0.17,
+        "5": 0.68
+      },
+      "url": "https://www.amazon.com/dp/B0F53L8J78",
+      "imageUrl": "https://m.media-amazon.com/images/I/71k5FBbNioL._AC_UY218_.jpg"
+    },
+    {
+      "asin": "B0FHWLZLCV",
+      "title": "Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo/Clear Call,Rose Gold",
+      "priceUsd": 23.98,
+      "stars": 4.4,
+      "ratingsTotal": 60700,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.06,
+        "2": 0.04,
+        "3": 0.06,
+        "4": 0.12,
+        "5": 0.72
+      },
+      "url": "https://www.amazon.com/dp/B0FHWLZLCV",
+      "imageUrl": "https://m.media-amazon.com/images/I/71h+kOBUWqL._AC_UY218_.jpg"
+    }
+  ],
+  "themes": [
+    {
+      "id": "one-side-failure",
+      "label": "One-Sided Failure",
+      "description": "One earbud completely stops working or fails to emit sound.",
+      "example": {
+        "reviewId": "B09FT58QQP/R3JMCSQMXQB2XJ",
+        "quote": "Right ear don't work."
+      }
+    },
+    {
+      "id": "pairing-and-sync-issues",
+      "label": "Pairing and Sync Issues",
+      "description": "Difficulty pairing the earbuds or maintaining a synchronized connection between both sides.",
+      "example": {
+        "reviewId": "B09FT58QQP/R2YOL8K87F4DSI",
+        "quote": "One of the headphones lost sync and only one works."
+      }
+    },
+    {
+      "id": "charging-failures",
+      "label": "Charging Failures",
+      "description": "Earbuds or the charging case fail to hold a charge or charge at all.",
+      "example": {
+        "reviewId": "B09FT58QQP/R394A1S0Q3Q3GS",
+        "quote": "wont charge at all. it charged for one time and never again."
+      }
+    },
+    {
+      "id": "poor-battery-life",
+      "label": "Poor Battery Life",
+      "description": "Earbuds run out of battery very quickly during usage.",
+      "example": {
+        "reviewId": "B09FT58QQP/R1OCJO8QNYDWNE",
+        "quote": "within a couple of hrs I'll get a notification saying battery life is at 10%"
+      }
+    },
+    {
+      "id": "poor-fit-and-falling-out",
+      "label": "Poor Fit and Falling Out",
+      "description": "Earbuds do not stay securely in the ears and frequently fall out.",
+      "example": {
+        "reviewId": "B09FT58QQP/RC6Y8WWSUAUBS",
+        "quote": "These earbuds keep falling out of my ears."
+      }
+    },
+    {
+      "id": "poor-call-quality",
+      "label": "Poor Call Quality",
+      "description": "Microphone issues causing the user's voice to sound distant, muffled, or distorted during calls.",
+      "example": {
+        "reviewId": "B0FHWLZLCV/R3IPO0B5EYB8UY",
+        "quote": "what should be, beautiful voice these headphones make her sound like a pterodactyl."
+      }
+    },
+    {
+      "id": "uncomfortable-design",
+      "label": "Uncomfortable Design",
+      "description": "Earbuds cause physical pain, soreness, or discomfort during extended use.",
+      "example": {
+        "reviewId": "B0F53L8J78/R26EYX3NP1LJ9E",
+        "quote": "They don't sit well in my ears now and start to hurt."
+      }
+    },
+    {
+      "id": "other",
+      "label": "Other Observed Issues",
+      "description": "Observed product failures or defects that do not fit into the other specific categories.",
+      "example": {
+        "reviewId": "B0FHWLZLCV/R2D2GAX98LOPOD",
+        "quote": "the right earbud setting button fell off"
+      }
+    }
+  ],
+  "reviews": {
+    "B09FT58QQP/R3JMCSQMXQB2XJ": {
+      "id": "B09FT58QQP/R3JMCSQMXQB2XJ",
+      "asin": "B09FT58QQP",
+      "title": "Busted Bud",
+      "text": "Right ear don't work.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3JMCSQMXQB2XJ",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RT6RBETOLRALN": {
+      "id": "B09FT58QQP/RT6RBETOLRALN",
+      "asin": "B09FT58QQP",
+      "title": "Left bud stopped working after 2 days",
+      "text": "Left bud stopped working after 2 days",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RT6RBETOLRALN",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RC6Y8WWSUAUBS": {
+      "id": "B09FT58QQP/RC6Y8WWSUAUBS",
+      "asin": "B09FT58QQP",
+      "title": "They fall out!",
+      "text": "These earbuds keep falling out of my ears. Maybe they would work for someone with ears of a different shape or size, but I wouldn't take the risk.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RC6Y8WWSUAUBS",
+      "variant": "Color: Green",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2YOL8K87F4DSI": {
+      "id": "B09FT58QQP/R2YOL8K87F4DSI",
+      "asin": "B09FT58QQP",
+      "title": "Lost sync, only one works",
+      "text": "One of the headphones lost sync and only one works. I threw them away. Waste of money, wouldn't recommend.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2YOL8K87F4DSI",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R394A1S0Q3Q3GS": {
+      "id": "B09FT58QQP/R394A1S0Q3Q3GS",
+      "asin": "B09FT58QQP",
+      "title": "wont charge at all",
+      "text": "wont charge at all. it charged for one time and never again. i even contacted the company directly, the sent me a free pair, and they didn’t charge either. very disappointed.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R394A1S0Q3Q3GS",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R35Q8HJU1RSSR9": {
+      "id": "B09FT58QQP/R35Q8HJU1RSSR9",
+      "asin": "B09FT58QQP",
+      "title": "Not recommended!",
+      "text": "Really bad sound and didn’t fit as described. Returned them.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R35Q8HJU1RSSR9",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2SANWTGG70CO3": {
+      "id": "B09FT58QQP/R2SANWTGG70CO3",
+      "asin": "B09FT58QQP",
+      "title": "you get what you pay for",
+      "text": "you get what you pay for ! my ear buds work but they connect separately to my bluetooth meaning their not ever sync i already reset it let them both die and everything nothing works",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2SANWTGG70CO3",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R176NWP0H5H6ZC": {
+      "id": "B09FT58QQP/R176NWP0H5H6ZC",
+      "asin": "B09FT58QQP",
+      "title": "Only one works at a time can’t use both at the same time",
+      "text": "Only one works at a time can’t use both at the same time worst earbuds ever",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R176NWP0H5H6ZC",
+      "variant": "Color: Orange",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1MZFIRT66GRMI": {
+      "id": "B09FT58QQP/R1MZFIRT66GRMI",
+      "asin": "B09FT58QQP",
+      "title": "Cheap",
+      "text": "Poor battery life",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1MZFIRT66GRMI",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1DY2H2STOTNDS": {
+      "id": "B09FT58QQP/R1DY2H2STOTNDS",
+      "asin": "B09FT58QQP",
+      "title": "one side became intermittent",
+      "text": "I have bought this brand in the past but manage to lose one when it pops off in the weeds on my bicycle or when it pops out and I fail to notice. I bought orange to find them easier if they do pop out. now 2 months from purchase one side has become intermittent so I give these 1 star but I will likely purchase another.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1DY2H2STOTNDS",
+      "variant": "Color: Orange",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R3V5R9NJ8W2NJ5": {
+      "id": "B09FT58QQP/R3V5R9NJ8W2NJ5",
+      "asin": "B09FT58QQP",
+      "title": "Think pink…",
+      "text": "After buying many pairs of these Tozo A1,s they have been virtually indestructible, and they hold the charge for a very long time, the pairs that I have. My dog ate one of my tozos, so I replaced it with a pink pair. And this pink pair just does not pair correctly drops connection when it does pair correctly and does not hold its charge for very long compared to my other Tozo A12. So I am left using one earbud of my old tozos that work great. I’m in the return window. I’m debating whether or not to return or exchange these because I’ve had good experience with tozos in the past. I think I will initiate a return of this pink pair. Could be defective.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3V5R9NJ8W2NJ5",
+      "variant": "",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R34T9AJNXQEFNT": {
+      "id": "B09FT58QQP/R34T9AJNXQEFNT",
+      "asin": "B09FT58QQP",
+      "title": "Poor quality",
+      "text": "One bud stopped working after a few uses. It doesn’t automatically connect every time. They fall out easily.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R34T9AJNXQEFNT",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R8ULSZA27ODOS": {
+      "id": "B09FT58QQP/R8ULSZA27ODOS",
+      "asin": "B09FT58QQP",
+      "title": "Money Well Spent",
+      "text": "Worked a few times then couldn’t sync both earbuds simultaneously. Spent an hour troubleshooting and couldn’t fix the issue. At $17 divided by the 8 or so hours of usage received, I got a good deal.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R8ULSZA27ODOS",
+      "variant": "Color: Orange",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R38CGJCSLOYZ57": {
+      "id": "B09FT58QQP/R38CGJCSLOYZ57",
+      "asin": "B09FT58QQP",
+      "title": "Do not waste your money!",
+      "text": "Left ear bud has quit working and right ear bud won’t stay charged for very long. Return/exchange window has closed . I have had them for a month and a week. Disappointing purchase!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R38CGJCSLOYZ57",
+      "variant": "Color: Orange",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1OCJO8QNYDWNE": {
+      "id": "B09FT58QQP/R1OCJO8QNYDWNE",
+      "asin": "B09FT58QQP",
+      "title": "Pour battery life",
+      "text": "They sound amazing. Nice deep bass but the battery life is absolutely trash! Ill put them in one at a time while working and within a couple of hrs I'll get a notification saying battery life is at 10% and I'm listening to any music. I've had at least 5 sets of TOZO earbuds and these are by far the worst.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1OCJO8QNYDWNE",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R14PVVFTG5YG3L": {
+      "id": "B09FT58QQP/R14PVVFTG5YG3L",
+      "asin": "B09FT58QQP",
+      "title": "Buyer Be Advised !!!!!!",
+      "text": "After having the earbuds for approx 45 days, using the buds only at work, just a few hours a day the left earbud stopped working. Now It has passed the return window and I am thoroughly disappointed !!!!!! 😞😫😩😔🥲",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R14PVVFTG5YG3L",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RO0XIMF729Y16": {
+      "id": "B09FT58QQP/RO0XIMF729Y16",
+      "asin": "B09FT58QQP",
+      "title": "Battery life is worse on my newer A1’s",
+      "text": "Second pair of A1’s after losing the original pair. The case is different but the battery life is terrible compared to the previous pair, which was above average. The sound quality on these have always been passable but paired with the worse bad battery life, it’s better to find an alternative.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RO0XIMF729Y16",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RH79P5ZXVHEMU": {
+      "id": "B09FT58QQP/RH79P5ZXVHEMU",
+      "asin": "B09FT58QQP",
+      "title": "Stopped functioning under a month... Bad pair maybe?",
+      "text": "These headphones are affordable however the pair I received were not good at all. At times one headphone would just cease to work and I'd have to put both In the case to fix the issue. And then after a month of use one headphone would just refuse to connect. I then troubleshooted and got the offending headphone to work. However, only one headphone would pair at a time. I disconnected the entire thing, reset the headphones themselves, and then take them both out of the case simultaneously only for one to connect at a time. No matter what I did I could not fix it. Making using these headphones functionally useless. Maybe I got a bad pair. Quite disappointing. Sound worked well enough (except when one side decided it didn't want to work). And the color was very cute. I appreciated how it didn't scream at you to let you know it's connected. Playing a nice charm is great for pairing instead of it yelling BLUETOOTH CONNECTED in my ear. Overall it's a good price for what you get but my pair caused me only rage. 6 months in i would understand. But a month of daily use should not cause these issues.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RH79P5ZXVHEMU",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1Z232F7OZS27G": {
+      "id": "B09FT58QQP/R1Z232F7OZS27G",
+      "asin": "B09FT58QQP",
+      "title": "Broken from light use after 1 months",
+      "text": "Broken from light use after 1 months",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1Z232F7OZS27G",
+      "variant": "Color: Light Purple",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R3VB5GI96OE543": {
+      "id": "B09FT58QQP/R3VB5GI96OE543",
+      "asin": "B09FT58QQP",
+      "title": "Phhhhht.",
+      "text": "Mine went dead in 3 months. Maybe don't buy these, I mean, it's up to you ,but I won't be.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3VB5GI96OE543",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R3BTVYNNPL4Y6S": {
+      "id": "B09FT58QQP/R3BTVYNNPL4Y6S",
+      "asin": "B09FT58QQP",
+      "title": "Durable and sound is decent for the price",
+      "text": "Durable and sound is decent for the price. I use these as throw away pairs to use at work. They last longer than I would expect in industry setting. The provided ear pieces need improved though or more options.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3BTVYNNPL4Y6S",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2NQ1PONVVU0WX": {
+      "id": "B09FT58QQP/R2NQ1PONVVU0WX",
+      "asin": "B09FT58QQP",
+      "title": "Low quality",
+      "text": "1 ear bud stopped working after a month of using. Don’t buy these",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2NQ1PONVVU0WX",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1JBSAR6I3PNET": {
+      "id": "B09FT58QQP/R1JBSAR6I3PNET",
+      "asin": "B09FT58QQP",
+      "title": "Ok sound quality but horrible battery life",
+      "text": "Ok sound quality, horrible battery life",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1JBSAR6I3PNET",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1OYZ53E43BAUK": {
+      "id": "B09FT58QQP/R1OYZ53E43BAUK",
+      "asin": "B09FT58QQP",
+      "title": "Pretty low quality but they do the job",
+      "text": "Pretty low quality. Nothing special, but they do the job. Mics for calls are not very good at all.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1OYZ53E43BAUK",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R21D9V1ONARNP6": {
+      "id": "B09FT58QQP/R21D9V1ONARNP6",
+      "asin": "B09FT58QQP",
+      "title": "They keep disconnecting",
+      "text": "These really pissed me off. They have great sound however I brought them two times and had the same problem with them. The headphones keep disconnecting from each other and will not sync. This has happened to me with each one that I brought. I thought the first ones were defective so I got new ones and it still happened. I only gave 2 stars because when they were working it had great sound but I will not buy again after two times with the same malfunction.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R21D9V1ONARNP6",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RPLHNJ0H5CPSL": {
+      "id": "B09FT58QQP/RPLHNJ0H5CPSL",
+      "asin": "B09FT58QQP",
+      "title": "One of the earbuds quit working",
+      "text": "One of the earbuds quit working",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RPLHNJ0H5CPSL",
+      "variant": "Color: Green",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R13E23U9G2ANFR": {
+      "id": "B09FT58QQP/R13E23U9G2ANFR",
+      "asin": "B09FT58QQP",
+      "title": "Worked for two months but won’t charge and won’t pair",
+      "text": "Worked for two months. Barely held charge. Now won’t charge and won’t pair.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R13E23U9G2ANFR",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R3LYI3IXB6UIJB": {
+      "id": "B09FT58QQP/R3LYI3IXB6UIJB",
+      "asin": "B09FT58QQP",
+      "title": "Dysfunctional earbuds.",
+      "text": "One earbud still doesn't work no matter what I do and try.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3LYI3IXB6UIJB",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R24637KYAQT59W": {
+      "id": "B09FT58QQP/R24637KYAQT59W",
+      "asin": "B09FT58QQP",
+      "title": "Ear peas",
+      "text": "Not very good to use, it’s difficult to pick up the phone",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R24637KYAQT59W",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2O58Z6MGKHO05": {
+      "id": "B09FT58QQP/R2O58Z6MGKHO05",
+      "asin": "B09FT58QQP",
+      "title": "Charge not good",
+      "text": "Does not keep a charge for very long",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2O58Z6MGKHO05",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2I8APJU0IUUNL": {
+      "id": "B09FT58QQP/R2I8APJU0IUUNL",
+      "asin": "B09FT58QQP",
+      "title": "Worked 1 month",
+      "text": "Bought in late October, and by December 9th the left side stopped working. Thought the product was great at first, but just 1 month of working fully is not acceptable at any price. 2 Stars is for the price and the original quality.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2I8APJU0IUUNL",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RCM0IMHCSETN": {
+      "id": "B09FT58QQP/RCM0IMHCSETN",
+      "asin": "B09FT58QQP",
+      "title": "Do not buy !",
+      "text": "I have several Tozo products but these are horrible. I can only get one ear piece at a time to connect. It's either one or the other but both headphones will not connect at the same time. I did the factory reset and still both headphones will not connect at the same time.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RCM0IMHCSETN",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RMN3H9VKTLICK": {
+      "id": "B09FT58QQP/RMN3H9VKTLICK",
+      "asin": "B09FT58QQP",
+      "title": "Toza",
+      "text": "They stop working after one month and aren’t that loud",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RMN3H9VKTLICK",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2030XLFAQ34OH": {
+      "id": "B09FT58QQP/R2030XLFAQ34OH",
+      "asin": "B09FT58QQP",
+      "title": "Trash",
+      "text": "Save your money stopped working after a month.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2030XLFAQ34OH",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R25DTMD1YJ3ZCK": {
+      "id": "B09FT58QQP/R25DTMD1YJ3ZCK",
+      "asin": "B09FT58QQP",
+      "title": "worst app ever, never both connect",
+      "text": "Just trying to get these connected via the app is an absolute frustration. I am sick of having to download an app for everything and give them every pieces of information that is completely irrelevant to me just wanting to use these stupid earbuds. No matter what I did they would not connect, or one would and then not the other. Guess it's luck of the draw these days is a mass produced item works correctly or not. Not my lucky day with these. After 2hrs of my time wasted, the only satisfaction I got was from throwing these stupid things out in the yard and running over them in my car.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R25DTMD1YJ3ZCK",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R88ACB5S9L0EI": {
+      "id": "B09FT58QQP/R88ACB5S9L0EI",
+      "asin": "B09FT58QQP",
+      "title": "Only the right headphone workes and the left one turns on and after 1 sec just dies",
+      "text": "It workes for few min and then it stops ! And only 1 of the headphone workes ...",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R88ACB5S9L0EI",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/ROR2H8DFPTHD7": {
+      "id": "B09FT58QQP/ROR2H8DFPTHD7",
+      "asin": "B09FT58QQP",
+      "title": "Comfortable but don't stay charged",
+      "text": "They're very comfortable but unfortunately, they only last an hour charged. I previously had a different model that would last hours before I needed to charge them. And the little case won't stay charged either. Really disappointed because I liked the previous model but I lost them while I was on a trip. Really, I'm only giving 3 stars because when they work, they're great.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/ROR2H8DFPTHD7",
+      "variant": "Color: Blue",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1OJS264Y2DGHA": {
+      "id": "B09FT58QQP/R1OJS264Y2DGHA",
+      "asin": "B09FT58QQP",
+      "title": "You can see them a mile away",
+      "text": "They are HUGE and ugly but they work.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1OJS264Y2DGHA",
+      "variant": "Color: Blue",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RQHBVBF2V1FV7": {
+      "id": "B09FT58QQP/RQHBVBF2V1FV7",
+      "asin": "B09FT58QQP",
+      "title": "Do not buy!!!",
+      "text": "I can only use 1 ear phone at a time. The warranty is a joke. They stopped responding to after I told them that the troubleshooting guide they gave me didn't work.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RQHBVBF2V1FV7",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1VQ119U491XIQ": {
+      "id": "B09FT58QQP/R1VQ119U491XIQ",
+      "asin": "B09FT58QQP",
+      "title": "The \"cherry red\" is a dark brown.",
+      "text": "Purchase the cherry red because I loved the color in the photos, but I received a more brown color one. Doesn't look like the color in the photo Sadly so will bring returning.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1VQ119U491XIQ",
+      "variant": "Color: Cherry Red",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2NXFUVQXQX3RL": {
+      "id": "B09FT58QQP/R2NXFUVQXQX3RL",
+      "asin": "B09FT58QQP",
+      "title": "Sound is alright though but WILL NOT STAY IN MY EARS",
+      "text": "WILL NOT STAY IN MY EARS!! Sound is alright though, and holds a good charge.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2NXFUVQXQX3RL",
+      "variant": "Color: Light Khaki",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2HZUUKU9R41HT": {
+      "id": "B09FT58QQP/R2HZUUKU9R41HT",
+      "asin": "B09FT58QQP",
+      "title": "TERRIBLE quality and WORSE customer service",
+      "text": "DO NOT BUY THESE. I have purchased them THREE times. Each time, they stopped working. The first time, I just bought them again, thinking it was my error. The second time I thought the same thing. The THIRD time???? SAME PROBLEM. One bud will not work. There are instructions to fix this on their site. I did that over and over again. I got them to step me through it. Still no progress. They offered to replace them. That was almost 2 months ago. I keep asking for an update - they say my address was bad and they were returned to Tozo. They say they's send them again. That was weeks ago. Still no buds. But when I bought them, they came a day later. Sure seems deceitful to me. I'm so frustrated i could scream. I chat repeatedly and no response for days. Terrible, terrible company",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2HZUUKU9R41HT",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RYR7XWNYZM6B7": {
+      "id": "B09FT58QQP/RYR7XWNYZM6B7",
+      "asin": "B09FT58QQP",
+      "title": "They don’t stay charged for very long",
+      "text": "They don’t stay charged for very long, 4-6 hours at best.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RYR7XWNYZM6B7",
+      "variant": "Color: Blue",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/RIZQ6F3H805GS": {
+      "id": "B09FT58QQP/RIZQ6F3H805GS",
+      "asin": "B09FT58QQP",
+      "title": "Faulty Device",
+      "text": "This device doesn't hold charge. I can't hear out of them most times.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RIZQ6F3H805GS",
+      "variant": "Color: Orange",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1EOINUO8FHUYE": {
+      "id": "B09FT58QQP/R1EOINUO8FHUYE",
+      "asin": "B09FT58QQP",
+      "title": "Can't charge",
+      "text": "Worked good until I went to charge them.And for some reason I can't charge them , especially if I don't have the case plugged in and now , they won't even charge with the case plugged in or they won't turn on when I take them out of the case. The light comes on when I plug the case in.But that's it so they didn't work for very long at all.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1EOINUO8FHUYE",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R39J2D2IPW9AZ7": {
+      "id": "B09FT58QQP/R39J2D2IPW9AZ7",
+      "asin": "B09FT58QQP",
+      "title": "What happened to TOZO?",
+      "text": "Great outta the box. 3rd pair in 3 months! They stop pairing and charging properly. Have bought these in the past and they last a year or so b4 one is lost or it stops taking a charge. This last model sucks. First lasted a few months, then replacement lasted 3 weeks, now the replacement to that lasted 5 weeks! CRAP",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R39J2D2IPW9AZ7",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R1OYAN56YNGX00": {
+      "id": "B09FT58QQP/R1OYAN56YNGX00",
+      "asin": "B09FT58QQP",
+      "title": "It had a short in it brand new. Cheaply made.",
+      "text": "It had a short in it brand new. Cheaply made.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1OYAN56YNGX00",
+      "variant": "Color: Green",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2KEXLHP4OSZOE": {
+      "id": "B09FT58QQP/R2KEXLHP4OSZOE",
+      "asin": "B09FT58QQP",
+      "title": "Terrible, avoid at all costs",
+      "text": "THIS IS A TERRIBLE PRODUCT, the sound and eay it fots the ear is nice, BUT THIS IS MY SECOND PAIR IN ONEE MONTH! THE EARS STOP CONNECTING TOGETHER AND START ONLY CONNECTING TO YOUR PHONE ONE EAR ONLY!! DO NOT GET IF YOU LIKE LISTENING TO MUSIC WITH BOTH EARS LIKE REGULAR HUMAN BEING WHOSE JUST PURCHASED HEADPHONES!!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2KEXLHP4OSZOE",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R38CU9RYANFDYM": {
+      "id": "B09FT58QQP/R38CU9RYANFDYM",
+      "asin": "B09FT58QQP",
+      "title": "Stopped working after a month",
+      "text": "Worked fine in the beginning. Then they Stopped working after a month. Only one will connect of the 2 buds. I have tried everything they said to fix the issue, nothing works. Both will not connect at the same time.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R38CU9RYANFDYM",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B09FT58QQP/R2CDRB23MQ42FA": {
+      "id": "B09FT58QQP/R2CDRB23MQ42FA",
+      "asin": "B09FT58QQP",
+      "title": "Wouldn't recommend",
+      "text": "These stopped working after one month. First one earbud stopped working, then the other.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2CDRB23MQ42FA",
+      "variant": "Color: Black",
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05"
+    },
+    "B0F53L8J78/R2R1TM9TB7HZ76": {
+      "id": "B0F53L8J78/R2R1TM9TB7HZ76",
+      "asin": "B0F53L8J78",
+      "title": "Just fine for price",
+      "text": "They are fine but the sound quality is not what some of the reviewers say it is. Maybe if you listen to music that isn’t complex? But I find them lacking. Maybe I am spoiled. They are good for 20 dollars. But they sound like they were 20 dollars. Sound worse than the 49 dollar jbl",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2R1TM9TB7HZ76",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R211MZ3X87GEN4": {
+      "id": "B0F53L8J78/R211MZ3X87GEN4",
+      "asin": "B0F53L8J78",
+      "title": "One Big Problem",
+      "text": "Sounds good, most of the time. But one or both ear buds will cut out for just a second or so every 5-10 minutes, very annoying. But the worst problem is the case. Every other set of earbuds I have owned you open the case, grab one earbud, lift it to your head and stick it in the appropriate ear, no problem. Not these, the way the case is made the earbud comes out rotated 180 degrees from how it should be placed in your ear! Very annoying when putting them in and if you're taking them out and trying to put them back in the case in the dark be prepared to drop one while getting it oriented right. I will probably return these.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R211MZ3X87GEN4",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R26EYX3NP1LJ9E": {
+      "id": "B0F53L8J78/R26EYX3NP1LJ9E",
+      "asin": "B0F53L8J78",
+      "title": "New design disappointing",
+      "text": "The OG version of these ear buds were amazing! I loved them so much. I've bought several for myself, as well as my husband. I've also gifted them to my mom and dad. Unfortunately, the most recent time I tried to replace them, they were completely different. The company has changed the quality and style. They don't sit well in my ears now and start to hurt. The ear bud case is now a hard plastic instead of the metal? it used to be. The lid also doesn't magnetize close anymore, so the silicone case holds the lid ajar. These ear buds use to be such great quality and a good price, however, I to return the newest pair I got. I am so disappointed by these changes. I would love to see the company go back to the old style, and myself and my family would be guaranteed customers because we loved them and swore by them! But the new version is poor quality and hurts to use. So disappointing.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R26EYX3NP1LJ9E",
+      "variant": "Color: Blue, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R27JM11DIZRJ4S": {
+      "id": "B0F53L8J78/R27JM11DIZRJ4S",
+      "asin": "B0F53L8J78",
+      "title": "Charging Cord Ridiculously Short!",
+      "text": "I'm giving 3 stars because the charging cord they provide is about 4 inches long, its ridiculously short, otherwise I do like these. They last about 1-2 years before they need to be replaced. Also I bought the matte pink and wish I got a different color only because the matte is very slippery compared to the normal colors.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R27JM11DIZRJ4S",
+      "variant": "Color: Pink, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RLO6YCOJY9N04": {
+      "id": "B0F53L8J78/RLO6YCOJY9N04",
+      "asin": "B0F53L8J78",
+      "title": "These kept falling out",
+      "text": "These kept falling out I tried different attachments but none of them work.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RLO6YCOJY9N04",
+      "variant": "Color: White, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R3W1CTBFX023D6": {
+      "id": "B0F53L8J78/R3W1CTBFX023D6",
+      "asin": "B0F53L8J78",
+      "title": "They’re brand new but they keep cutting out all the time",
+      "text": "They’re brand new but they keep cutting out all the time. They also fall out all the time. Swell purchase.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3W1CTBFX023D6",
+      "variant": "Color: Blue, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RTG6SJLHT3VTN": {
+      "id": "B0F53L8J78/RTG6SJLHT3VTN",
+      "asin": "B0F53L8J78",
+      "title": "It’s not really any noise cancellation",
+      "text": "Theres not really any noise cancellation. Every time I use them the other person on the line says that the people around me sound loud even wanna go into Cvs where there’s like two people. You have to use both EarPods in order for them to work correctly. Call quality from what others are telling me is that I sound like I’m distant. It was easy to connect and the sound quality is good to the user.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RTG6SJLHT3VTN",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R13TQPKATH1KOU": {
+      "id": "B0F53L8J78/R13TQPKATH1KOU",
+      "asin": "B0F53L8J78",
+      "title": "Cheap for a reason.",
+      "text": "Loses connectivity easily. Battery life is not what it says. Almost impossible to keep in my ears.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R13TQPKATH1KOU",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2YAL73Y906F6J": {
+      "id": "B0F53L8J78/R2YAL73Y906F6J",
+      "asin": "B0F53L8J78",
+      "title": "Poor quality, only lasted a few weeks",
+      "text": "Poor quality, only lasted a few weeks. Avoid",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2YAL73Y906F6J",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RC6Y1H3DBKNO1": {
+      "id": "B0F53L8J78/RC6Y1H3DBKNO1",
+      "asin": "B0F53L8J78",
+      "title": "Long time user disappointed with newest",
+      "text": "I've gotten these headphones for years, I usually love them. This is my 3rd pair, I use them a lot so it isnt a big deal that I've had to replace them a couple of times. Unfortunately this newest version is very uncomfortable, my ears get very sore, they have poor sound quality, and do not hold their charge as well. I wish I could get the older versions!",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RC6Y1H3DBKNO1",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RWLD2IYZOMA3V": {
+      "id": "B0F53L8J78/RWLD2IYZOMA3V",
+      "asin": "B0F53L8J78",
+      "title": "used to be better",
+      "text": "normally tozo does the trick on a budget. most recent purchase tor tozo t6 was a let down. only One Month of use and the earbuds unsynced to eachother. my phone can connect to other bluetooth devices fine, but not these.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RWLD2IYZOMA3V",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R39W8N55S60N5H": {
+      "id": "B0F53L8J78/R39W8N55S60N5H",
+      "asin": "B0F53L8J78",
+      "title": "The battery life is much less than previous orders of this exact same",
+      "text": "The battery life is much less than previous orders of this exact same bud.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R39W8N55S60N5H",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1CAWIUD9QG38X": {
+      "id": "B0F53L8J78/R1CAWIUD9QG38X",
+      "asin": "B0F53L8J78",
+      "title": "decent earbuds overall",
+      "text": "TOZO T6 Wireless Earbuds Bluetooth I had a pair of these a couple of years ago and decided to buy another set. I don’t know if the quality has gone down since then, but these don’t seem quite as good as I remember. They’re still decent earbuds overall. The sound is clear, and the bass in music doesn’t get lost, which is a plus. However, they’re not particularly comfortable to wear for long periods, and the battery life leaves something to be desired. The charging case also seems to run out of battery after only a few charges. They’re good enough for moderate use, but if you’re an audiophile or someone who prioritizes sound quality and battery life, I’d recommend spending a little more on something better. Otherwise, you might be disappointed.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 3, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1CAWIUD9QG38X",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2O3JTIHNX3IVU": {
+      "id": "B0F53L8J78/R2O3JTIHNX3IVU",
+      "asin": "B0F53L8J78",
+      "title": "Buy, but be aware.",
+      "text": "I have been using this at my Amazon job and I will say, as much as I enjoy it it doesn’t cancel out noise as it advertised, I do enjoy the battery life and the charges fast but I wanted earphones that make calls clear and it doesn’t help.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2O3JTIHNX3IVU",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2HV7ZACI83OJH": {
+      "id": "B0F53L8J78/R2HV7ZACI83OJH",
+      "asin": "B0F53L8J78",
+      "title": "Quality Earbuds, short battery life",
+      "text": "Have had these for about a month and I love them, but a full charge only gets me about 5 hours of life out of them. My old Tozos would get me 9-10 hours so these have been a bit disappointing. Really unfortunate because they’re comfy and great quality otherwise.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2HV7ZACI83OJH",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R3CIXLB3JX5R7U": {
+      "id": "B0F53L8J78/R3CIXLB3JX5R7U",
+      "asin": "B0F53L8J78",
+      "title": "Really good sound, not loud enough, tricky initial setup.",
+      "text": "BIG SIGH!!! I've been purchasing low-end earbuds from various vendors, similar styles, and using them in various settings. Now these. And I've compared these now to RUMIXI and JLAB (two styles). These sound the best, by far, but unfortunately are the least loud, which I mainly noticed in outdoor, walking settings. That plus they were hard to sync up initially, and are still having minor issues with the left not operating after they've been sitting for a while, as though it ran out of charge (it worked after briefly re-charging in the case). If not for these two issues I would have given them 5 stars. The sound is crisp, clear across most of the spectrum, with a slight, slight lack of oomph on the low end, comfortable fit. They are worth a shot for the cheap price - and some patience during initial operation. I maintain that sometimes you just have to try out earbuds/headphones for yourself before deciding to keep, as the ears' sensitivity to different frequency bands and loudness seems likely to vary from person to person. Age, general hearing degradation for various reasons, heredity, all can be factors.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3CIXLB3JX5R7U",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RRIP1GFV9MCGT": {
+      "id": "B0F53L8J78/RRIP1GFV9MCGT",
+      "asin": "B0F53L8J78",
+      "title": "Does not charge",
+      "text": "Really disappointed. These were all right just out of the box, but then immediately ran into multiple issues. When I connect them to my computer they only catch certain audio. More irritating than that is failure to charge. One of the earbuds charges, but the other you put into the charging case and it lights up for a second, then goes dark and does not charge even though the other does. This is especially aggravating because the left and right earbuds can ONLY go in the left or right side of the case. Other similar earbuds allow you change sides. With these, I can't even test whether it's the earbud or the case which is the issue. Cleaning the case and earbuds does not help. This also means that the earbud randomly connects to any device I have paired it with while being still in the case. Very frustrating. Audio quality is fine. I haven't tested out any of the other features.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RRIP1GFV9MCGT",
+      "variant": "Color: Pink, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RVO7FCHW68JV6": {
+      "id": "B0F53L8J78/RVO7FCHW68JV6",
+      "asin": "B0F53L8J78",
+      "title": "Hard to set up",
+      "text": "I bought these because they worked with my magnetic charger. I'm new to magnetic charging and for me, the less wires the better. With the Tozo app you can get some decent sound. And your phone can give you a bit more volume. But there are issues. They are very hard to set up. I tried with 3 different phones and they didn't show up. I got them to connect a couple of times but each time, one side or the other didn't work. There's a couple of YouTube videos that give some good info and one that claims to show how to reset them but it was hit or miss and never matched the videos. Without any control on the earbuds or a reset button on the case, I struggled to finally get them connected. And one last complaint, there's no tether of any kind. I would not recommend or buy these again.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RVO7FCHW68JV6",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2P4W19I5KZP1E": {
+      "id": "B0F53L8J78/R2P4W19I5KZP1E",
+      "asin": "B0F53L8J78",
+      "title": "Not impressed",
+      "text": "I don’t ever write reviews, but these have been so bad that I felt the need to do it this time. The sound is very low, even with phone sound turned all the way up, and the battery life is terrible.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2P4W19I5KZP1E",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2AW7CU7OPF8JZ": {
+      "id": "B0F53L8J78/R2AW7CU7OPF8JZ",
+      "asin": "B0F53L8J78",
+      "title": "No responden por garantía",
+      "text": "Se escucha bien pero llegó un auricular con un defecto que no desconecta cuando lo guardo y no responden y para devolverlo me cobran el valor del envío que supera el costo del auricular",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2AW7CU7OPF8JZ",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1VB646MGIM6T": {
+      "id": "B0F53L8J78/R1VB646MGIM6T",
+      "asin": "B0F53L8J78",
+      "title": "Battery life on left earbud is bad. They seem to be used.",
+      "text": "I was going to give it a full week before reviewing but I’ve had these earbuds for about 5 hours and the left ear buds battery drains twice as face as the right earbud. I also want to state that upon opening these it seems that they may have already been previously returned by someone then cleaned up and sent back out. The rubber pieces for the earbuds were dirty and the right earbud was charged at 100% while the left was at 38%. Seems if someone had them previously they had the same issue I’m currently having which is why they would have sent them back.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1VB646MGIM6T",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R3DIANRQ2U23XB": {
+      "id": "B0F53L8J78/R3DIANRQ2U23XB",
+      "asin": "B0F53L8J78",
+      "title": "Defective",
+      "text": "It didn’t even turn on. Not sure what’s wrong with it. I tried charging and still not. Buds are too big also.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 19, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3DIANRQ2U23XB",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1XV5P295RFOO5": {
+      "id": "B0F53L8J78/R1XV5P295RFOO5",
+      "asin": "B0F53L8J78",
+      "title": "Third pair in a row that won’t connect. They are junk.",
+      "text": "Third pair in a row that won’t connect. These used to be one of the best earbuds on the market. Now they are junk. I thought the first pair was a fluke. I ordered a replacement pair. That pair wouldn’t even light up. Like a sucker I ordered a third pair. This third pair just blinks red then blue over and over. I’ve been ordering Tozo for a decade. Now they are trash. Save yourself a lot of hassle and order another brand.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 19, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1XV5P295RFOO5",
+      "variant": "Color: Pink, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2OFRO7C2N5CYQ": {
+      "id": "B0F53L8J78/R2OFRO7C2N5CYQ",
+      "asin": "B0F53L8J78",
+      "title": "Quality has gone down",
+      "text": "I've got the same headphones for a while, off and of for over a year now, cause I'm bad about losing them at work, but they've always been poor with me. This last time I bought a pair, the set that I got. they didn't even last the 5 hours at work, when the previous ones lasted an 8 hour shift at least. I've been getting this same pair for years, but am now thinking of going somewhere else, as of how this last pair seems to have dropped majorly in value for the cost. Quality and value have defiantly seemed to have gone down, as someone who has been buying the product for 5+ years.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 18, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2OFRO7C2N5CYQ",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2GDD6C8D1BYWZ": {
+      "id": "B0F53L8J78/R2GDD6C8D1BYWZ",
+      "asin": "B0F53L8J78",
+      "title": "Battery life",
+      "text": "Have had them about a month now and the battery is no where close to how long it says it lasts. The case will be fully charged but when I open them they show red and not 100% charged. They do sound nice but disappointed in battery life.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 16, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2GDD6C8D1BYWZ",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RCF3GOA31LVGU": {
+      "id": "B0F53L8J78/RCF3GOA31LVGU",
+      "asin": "B0F53L8J78",
+      "title": "they don't hold a good charge",
+      "text": "these only hold a charge for 2-3 hours, then you have to put them back in the case to recharge. Very disappointed, as I have an older pair by a different company and they hold a MUCH longer charge AND they were less expensive.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 16, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RCF3GOA31LVGU",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2JQGBDQD25E3B": {
+      "id": "B0F53L8J78/R2JQGBDQD25E3B",
+      "asin": "B0F53L8J78",
+      "title": "Quality has dropped off",
+      "text": "I ordered these based on the set of TOZO T6 I bought several years ago, the quality has severely dropped off. They do not run as long on a charge and the case also doesn't charge as many times as it used to.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 14, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2JQGBDQD25E3B",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RV4R7ZNIPADA4": {
+      "id": "B0F53L8J78/RV4R7ZNIPADA4",
+      "asin": "B0F53L8J78",
+      "title": "It do not hold charge long at all",
+      "text": "It do not hold charge long at all",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RV4R7ZNIPADA4",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1BGNXX2N8TOT5": {
+      "id": "B0F53L8J78/R1BGNXX2N8TOT5",
+      "asin": "B0F53L8J78",
+      "title": "Buds don’t charge",
+      "text": "Ear buds not charging in case Ben when case is fully charged. Love these, I have used Tozonfor years, first time that I had the ear buds just not charge at all",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1BGNXX2N8TOT5",
+      "variant": "Color: Blue, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2GFG1U4RZTLV2": {
+      "id": "B0F53L8J78/R2GFG1U4RZTLV2",
+      "asin": "B0F53L8J78",
+      "title": "Awful terrible no-good very bad annoyance",
+      "text": "Begins refusing to disconnect when put back in the case from barely a month of infrequent use, thus constantly draining it's own battery. Myriad of other inconveniences but overall that takes the cake.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2GFG1U4RZTLV2",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1OU6MD9NUE6VQ": {
+      "id": "B0F53L8J78/R1OU6MD9NUE6VQ",
+      "asin": "B0F53L8J78",
+      "title": "Right ear bud",
+      "text": "Right ear buds keeps disconnecting",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1OU6MD9NUE6VQ",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1OJOCOFRY3VW7": {
+      "id": "B0F53L8J78/R1OJOCOFRY3VW7",
+      "asin": "B0F53L8J78",
+      "title": "Very tinny sound hard to connect to my phone but way too expensive for what you get",
+      "text": "Very tinny sound hard to connect to my phone had a factory reset the earbuds the extra pads are almost impossible to put on the earbuds would not recommend anyone buy these way too expensive for what you get",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1OJOCOFRY3VW7",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R3IVPV7O9N9LUA": {
+      "id": "B0F53L8J78/R3IVPV7O9N9LUA",
+      "asin": "B0F53L8J78",
+      "title": "They are average. Not noise canceling and sounds quality is midrange",
+      "text": "They are average. Not noise canceling and sounds quality is midrange, easy to pair though",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3IVPV7O9N9LUA",
+      "variant": "Color: Khaki, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R189UZUWCS53UR": {
+      "id": "B0F53L8J78/R189UZUWCS53UR",
+      "asin": "B0F53L8J78",
+      "title": "Cases on this model no longer holds a charge for more than about a day (they used to)",
+      "text": "I used to give these 5 star reviews because they are inexpensive and work really well. The current versions though have 2 major problems in less than 6 mos: the microphone doesn't work well so you end up having to take them out if you're on the phone, and the case is no longer holding a charge for more than a day. That used to take a couple years to get to that bad of battery life. Really disappointed",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R189UZUWCS53UR",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RCQO3ZVVROXFJ": {
+      "id": "B0F53L8J78/RCQO3ZVVROXFJ",
+      "asin": "B0F53L8J78",
+      "title": "Money wasted",
+      "text": "Poor earbud design. Lost both in 3 days. Pairing was OK.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RCQO3ZVVROXFJ",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R37R23JZQXZCAR": {
+      "id": "B0F53L8J78/R37R23JZQXZCAR",
+      "asin": "B0F53L8J78",
+      "title": "They are fine",
+      "text": "These are ok. They are not the loudest, and not the clearest sound. But for the price, they get the job done in not demanding environments, they charge quick, and they are fine as for how long they last. They do pop out of my ears, but I am a small man (5'6\" 140 pounds) with smaller ears, so I imagine anyone else will be fine.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R37R23JZQXZCAR",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R3KXAHNKBOP973": {
+      "id": "B0F53L8J78/R3KXAHNKBOP973",
+      "asin": "B0F53L8J78",
+      "title": "Meh",
+      "text": "I have bought these earbuds 4 times in about 6 years. I loved them. They had a great battery life and great range. I recently reordered them as I had lost one of the buds to my older set. This time I received earbuds that just aren't as good. Though they now have a C type charger port which is great, gone is the vocal warnings i.e. low battery and connected. Now you get random beeps. Battery life feels substantially lower. Range is lower also. I used to be able to mow my entire lawn without my phone in my pocket as I listened to music to not being able to walk to the kitchen if my phone is in the living room. This will probably be the last pair I purchase.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3KXAHNKBOP973",
+      "variant": "Color: Pink, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1A4KAYR7JIC7L": {
+      "id": "B0F53L8J78/R1A4KAYR7JIC7L",
+      "asin": "B0F53L8J78",
+      "title": "Defective product",
+      "text": "This is a horrible product. This is the second pair that I ordered, and both pairs are defective as the sound goes in and out constantly. I had to return both pairs.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1A4KAYR7JIC7L",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2AJG7NMT59WC0": {
+      "id": "B0F53L8J78/R2AJG7NMT59WC0",
+      "asin": "B0F53L8J78",
+      "title": "Updated model is a huge downgrade",
+      "text": "I hate to be leaving this poor review. These were my favorite earbuds for many years. Unfortunately, the new version released this year under the same model number is a downgrade in every way. The earbuds and the case are larger and heavier than before, and the previously amazing battery life is now very average. Worst of all, the bluetooth on new model fails to automatically connect 20% of the time when taking them out of the case, and the connection completely drops when leaving wifi and doesn’t reconnect, meaning you constantly have to go into bluetooth settings on the phone to manually connect. I really regret not returning these and really wish it was still possible to purchase the old model. These get two stars only because the audio quality is still good on the rare occasion they connect to your phone.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2AJG7NMT59WC0",
+      "variant": "Color: Green, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R26DKMJW4A5MX1": {
+      "id": "B0F53L8J78/R26DKMJW4A5MX1",
+      "asin": "B0F53L8J78",
+      "title": "They have always been adorable and high quality",
+      "text": "Quality had decreased dramatically. I have ordered these earbuds many times over the years. They have always been affordable and high quality. I noticed a significant decrease in quality with the last pair I ordered. Cheaper, lower quality materials, decreased battery life, both on the buds and the case. I hate the feel of the case and the buds, you can just tell that the materials are not as good as they used to be. They don't have the weight to them that they used to. Really disappointed. I wish they had kept the quality and just increased the price because they would have been worth it. Still, for really cheap earbuds they still work fine. I mostly listen to podcasts and audiobooks with these so audio quality is not a top priority for me.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R26DKMJW4A5MX1",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2JCRD6ROE6D1O": {
+      "id": "B0F53L8J78/R2JCRD6ROE6D1O",
+      "asin": "B0F53L8J78",
+      "title": "Not so sure...",
+      "text": "Loved them at first but after two months - the right side ear bud dies within 20 minutes of use where the left side is still full. Trying to work with customer support",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2JCRD6ROE6D1O",
+      "variant": "Color: Blue, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RX2196UL3V9GT": {
+      "id": "B0F53L8J78/RX2196UL3V9GT",
+      "asin": "B0F53L8J78",
+      "title": "Not great",
+      "text": "Stopped working after a couple of uses",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RX2196UL3V9GT",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/REKUGKJHOE6UJ": {
+      "id": "B0F53L8J78/REKUGKJHOE6UJ",
+      "asin": "B0F53L8J78",
+      "title": "Not good to be used for Windows laptop",
+      "text": "0 stars. Not good to be used with windows laptop especially for Teams meeting. Do not recommend for this purpose. Returning it with 1 day usage itself.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/REKUGKJHOE6UJ",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R3FYXCUK4O0LZR": {
+      "id": "B0F53L8J78/R3FYXCUK4O0LZR",
+      "asin": "B0F53L8J78",
+      "title": "Its ok",
+      "text": "Doesn't work like the old ones before quality is poor but it can do hate how slow it responds or take to connect.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3FYXCUK4O0LZR",
+      "variant": "Color: Pink, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R11KF54LAZ2OY5": {
+      "id": "B0F53L8J78/R11KF54LAZ2OY5",
+      "asin": "B0F53L8J78",
+      "title": "Battery life was a lie",
+      "text": "I was looking for something that lasted 8+hrs, this said 9hrs... It's barely lasting 6hrs.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R11KF54LAZ2OY5",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1RXM67XXS8SJD": {
+      "id": "B0F53L8J78/R1RXM67XXS8SJD",
+      "asin": "B0F53L8J78",
+      "title": "Charging problem",
+      "text": "I have purchased 2 sets of these earbuds and each time the right bud will not charge. I notified customer service and did all the things they said to do, and it still doesn't work. Now I can't get a response from them. I like the sound from them, but they are not reliable and I won't be purchasing a 3rd pair.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1RXM67XXS8SJD",
+      "variant": "Color: Dark Black, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R2MX6KMBK160V3": {
+      "id": "B0F53L8J78/R2MX6KMBK160V3",
+      "asin": "B0F53L8J78",
+      "title": "Short battery life",
+      "text": "Short battery life. Previous purchases had longer battery life.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2MX6KMBK160V3",
+      "variant": "Color: Blue, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R25OVZ2JPGCJIX": {
+      "id": "B0F53L8J78/R25OVZ2JPGCJIX",
+      "asin": "B0F53L8J78",
+      "title": "So sad they downgraded these earbuds",
+      "text": "So sad they downgraded these earbuds. The previous version was great, with long battery life ear buds, and long life on the charger. I could easily last all day with the old version. The new version is cheaper and the charger dies in a fraction of the time. Wish I could return for the old version of the T6.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R25OVZ2JPGCJIX",
+      "variant": "Color: White, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/RK9N4PDCCMBE9": {
+      "id": "B0F53L8J78/RK9N4PDCCMBE9",
+      "asin": "B0F53L8J78",
+      "title": "Junk",
+      "text": "I purchased the earbuds last year. I had multiple problems with the controls. Eventually, I gave up. I tried again. I had multiple problems getting the earbuds to pair with each other. The solution was a reset. I followed all the steps. I deleted the device from my phone. Success: the earbuds paired. BUT I can't get my phone to recognize the device, so I can't pair the earbuds. I'm tired of trying over and over. Activating the earbuds should be a simple and easy process. These earbuds are junk. They cost $22. I got what I paid for.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RK9N4PDCCMBE9",
+      "variant": "",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0F53L8J78/R1SQCVZ4CTK8PX": {
+      "id": "B0F53L8J78/R1SQCVZ4CTK8PX",
+      "asin": "B0F53L8J78",
+      "title": "These are Not Good Anymore",
+      "text": "These are not good. Not good at all. I've been buying Tozo T6s for years, and they've been amazing. Great charge, last for 8 hours. These new ones are trash. If I get 3 hours out of them before I have to recharge them I'm lucky. It's just unacceptable when you can buy $5 earbuds that last twice as long. These really make me sad, because I have been recommending Tozo to people for a long time, and I've bought 20+ pair of their earbuds over the years. But based on this purchase I will be looking for a different brand in future. I know that these aren't high-end earbuds. But I'm reviewing them based partially on the criteria of their class, but mainly on the past performance of Tozo T6s I have owned and used for years. Regardless of cost, they used to be an amazing line of 'buds, but these are garbage.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 29, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1SQCVZ4CTK8PX",
+      "variant": "Color: Pink, Size: Small, Style: Ergonomic Edition",
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E"
+    },
+    "B0FHWLZLCV/R2X3NN1YG15HIR": {
+      "id": "B0FHWLZLCV/R2X3NN1YG15HIR",
+      "asin": "B0FHWLZLCV",
+      "title": "Don’t let them get wet",
+      "text": "They got wet once. After that I couldn’t use them for a phone conversation. I can only use them for listening.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2X3NN1YG15HIR",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R67CPU2X1TJII": {
+      "id": "B0FHWLZLCV/R67CPU2X1TJII",
+      "asin": "B0FHWLZLCV",
+      "title": "Not charging",
+      "text": "They charged in the beginning but I have tried the charger that came with it and others but they won’t now and I’ve had them just over a month 😢",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R67CPU2X1TJII",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/RTTIEWLSLLN44": {
+      "id": "B0FHWLZLCV/RTTIEWLSLLN44",
+      "asin": "B0FHWLZLCV",
+      "title": "Not worth it",
+      "text": "Noise cancellation is not effective. I've used it very rarely for less than 4 months. My right earbud says “battery low” after only 30 minutes of playback.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RTTIEWLSLLN44",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/ROIFDEW47IQWV": {
+      "id": "B0FHWLZLCV/ROIFDEW47IQWV",
+      "asin": "B0FHWLZLCV",
+      "title": "Lasted 6 months",
+      "text": "Worked fine until they didn’t. The right earbud stopped charging within 6 months. Trying my luck with another Apple knockoff brand from China.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/ROIFDEW47IQWV",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1RJJ6D2ZI0OQP": {
+      "id": "B0FHWLZLCV/R1RJJ6D2ZI0OQP",
+      "asin": "B0FHWLZLCV",
+      "title": "Stopped working after a few months.",
+      "text": "Stopped working after a few months.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1RJJ6D2ZI0OQP",
+      "variant": "Color: Dark Blue",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1RUREZKVTV9ZM": {
+      "id": "B0FHWLZLCV/R1RUREZKVTV9ZM",
+      "asin": "B0FHWLZLCV",
+      "title": "Not worth it.",
+      "text": "Had these for just a couple of months. Loved them at first, but after a couple of months, they don't hold a charge at all. I plug them in and get them charged. Once I use them, they lose charge within about an hour. I can barely get through a video call before having to charge again.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1RUREZKVTV9ZM",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2WVBD48BTOEFN": {
+      "id": "B0FHWLZLCV/R2WVBD48BTOEFN",
+      "asin": "B0FHWLZLCV",
+      "title": "Keep falling out of my ears",
+      "text": "This sound good and work well but they keep falling out of my ears, so I’m afraid I’m gonna lose them in no time. I asked Alexa if there was something I could do to make them look better and the response was that there was a small medium and large size available. I did not see that option when I bought them.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2WVBD48BTOEFN",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2F11URO3U7EHQ": {
+      "id": "B0FHWLZLCV/R2F11URO3U7EHQ",
+      "asin": "B0FHWLZLCV",
+      "title": "Volume issues and won’t turn off when put in case",
+      "text": "Volume issues and won’t turn off when put in case save your money. Headphones are very sensitive you touch it and it just stops or plays next song or raises volume",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2F11URO3U7EHQ",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R3JTL9VMLTWRAI": {
+      "id": "B0FHWLZLCV/R3JTL9VMLTWRAI",
+      "asin": "B0FHWLZLCV",
+      "title": "Less than 4 months and now one of the earbuds won't charge",
+      "text": "Less than 4 months and now one of the earbuds won't charge. I've tried cleaning gently. The case will not hold a charge for that side.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3JTL9VMLTWRAI",
+      "variant": "Color: Blue",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2WPMEZAYG6HAI": {
+      "id": "B0FHWLZLCV/R2WPMEZAYG6HAI",
+      "asin": "B0FHWLZLCV",
+      "title": "Don't waste your time or money",
+      "text": "These things are trash didn't even last 6 months before they stopped working altogether. Not to mention the touch controls don't work correctly and it's beyond frustrating. $20 \"skull candy smoking buds 360\" is what I replaced these with and they are infinitely better. Skip these entirely unless you want to buy new headphones in 6 months",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2WPMEZAYG6HAI",
+      "variant": "Color: Pink",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R13B3XBJT2I8B": {
+      "id": "B0FHWLZLCV/R13B3XBJT2I8B",
+      "asin": "B0FHWLZLCV",
+      "title": "Not please",
+      "text": "Function to pause and change problem",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R13B3XBJT2I8B",
+      "variant": "Color: Ice Blue",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/RBWCX8MVVOJMX": {
+      "id": "B0FHWLZLCV/RBWCX8MVVOJMX",
+      "asin": "B0FHWLZLCV",
+      "title": "Lack of quality construction and materials.",
+      "text": "They started out great. I thought these were FINALLY going to be the noise cancelling earbuds that would replace the expensive air pods. Unfortunately it didn't take long (about 2 months) for the earbuds to start this annoying ringing in the right earbud. Whatever is making that unbearable noise can't be good for your ears or brain! Another cheap pair of earbuds down the drain. Don't waste your money.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RBWCX8MVVOJMX",
+      "variant": "Color: Ice Blue",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2B4S7NLF4HONU": {
+      "id": "B0FHWLZLCV/R2B4S7NLF4HONU",
+      "asin": "B0FHWLZLCV",
+      "title": "Good while it lasted... 35 days",
+      "text": "It is now a little over a month old and they have completely stopped working. First it was either ear would turn off and on and I had to put into the case to almost regroup itself. Also, they were good for hearing music while working out and to take phone calls but according to people hearing me on the calls, I sounded like I was in a cave. You get what you pay for I guess.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2B4S7NLF4HONU",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R38II7Z6OZ82BH": {
+      "id": "B0FHWLZLCV/R38II7Z6OZ82BH",
+      "asin": "B0FHWLZLCV",
+      "title": "Don't buy",
+      "text": "TOO DAM LOW",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R38II7Z6OZ82BH",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1ZNTAH2B1KHS": {
+      "id": "B0FHWLZLCV/R1ZNTAH2B1KHS",
+      "asin": "B0FHWLZLCV",
+      "title": "Made me laugh/what a joke!!",
+      "text": "I'm truly amazed so many people have bought these and kept them. To start off could not get the case they were in to open! No notch no tab. Just a smooth surface you have to pry open with your nail. Slippery case could not hold onto. Very short charging cord. Was dangling from my plug because it didn't even reach the kitchen counter then it's upside down. That being said I was skeptical. Got them charged and they paired nicely with my phone BUT could not answer calls! Where is the button to answer? Some little button on the earpiece ? that didn't appear to even press in when touched. Never could answer a call. Returned of course. Almost comical what I had to go through with these...LOL",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1ZNTAH2B1KHS",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R3IPO0B5EYB8UY": {
+      "id": "B0FHWLZLCV/R3IPO0B5EYB8UY",
+      "asin": "B0FHWLZLCV",
+      "title": "her voice sounds so distorted but great for music",
+      "text": "My girlfriend has these headphones (granted they’re two years old) and we play games and call each other and her voice sounds so distorted all the time. She says they’re great for music but as the listener to her, what should be, beautiful voice these headphones make her sound like a pterodactyl.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3IPO0B5EYB8UY",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2D2GAX98LOPOD": {
+      "id": "B0FHWLZLCV/R2D2GAX98LOPOD",
+      "asin": "B0FHWLZLCV",
+      "title": "They didn’t last 5 months",
+      "text": "They didn’t last 5 months, the right earbud setting button fell off, and the sound in the right earbud quit working. Reached out to the vendor no reply. Should fall under 1 yr warranty.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 30, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2D2GAX98LOPOD",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R20RNQZ7YNJGXE": {
+      "id": "B0FHWLZLCV/R20RNQZ7YNJGXE",
+      "asin": "B0FHWLZLCV",
+      "title": "Very uncomfortable! Returning",
+      "text": "I'm returning these earbuds because they do not fit in my ear. They are huge and uncomfortable. The sound quality is good and the charge is fair for the amount of time I used them, but I hate how uncomfortable they are. They constantly pop out no matter how many times I push them in my ears.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R20RNQZ7YNJGXE",
+      "variant": "Color: Rose Gold",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1LH50QHTQN7B9": {
+      "id": "B0FHWLZLCV/R1LH50QHTQN7B9",
+      "asin": "B0FHWLZLCV",
+      "title": "Not comfortable",
+      "text": "Whoever said these were comfortble must have gigantic ears.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1LH50QHTQN7B9",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R3934MCTH6G5I8": {
+      "id": "B0FHWLZLCV/R3934MCTH6G5I8",
+      "asin": "B0FHWLZLCV",
+      "title": "Ok for lying in bed while listening. I would not use for gym or walks/runs.",
+      "text": "The sound quality is decent. They are well made and have a good solid feel to them. However, they do not stay in place very well at all. I have to constantly adjust with the slightest amount of movement.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3934MCTH6G5I8",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R334US3MW0PYVZ": {
+      "id": "B0FHWLZLCV/R334US3MW0PYVZ",
+      "asin": "B0FHWLZLCV",
+      "title": "Work well but Very uncomfortable and will fall out while walking",
+      "text": "These small earbuds work well. Sound is excellent! Paired well with my iPhone. I chose lavender color. Charge up quickly and don’t die quickly. The earbuds are uncomfortable and will fall out while walking if your ears are shaped wrong. If they only fit better, I would have scored higher.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 25, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R334US3MW0PYVZ",
+      "variant": "Color: Purple",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R3N5TOI13HAOIE": {
+      "id": "B0FHWLZLCV/R3N5TOI13HAOIE",
+      "asin": "B0FHWLZLCV",
+      "title": "You get what you pay for",
+      "text": "Garbage",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 24, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3N5TOI13HAOIE",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/RKKB5NSIB2OGP": {
+      "id": "B0FHWLZLCV/RKKB5NSIB2OGP",
+      "asin": "B0FHWLZLCV",
+      "title": "Working producd",
+      "text": "They not working what my money back",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 23, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RKKB5NSIB2OGP",
+      "variant": "",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1413OOEJJWE7D": {
+      "id": "B0FHWLZLCV/R1413OOEJJWE7D",
+      "asin": "B0FHWLZLCV",
+      "title": "Good quality sound but connectivity problem",
+      "text": "Good quality sound, but the ear buds have difficulty switching to connectivity from one device to the other. I have to turn off the iPad in order for the buds to connect to my iPhone. Because of this problem, I just use these buds exclusively for iPhone listening.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 23, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1413OOEJJWE7D",
+      "variant": "Color: Green",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R15KWO866XBZJG": {
+      "id": "B0FHWLZLCV/R15KWO866XBZJG",
+      "asin": "B0FHWLZLCV",
+      "title": "Pros (GREAT PRICE!) & Cons (Some Songs \"warble\") :(",
+      "text": "Pros: Price is great, fit & feel is great (for me), size is great! Cons: Mic may be weak - I have to take these off for SIRI dictation (it misses half of the words and increases the talking to SIRI in the Messgage/Text app, compared to the iPhone mic direct, plus, on certain favorite songs I listen too, these seem to be \"Noise Cancelling\" and maybe the songs sound like there is a WARBLE on them - just like a melted tape cassette back in the day, oddly enough (ohh noooo...) and that's bad, for maybe 1 out of 10 songs, because music is music, and should not have noise cancel/warbling added to it, THUS... yeah, I used these for a while (and I'll keep them as backups in my desk drawer for phone calls, where they work just fine, BUT... yeah, I tried my daughters good apple ear pods which were just a bit over 100 bucks, and yeah, no warble on any songs... so, yep buying those for myself right now, as my \"mains\", for these reasons.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 22, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R15KWO866XBZJG",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/RFZLSHP8EWE5K": {
+      "id": "B0FHWLZLCV/RFZLSHP8EWE5K",
+      "asin": "B0FHWLZLCV",
+      "title": "I want a new pair they were faulty",
+      "text": "The right ear bud kept refreshing and stopped working completely in less then 60 days. Never dropped or took any damage only used them half a dozen times",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RFZLSHP8EWE5K",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1G1K7MLZYLSFZ": {
+      "id": "B0FHWLZLCV/R1G1K7MLZYLSFZ",
+      "asin": "B0FHWLZLCV",
+      "title": "Bought them in June, worked fine for 4 months but wouldn’t connect to the phone",
+      "text": "Bought them in June, worked fine for 4 months but wouldn’t connect to anything anymore, don’t see any support info",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 20, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1G1K7MLZYLSFZ",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/RKRCY0CYCM42F": {
+      "id": "B0FHWLZLCV/RKRCY0CYCM42F",
+      "asin": "B0FHWLZLCV",
+      "title": "Size was good but sound was very tiny",
+      "text": "Size was good, case was neat, but the sound was very tiny, sounded like echoing from a tin can",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 20, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RKRCY0CYCM42F",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R351CE729VNO7H": {
+      "id": "B0FHWLZLCV/R351CE729VNO7H",
+      "asin": "B0FHWLZLCV",
+      "title": "These earbuds were great in the beginning but just died",
+      "text": "These earbuds were great in the beginning but just died. I only bought them 6 months ago. Don’t waste your money!",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 18, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R351CE729VNO7H",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2KAMH68XD581K": {
+      "id": "B0FHWLZLCV/R2KAMH68XD581K",
+      "asin": "B0FHWLZLCV",
+      "title": "These appear to be previously returned",
+      "text": "These appear to be previously returned. The receptable for charging the buds looks like it has been jammed. Because of this, they can not be charged.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2KAMH68XD581K",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R140LSHVBK4QW": {
+      "id": "B0FHWLZLCV/R140LSHVBK4QW",
+      "asin": "B0FHWLZLCV",
+      "title": "They were decent and lasted 4 months but the left earbud randomly stopped working",
+      "text": "They were decent and lasted 4 months, until the left earbud randomly stopped working",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R140LSHVBK4QW",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1QZWHD5D52L3R": {
+      "id": "B0FHWLZLCV/R1QZWHD5D52L3R",
+      "asin": "B0FHWLZLCV",
+      "title": "Charging case does not work.",
+      "text": "Arrived barely charged so I connected the charging case immediately using the provided cord. They would not take a charge, even using several other cords, because the charging port is too shallow to complete the connection.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 9, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1QZWHD5D52L3R",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R33OARUOSBODI5": {
+      "id": "B0FHWLZLCV/R33OARUOSBODI5",
+      "asin": "B0FHWLZLCV",
+      "title": "Disposable",
+      "text": "Great while they lasted (9 months). Unfortunately disposable like so many products now. For the low price, I wouldn't mind if they lasted a couple years or even 18 months, but not this briefly. They will no longer connect or charge reliably despite cleaning the contacts and performing the so called reset procedure of holding the buttons down for a while (did nothing)",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R33OARUOSBODI5",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1MN84XTW0PTB2": {
+      "id": "B0FHWLZLCV/R1MN84XTW0PTB2",
+      "asin": "B0FHWLZLCV",
+      "title": "Listening to the other side sucks",
+      "text": "They are only good to listening to music, talking on the phone sucks",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1MN84XTW0PTB2",
+      "variant": "Color: Orange",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2OSQY8KYJAJMQ": {
+      "id": "B0FHWLZLCV/R2OSQY8KYJAJMQ",
+      "asin": "B0FHWLZLCV",
+      "title": "Stopped working after five months",
+      "text": "Worked well for about five months and then the right earbud stopped connecting and charging. I tried to reach their customer service but have not gotten a response. Their phone number is also disconnected. Would not purchase again.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 7, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2OSQY8KYJAJMQ",
+      "variant": "Color: Purple",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1CQZWRKRS2GT2": {
+      "id": "B0FHWLZLCV/R1CQZWRKRS2GT2",
+      "asin": "B0FHWLZLCV",
+      "title": "they fall out too easily when you sweat",
+      "text": "they fall out too easily when you sweat",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1CQZWRKRS2GT2",
+      "variant": "Color: Graphite Gray",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2QE2DCIOH5UVH": {
+      "id": "B0FHWLZLCV/R2QE2DCIOH5UVH",
+      "asin": "B0FHWLZLCV",
+      "title": "Sadly not recommended",
+      "text": "Sounds great. However. If my phone isn’t 2ft away. Earbuds start breaking up.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2QE2DCIOH5UVH",
+      "variant": "Color: Graphite Gray",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/RKK1U717UL1TH": {
+      "id": "B0FHWLZLCV/RKK1U717UL1TH",
+      "asin": "B0FHWLZLCV",
+      "title": "Priced right",
+      "text": "these work great when they work. the problem I have is pairing them. The tap is not always reliable. I don't wear them to run but I do wear them walking and haven't had issues. the sound is great. the cover is awful. doesn't stay closed. really annoying. I would recommend them given the price and sound quality.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 5, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RKK1U717UL1TH",
+      "variant": "Color: Brown",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1F9AEGTGCK0SR": {
+      "id": "B0FHWLZLCV/R1F9AEGTGCK0SR",
+      "asin": "B0FHWLZLCV",
+      "title": "stopped working after 2 weeks",
+      "text": "stopped working after 2 weeks",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1F9AEGTGCK0SR",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R119JPKWWNBQWC": {
+      "id": "B0FHWLZLCV/R119JPKWWNBQWC",
+      "asin": "B0FHWLZLCV",
+      "title": "Ear Buds",
+      "text": "They kept popping out of my ears",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R119JPKWWNBQWC",
+      "variant": "Color: Yellow",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2Y0W8WXK4POIZ": {
+      "id": "B0FHWLZLCV/R2Y0W8WXK4POIZ",
+      "asin": "B0FHWLZLCV",
+      "title": "Not worth it",
+      "text": "Completely worthless, although it’s Bluetooth wireless you need to be very close to whatever you’re connecting to or it’ll have really bad static. If you’re low on funds and have no other choice then I guess",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2Y0W8WXK4POIZ",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R3P32DSDADKVL1": {
+      "id": "B0FHWLZLCV/R3P32DSDADKVL1",
+      "asin": "B0FHWLZLCV",
+      "title": "Good earbuds for the money.",
+      "text": "Good earbuds for the price. To end a call, the instructions say to press and hold the key for 2 seconds. This feature works poorly, and that is why it received 3 stars and not 5. The other functions work as described and the sound quality is decent.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3P32DSDADKVL1",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R3UC9R52AZ7WM5": {
+      "id": "B0FHWLZLCV/R3UC9R52AZ7WM5",
+      "asin": "B0FHWLZLCV",
+      "title": "Sound Quality is Horrible",
+      "text": "You can barely hear The voice quality is so bad also",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3UC9R52AZ7WM5",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R35B675WDQ3GU6": {
+      "id": "B0FHWLZLCV/R35B675WDQ3GU6",
+      "asin": "B0FHWLZLCV",
+      "title": "Sounds great, fits just fine",
+      "text": "Sounds great, fits just fine, literally doesn't turn off in the case and just stays connected to devices when it should be turned off. This is the problem with horribly designed crap like this that doesn't even let you control of the device is on or off for the sake of not putting a damned button on the things. Earbuds are awful I'm going back to headphones that are wired with a power button",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R35B675WDQ3GU6",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R1QBXC9BYVENUV": {
+      "id": "B0FHWLZLCV/R1QBXC9BYVENUV",
+      "asin": "B0FHWLZLCV",
+      "title": "Seriously. Suck.",
+      "text": "These friggin suck. Oh, that’s me being nice. The “controls” don’t work. You try to make it play and you have to tap your head like an idiot to pause the damn thing. My old ones, you take one out of your ear and it pauses what you’re listening to. This set, bluetooth 5.4 (more like -5.4) just keeps going because I obviously don’t know the piano keys to “shut the fairy French fries off” that I’m supposed to tap on my fff. In other words. My left earbud has been dead for the past week and the right one works whenever Elvis comes back to sing and dance. I’m not thAT old, but wow. They make things pretty crappy in this generation!",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1QBXC9BYVENUV",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R3O0QGBSYZ2ZI": {
+      "id": "B0FHWLZLCV/R3O0QGBSYZ2ZI",
+      "asin": "B0FHWLZLCV",
+      "title": "No good only one of the ear buds worked",
+      "text": "No good only one of the ear buds worked and the value was to low not good at all",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3O0QGBSYZ2ZI",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R21PWQ31ASQHTY": {
+      "id": "B0FHWLZLCV/R21PWQ31ASQHTY",
+      "asin": "B0FHWLZLCV",
+      "title": "You get what you pay for.",
+      "text": "These are decent earbuds for the price. Noise canceling? Absolutely not, lol. The base is okay, mid-range. If you really want to dial these earbuds in, you'll have to use a separate app that lets you adjust equalizer settings.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R21PWQ31ASQHTY",
+      "variant": "Color: Black",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/RG4SJTSV0FQAZ": {
+      "id": "B0FHWLZLCV/RG4SJTSV0FQAZ",
+      "asin": "B0FHWLZLCV",
+      "title": "No longer connect after less than 3 months",
+      "text": "Have had these less than three months. Right headphone stopped connecting and now both headphones won’t connect. I know these are cheap but expected them to last a little longer.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 31, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RG4SJTSV0FQAZ",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R312Z4Q8YTI0BF": {
+      "id": "B0FHWLZLCV/R312Z4Q8YTI0BF",
+      "asin": "B0FHWLZLCV",
+      "title": "Btootos gets a big BOO!",
+      "text": "Bottom of page 8 of User Guide, Warranty, in VERY SMALL print it sez , \"Please activate via email within 15 days\". I purchased mine March 2026. I waited to use them until I purchased and installed a new ROKU Ultra. I followed the charging instructions, but I only get at most, 40 minutes of play time. Also, the smallest earbud tips are not small enough, or their material is too stiff the form a good seal, (even for my large ears and normal ear canals). I have not contacted the seller, since I did not \"Activate\" in 15 days! ... My only positive comment is, they would be a great bargain, IF they worked as advertised",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 31, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R312Z4Q8YTI0BF",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    },
+    "B0FHWLZLCV/R2CMLNXPUMZBNO": {
+      "id": "B0FHWLZLCV/R2CMLNXPUMZBNO",
+      "asin": "B0FHWLZLCV",
+      "title": "Do not work well.",
+      "text": "It took several tries to connect these ear buds to my iPhone and once connected the volume was barely audible. I was never able to connect them to my iPad 8th generation even though I was assured by the Amazon Q&A response before I ordered that they were compatible.",
+      "rating": 1,
+      "date": "Reviewed in the United States on October 31, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2CMLNXPUMZBNO",
+      "variant": "Color: White",
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5"
+    }
+  },
+  "labels": [
+    {
+      "reviewId": "B09FT58QQP/R3JMCSQMXQB2XJ",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RT6RBETOLRALN",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RC6Y8WWSUAUBS",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R2YOL8K87F4DSI",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R394A1S0Q3Q3GS",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R35Q8HJU1RSSR9",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R2SANWTGG70CO3",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R176NWP0H5H6ZC",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1MZFIRT66GRMI",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1DY2H2STOTNDS",
+      "themeIds": [
+        "poor-fit-and-falling-out",
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R3V5R9NJ8W2NJ5",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R34T9AJNXQEFNT",
+      "themeIds": [
+        "one-side-failure",
+        "pairing-and-sync-issues",
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R8ULSZA27ODOS",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R38CGJCSLOYZ57",
+      "themeIds": [
+        "one-side-failure",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1OCJO8QNYDWNE",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R14PVVFTG5YG3L",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RO0XIMF729Y16",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RH79P5ZXVHEMU",
+      "themeIds": [
+        "one-side-failure",
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1Z232F7OZS27G",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R3VB5GI96OE543",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R3BTVYNNPL4Y6S",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B09FT58QQP/R2NQ1PONVVU0WX",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1JBSAR6I3PNET",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1OYZ53E43BAUK",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R21D9V1ONARNP6",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RPLHNJ0H5CPSL",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R13E23U9G2ANFR",
+      "themeIds": [
+        "charging-failures",
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R3LYI3IXB6UIJB",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R24637KYAQT59W",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B09FT58QQP/R2O58Z6MGKHO05",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R2I8APJU0IUUNL",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RCM0IMHCSETN",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RMN3H9VKTLICK",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R2030XLFAQ34OH",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R25DTMD1YJ3ZCK",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R88ACB5S9L0EI",
+      "themeIds": [
+        "one-side-failure",
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/ROR2H8DFPTHD7",
+      "themeIds": [
+        "poor-battery-life",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1OJS264Y2DGHA",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B09FT58QQP/RQHBVBF2V1FV7",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1VQ119U491XIQ",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B09FT58QQP/R2NXFUVQXQX3RL",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R2HZUUKU9R41HT",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RYR7XWNYZM6B7",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/RIZQ6F3H805GS",
+      "themeIds": [
+        "charging-failures",
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1EOINUO8FHUYE",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R39J2D2IPW9AZ7",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R1OYAN56YNGX00",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R2KEXLHP4OSZOE",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R38CU9RYANFDYM",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B09FT58QQP/R2CDRB23MQ42FA",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2R1TM9TB7HZ76",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0F53L8J78/R211MZ3X87GEN4",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "uncomfortable-design"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R26EYX3NP1LJ9E",
+      "themeIds": [
+        "uncomfortable-design"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R27JM11DIZRJ4S",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0F53L8J78/RLO6YCOJY9N04",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R3W1CTBFX023D6",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RTG6SJLHT3VTN",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R13TQPKATH1KOU",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "poor-battery-life",
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2YAL73Y906F6J",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0F53L8J78/RC6Y1H3DBKNO1",
+      "themeIds": [
+        "charging-failures",
+        "poor-battery-life",
+        "uncomfortable-design"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RWLD2IYZOMA3V",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R39W8N55S60N5H",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1CAWIUD9QG38X",
+      "themeIds": [
+        "uncomfortable-design",
+        "poor-battery-life",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2O3JTIHNX3IVU",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2HV7ZACI83OJH",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R3CIXLB3JX5R7U",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RRIP1GFV9MCGT",
+      "themeIds": [
+        "charging-failures",
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RVO7FCHW68JV6",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2P4W19I5KZP1E",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2AW7CU7OPF8JZ",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1VB646MGIM6T",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R3DIANRQ2U23XB",
+      "themeIds": [
+        "charging-failures",
+        "uncomfortable-design"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1XV5P295RFOO5",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2OFRO7C2N5CYQ",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2GDD6C8D1BYWZ",
+      "themeIds": [
+        "charging-failures",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RCF3GOA31LVGU",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2JQGBDQD25E3B",
+      "themeIds": [
+        "charging-failures",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RV4R7ZNIPADA4",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1BGNXX2N8TOT5",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2GFG1U4RZTLV2",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1OU6MD9NUE6VQ",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1OJOCOFRY3VW7",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R3IVPV7O9N9LUA",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0F53L8J78/R189UZUWCS53UR",
+      "themeIds": [
+        "poor-call-quality",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RCQO3ZVVROXFJ",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R37R23JZQXZCAR",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R3KXAHNKBOP973",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1A4KAYR7JIC7L",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2AJG7NMT59WC0",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R26DKMJW4A5MX1",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2JCRD6ROE6D1O",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RX2196UL3V9GT",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/REKUGKJHOE6UJ",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0F53L8J78/R3FYXCUK4O0LZR",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R11KF54LAZ2OY5",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1RXM67XXS8SJD",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R2MX6KMBK160V3",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R25OVZ2JPGCJIX",
+      "themeIds": [
+        "poor-battery-life",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/RK9N4PDCCMBE9",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0F53L8J78/R1SQCVZ4CTK8PX",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2X3NN1YG15HIR",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R67CPU2X1TJII",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/RTTIEWLSLLN44",
+      "themeIds": [
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/ROIFDEW47IQWV",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1RJJ6D2ZI0OQP",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1RUREZKVTV9ZM",
+      "themeIds": [
+        "charging-failures",
+        "poor-battery-life"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2WVBD48BTOEFN",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2F11URO3U7EHQ",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R3JTL9VMLTWRAI",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2WPMEZAYG6HAI",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R13B3XBJT2I8B",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/RBWCX8MVVOJMX",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2B4S7NLF4HONU",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R38II7Z6OZ82BH",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1ZNTAH2B1KHS",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R3IPO0B5EYB8UY",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2D2GAX98LOPOD",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R20RNQZ7YNJGXE",
+      "themeIds": [
+        "poor-fit-and-falling-out",
+        "uncomfortable-design"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1LH50QHTQN7B9",
+      "themeIds": [
+        "uncomfortable-design"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R3934MCTH6G5I8",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R334US3MW0PYVZ",
+      "themeIds": [
+        "uncomfortable-design",
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R3N5TOI13HAOIE",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0FHWLZLCV/RKKB5NSIB2OGP",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1413OOEJJWE7D",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R15KWO866XBZJG",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/RFZLSHP8EWE5K",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1G1K7MLZYLSFZ",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/RKRCY0CYCM42F",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R351CE729VNO7H",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2KAMH68XD581K",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R140LSHVBK4QW",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1QZWHD5D52L3R",
+      "themeIds": [
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R33OARUOSBODI5",
+      "themeIds": [
+        "pairing-and-sync-issues",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1MN84XTW0PTB2",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2OSQY8KYJAJMQ",
+      "themeIds": [
+        "one-side-failure",
+        "charging-failures"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1CQZWRKRS2GT2",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2QE2DCIOH5UVH",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/RKK1U717UL1TH",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1F9AEGTGCK0SR",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R119JPKWWNBQWC",
+      "themeIds": [
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2Y0W8WXK4POIZ",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R3P32DSDADKVL1",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R3UC9R52AZ7WM5",
+      "themeIds": [
+        "poor-call-quality"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R35B675WDQ3GU6",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R1QBXC9BYVENUV",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R3O0QGBSYZ2ZI",
+      "themeIds": [
+        "one-side-failure"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R21PWQ31ASQHTY",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0FHWLZLCV/RG4SJTSV0FQAZ",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R312Z4Q8YTI0BF",
+      "themeIds": [
+        "poor-battery-life",
+        "poor-fit-and-falling-out"
+      ]
+    },
+    {
+      "reviewId": "B0FHWLZLCV/R2CMLNXPUMZBNO",
+      "themeIds": [
+        "pairing-and-sync-issues"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "runId": "01MA2TVKQCYN4JGBK4VGF2Q93F",
+      "provider": "serpapi",
+      "endpoint": "/amazon/search",
+      "label": "SerpApi",
+      "priceType": "PER_CALL",
+      "priceAmount": 0.015,
+      "flatFee": null,
+      "estimatedCostUsd": 0.015,
+      "actualCostUsd": 0.015,
+      "resultCount": 1,
+      "startedAt": "2026-12-17T20:24:50.806Z",
+      "finishedAt": "2026-12-17T20:24:54.354Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "queryParams": {
+          "k": "Best budget wireless earbuds",
+          "amazon_domain": "amazon.com"
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA2TYH6V22CQS5SEV9WA9A05",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.045,
+      "actualCostUsd": 0.045,
+      "resultCount": 50,
+      "startedAt": "2026-12-17T20:26:26.735Z",
+      "finishedAt": "2026-12-17T20:26:50.604Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B09FT58QQP",
+              "domainCode": "com",
+              "maxPages": 5,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA2TZFVJGSHBDDJEMAGB6M5E",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.045,
+      "actualCostUsd": 0.045,
+      "resultCount": 50,
+      "startedAt": "2026-12-17T20:26:58.386Z",
+      "finishedAt": "2026-12-17T20:27:24.811Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0F53L8J78",
+              "domainCode": "com",
+              "maxPages": 5,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA2V0FKBKBA4HXFE508G7DP5",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.045,
+      "actualCostUsd": 0.045,
+      "resultCount": 50,
+      "startedAt": "2026-12-17T20:27:30.854Z",
+      "finishedAt": "2026-12-17T20:27:56.514Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0FHWLZLCV",
+              "domainCode": "com",
+              "maxPages": 5,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "budgetUsd": 100,
+  "recordedAt": "2026-12-17T20:25:24.839Z"
+}

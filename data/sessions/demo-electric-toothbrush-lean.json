@@ -1,0 +1,1370 @@
+{
+  "query": "electric toothbrush",
+  "category": "electric toothbrush",
+  "products": [
+    {
+      "asin": "B072YVWBXH",
+      "title": "Aquasonic Black Series Ultra Whitening Toothbrush – ADA Accepted Electric Toothbrush- 8 Brush Heads & Travel Case – 40,000 VPM Electric Motor & Wireless Charging - 4 Modes w Smart Timer",
+      "priceUsd": 35.95,
+      "stars": 4.6,
+      "ratingsTotal": 140200,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.04,
+        "2": 0.02,
+        "3": 0.04,
+        "4": 0.13,
+        "5": 0.77
+      },
+      "url": "https://www.amazon.com/dp/B072YVWBXH",
+      "imageUrl": "https://m.media-amazon.com/images/I/71EyxXMoLgL._AC_UL320_.jpg"
+    },
+    {
+      "asin": "B0B5HRWH1S",
+      "title": "Oral-B iO Series 3 Limited Deep Clean Rechargeable Electric Toothbrush for Adults, Black, 3 Modes, Smart Pressure Sensor, Plaque Removal and Gum Care, 2 Replacement Brush Heads, Travel Case",
+      "priceUsd": 69.99,
+      "stars": 4.3,
+      "ratingsTotal": 19900,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.1,
+        "2": 0.03,
+        "3": 0.04,
+        "4": 0.11,
+        "5": 0.72
+      },
+      "url": "https://www.amazon.com/dp/B0B5HRWH1S",
+      "imageUrl": "https://m.media-amazon.com/images/I/71aoOJcISNL._AC_UL320_.jpg"
+    },
+    {
+      "asin": "B0DLLGG2Z8",
+      "title": "Oral-B iO Series 2 Limited Simple Clean Rechargeable Electric Toothbrush for Adults, Night Black, 3 Modes, Automatic Pressure Sensor for Gum Care, Travel Case",
+      "priceUsd": 49.99,
+      "stars": 4.4,
+      "ratingsTotal": 2800,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.08,
+        "2": 0.03,
+        "3": 0.05,
+        "4": 0.1,
+        "5": 0.74
+      },
+      "url": "https://www.amazon.com/dp/B0DLLGG2Z8",
+      "imageUrl": "https://m.media-amazon.com/images/I/71oF3gIE1EL._AC_UL320_.jpg"
+    }
+  ],
+  "reviews": {
+    "B072YVWBXH/R76OCVHRH00EY": {
+      "id": "B072YVWBXH/R76OCVHRH00EY",
+      "asin": "B072YVWBXH",
+      "title": "Failing to charge",
+      "text": "Stopped charging after 3 months. Died and now won’t do anything after 3 days charging - still a red light. Super bummed.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R76OCVHRH00EY",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/ROBZK9SLETZJR": {
+      "id": "B072YVWBXH/ROBZK9SLETZJR",
+      "asin": "B072YVWBXH",
+      "title": "It Was Perfect Until it Wasn't",
+      "text": "For about a week and a half, this was, hands down, the best toothbrush I've ever owned. Then, the head popped off and it could not be reattached, and the heads that shipped with it, don't fit. Such a waste of epic potential. 🥺",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/ROBZK9SLETZJR",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/RGTOO7VF2DFHY": {
+      "id": "B072YVWBXH/RGTOO7VF2DFHY",
+      "asin": "B072YVWBXH",
+      "title": "Toothbrush seems well made and works well… but 1 star for prime taking 3 weeks to deliver it!",
+      "text": "Toothbrush seems well made and works well… 1 star for prime taking 3 weeks to deliver it!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/RGTOO7VF2DFHY",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R3477X8V6RGZG3": {
+      "id": "B072YVWBXH/R3477X8V6RGZG3",
+      "asin": "B072YVWBXH",
+      "title": "Not as advertised",
+      "text": "I like the unit but it did not come with 8 spare brush heads. Just 2 in the travel container. The box that was supposed to have them was empty. I reached out to both Amazon and Aquasonic for assistance and have gotten nothing in return.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3477X8V6RGZG3",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R1YTOU91KH74DV": {
+      "id": "B072YVWBXH/R1YTOU91KH74DV",
+      "asin": "B072YVWBXH",
+      "title": "Toothbrush good/case not so much",
+      "text": "The toothbrush works as advertised. My problem is with the case. While trying to open it, the case broke at the hinge. Poor quality. I had another aqua sonic and the case was much better.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1YTOU91KH74DV",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R2XNNSX2LGUSDQ": {
+      "id": "B072YVWBXH/R2XNNSX2LGUSDQ",
+      "asin": "B072YVWBXH",
+      "title": "Bristles are very hard, excessively so imo",
+      "text": "Quality is high, motor is very strong, I keep setting on \"Soft\". Still have to be careful to avoid hurting gums. The brush bristles are very hard The charging light doesn't go to green even after on charge for hours. But it is obviously charged, so I just ignore the light. Should probably return, but doubt I will get anything better for the price.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2XNNSX2LGUSDQ",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R34WC10JGKAB6H": {
+      "id": "B072YVWBXH/R34WC10JGKAB6H",
+      "asin": "B072YVWBXH",
+      "title": "Already stopped working after a month",
+      "text": "Already stopped working after a month",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R34WC10JGKAB6H",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R1V6MAZTNOYHVT": {
+      "id": "B072YVWBXH/R1V6MAZTNOYHVT",
+      "asin": "B072YVWBXH",
+      "title": "Died after less then 1 year",
+      "text": "I have owned this toothbrush for a year now. Bought it 2025 as a Christmas present to myself. A couple of months ago the thing stopped being able to be recharged. I followed all the instructions in the manual, and I only charged it once a month for an hour, and still it died. Up until this point it was nice, I thought the different settings were kind of pointless, but nice to have. The charge lasted for what felt like forever when I could charge it. The buttons for on off and the change settings button are very close to each other and I always found myself pressing the wrong button by accident. I liked that it came with a travel case and replacement heads, even though I will never use all the heads or the travel case since it has converted itself back to a regular toothbrush =(",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1V6MAZTNOYHVT",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/RLBZ5V229V6MY": {
+      "id": "B072YVWBXH/RLBZ5V229V6MY",
+      "asin": "B072YVWBXH",
+      "title": "2nd verse same as the first?",
+      "text": "First unit ordered would shut off momentarily during use returned which was an easy process second unit does exactly the same thing ? a design fault ? something wrong with unit? followed all start up instructions to the letter not happy with product",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RLBZ5V229V6MY",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/RFPDK2Y4YMTC0": {
+      "id": "B072YVWBXH/RFPDK2Y4YMTC0",
+      "asin": "B072YVWBXH",
+      "title": "Flimsy",
+      "text": "One of the more flimsy electric toothbrushes I’ve had. Requires brush head to be replaced more often I believe because of the lack of durability.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RFPDK2Y4YMTC0",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R1W1F6X57S8XR2": {
+      "id": "B072YVWBXH/R1W1F6X57S8XR2",
+      "asin": "B072YVWBXH",
+      "title": "I don't feel it does as good of job as old elect",
+      "text": "I don't feel it does as good of job as old electronic toothbrush but have only used for a week",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1W1F6X57S8XR2",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R2F1BZ2UP42IX6": {
+      "id": "B072YVWBXH/R2F1BZ2UP42IX6",
+      "asin": "B072YVWBXH",
+      "title": "The tickler",
+      "text": "I’m trying to like it but I totally hate it",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2F1BZ2UP42IX6",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R15207I8MLN8KT": {
+      "id": "B072YVWBXH/R15207I8MLN8KT",
+      "asin": "B072YVWBXH",
+      "title": "Mala limpieza",
+      "text": "La limpieza es muy regular, me tocó volver al cepillo convencional",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R15207I8MLN8KT",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R2631ESWB3QSE3": {
+      "id": "B072YVWBXH/R2631ESWB3QSE3",
+      "asin": "B072YVWBXH",
+      "title": "A bit too noisy",
+      "text": "Works well, functionally…. but way too noisy compared to the Phillips I replaced. Would recommend the Phillips instead.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2631ESWB3QSE3",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R3NOW3FG6DLK8P": {
+      "id": "B072YVWBXH/R3NOW3FG6DLK8P",
+      "asin": "B072YVWBXH",
+      "title": "Very uncomfortable vibration!",
+      "text": "Nice clean design, that’s the good part. Unlike more expensive electric toothbrushes, this whole unit vibrates and is very uncomfortable once the stem or any other part of the brush touches anything else in your mouth other than your teeth. Just purchased 2 weeks ago and half to throw away since I recycled the packaging. What a waist, bought an oral b unit, works great.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3NOW3FG6DLK8P",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/RXNL2LD54LM0W": {
+      "id": "B072YVWBXH/RXNL2LD54LM0W",
+      "asin": "B072YVWBXH",
+      "title": "Trash",
+      "text": "Stopped working. It's garbage",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RXNL2LD54LM0W",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/RMRFQJ600DG67": {
+      "id": "B072YVWBXH/RMRFQJ600DG67",
+      "asin": "B072YVWBXH",
+      "title": "Stopped working after 1 month.",
+      "text": "Stopped working after 1 month.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RMRFQJ600DG67",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R39J47DT30JJ0D": {
+      "id": "B072YVWBXH/R39J47DT30JJ0D",
+      "asin": "B072YVWBXH",
+      "title": "Larger than I expected but Very noisy",
+      "text": "Larger than I expected. Very noisy. I am trying to get used to it.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 3, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R39J47DT30JJ0D",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/R142GFSP3GPYJP": {
+      "id": "B072YVWBXH/R142GFSP3GPYJP",
+      "asin": "B072YVWBXH",
+      "title": "A little difficult to use.",
+      "text": "A little difficult to use.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 3, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R142GFSP3GPYJP",
+      "variant": "",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B072YVWBXH/RVQ6GMB0G36GT": {
+      "id": "B072YVWBXH/RVQ6GMB0G36GT",
+      "asin": "B072YVWBXH",
+      "title": "It Feels Awful",
+      "text": "I don’t review things often but I need to say this genuinely feels awful in your mouth. I wanted to start using electric toothbrushes again and went with this, and I’ll keep using it cause I’m too lazy to stop or return it but the brush head is so small and the thing vibrates so hard it makes an awful sound when it hits your other teeth and there’s not way to avoid it. Everything about it sucks, there’s no acceptable setting to change it to, it’s just creates an extremely unpleasant sensation and sounds in your mouth.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RVQ6GMB0G36GT",
+      "variant": "Size: 1 Count (Pack of 1)",
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19"
+    },
+    "B0B5HRWH1S/RFA7G0E2XXAMA": {
+      "id": "B0B5HRWH1S/RFA7G0E2XXAMA",
+      "asin": "B0B5HRWH1S",
+      "title": "Not so Good",
+      "text": "I am very disappointed in this expensive toothbrush. Although others seen to think it's great I am not getting the clean feeling I have had from others that were much less expensive. I do not recommend it and would not buy it again. The brush is very small and doesn't clean teeth as promised.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RFA7G0E2XXAMA",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R14Q3MKEBYJG9S": {
+      "id": "B0B5HRWH1S/R14Q3MKEBYJG9S",
+      "asin": "B0B5HRWH1S",
+      "title": "Broke less than a year after using it",
+      "text": "Broke less than a year after buying it",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R14Q3MKEBYJG9S",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R3U16QG7YPW7IS": {
+      "id": "B0B5HRWH1S/R3U16QG7YPW7IS",
+      "asin": "B0B5HRWH1S",
+      "title": "awful! it stopped working after 2 months",
+      "text": "awful! it stopped working after 2 months and now there is no option for a return.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3U16QG7YPW7IS",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R3L8F1HF8I2UYG": {
+      "id": "B0B5HRWH1S/R3L8F1HF8I2UYG",
+      "asin": "B0B5HRWH1S",
+      "title": "New is definitely NOT better!!",
+      "text": "New is definitely NOT better! If I knew the IO was like this, I definitely would not have ordered it. The cosmic speed of the brush vibrates your whole mouth and actually hurts the gums. If you've used the original Oral B brushes, I think you should try one of these before you buy it!! I am very disappointed with this one!!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3L8F1HF8I2UYG",
+      "variant": "Size: 1 Count (Pack of 1), Color: White",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R28D4OK6S8ZKGZ": {
+      "id": "B0B5HRWH1S/R28D4OK6S8ZKGZ",
+      "asin": "B0B5HRWH1S",
+      "title": "Do not purchase this toothbrush",
+      "text": "This is the second Oral-B I have purchased and the product stops charging after 2 months. The time to return it has expired so I have a rather expensive manual toothbrush.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R28D4OK6S8ZKGZ",
+      "variant": "Size: 1 Count (Pack of 1), Color: Icy Blue",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R8DV15FOE5X0E": {
+      "id": "B0B5HRWH1S/R8DV15FOE5X0E",
+      "asin": "B0B5HRWH1S",
+      "title": "👎🏻",
+      "text": "This has never held a charge. 🫩. I would like to return for refund. This is the second one I’ve purchased from Amazon. First one was great. This one is not. Would like a refund please.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R8DV15FOE5X0E",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R3G7DP48EQEV5J": {
+      "id": "B0B5HRWH1S/R3G7DP48EQEV5J",
+      "asin": "B0B5HRWH1S",
+      "title": "Does not get my teeth clean!",
+      "text": "Does not get my teeth clean! Features an ineffective vibration that doesn't do the job. Worst of the several electric toothbrushes I have owned.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": false,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3G7DP48EQEV5J",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R1QUIPVJYZSVGX": {
+      "id": "B0B5HRWH1S/R1QUIPVJYZSVGX",
+      "asin": "B0B5HRWH1S",
+      "title": "I like this electric toothbrush but it skips quite often",
+      "text": "I like this electric toothbrush, but it skips quite often. Not sure if it’s supposed to do it or not.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1QUIPVJYZSVGX",
+      "variant": "Size: 1 Count (Pack of 1), Color: Icy Blue",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R3Q2LFEYKHUJCV": {
+      "id": "B0B5HRWH1S/R3Q2LFEYKHUJCV",
+      "asin": "B0B5HRWH1S",
+      "title": "Lousy product",
+      "text": "A very cheap model for an Oral-B product. Brushes very hard and cannot seem to get softer ones for this machine. Makes a tremendous ammount of noise and rattles your head as brushing. Hare to decrease speed as buttons flat and cannot find. Very disappointed with a name brand that is a piece of junk. Please pay more and buy a better one that has some features.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3Q2LFEYKHUJCV",
+      "variant": "Size: 1 Count (Pack of 1), Color: Icy Blue",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R1XCU67L6Q9HYT": {
+      "id": "B0B5HRWH1S/R1XCU67L6Q9HYT",
+      "asin": "B0B5HRWH1S",
+      "title": "Would not recommend :(",
+      "text": "This is a good electric toothbrush in terms of getting my teeth nice and clean but I have two complaints which is why I am giving it a two star. 1. This toothbrush needs to be charged often. Even with a full charge it doesn't last that long. 2. The big one. No matter what I do the inside of the toothbrush head gets so gross and nasty. Straight up black mold! After cleaning it I started taking the head and placing it on a paper towel to air-dry better but nope still disgusting. The tiny holes on the toothbrush make it impossible to dry properly. For me, this is a deal breaker. Sadly going to have to throw this and look for an alternative.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": false,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1XCU67L6Q9HYT",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/RVSHH8GO15WIX": {
+      "id": "B0B5HRWH1S/RVSHH8GO15WIX",
+      "asin": "B0B5HRWH1S",
+      "title": "Broke after only 4 months",
+      "text": "Broke after only 4 months. Previous electric toothbrushes lasted for years. Very disappointed. Warranty only 60 days. Unacceptable for this product and brand.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RVSHH8GO15WIX",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R3C6I7L25O49Z5": {
+      "id": "B0B5HRWH1S/R3C6I7L25O49Z5",
+      "asin": "B0B5HRWH1S",
+      "title": "Se debería poder reemplazar si el producto que recibí está dañado",
+      "text": "El producto llegó perfecto,lo puse a cargar varias horas cómo recomendaban pero nunca encendió. Intenté hacer un reemplazo porque realmente lo quería y solo me daba la opción de devolver",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3C6I7L25O49Z5",
+      "variant": "Size: 1 Count (Pack of 1), Color: White",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R3JHMCXMOFJH87": {
+      "id": "B0B5HRWH1S/R3JHMCXMOFJH87",
+      "asin": "B0B5HRWH1S",
+      "title": "Do NOT buy",
+      "text": "Bought this product 2 months ago and it is not charging. Do NOT buy because now they say I am past my return window.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3JHMCXMOFJH87",
+      "variant": "Size: 1 Count (Pack of 1), Color: White",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R6X8M7YWGAUSQ": {
+      "id": "B0B5HRWH1S/R6X8M7YWGAUSQ",
+      "asin": "B0B5HRWH1S",
+      "title": "Waste of money",
+      "text": "This is the second i03 toothbrush that has died that I purchased in the last 3 months. Either the manufacturing process is sloppy or the batteries are old or damaged. The latest one lasted 3 weeks before it died and won't recharge.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R6X8M7YWGAUSQ",
+      "variant": "Size: 1 Count (Pack of 1), Color: White",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/RC2LI7LISYWBE": {
+      "id": "B0B5HRWH1S/RC2LI7LISYWBE",
+      "asin": "B0B5HRWH1S",
+      "title": "Doesn't clean as it shows in ad",
+      "text": "Not much help. Doesn't clean as it shows in ad.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RC2LI7LISYWBE",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R2N8FWRSDQWVBC": {
+      "id": "B0B5HRWH1S/R2N8FWRSDQWVBC",
+      "asin": "B0B5HRWH1S",
+      "title": "Good but not perfect",
+      "text": "It brushes great and leaves my teeth feeling clean. But there is no way to tell the brushing modes unless you listen to the vibration or watch the brush head. It would be nice if the lights indicate the mode. Also, the holes on the brush head allow spit and tooth paste to drain out the bottom hole onto your hand.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2N8FWRSDQWVBC",
+      "variant": "Size: 1 Count (Pack of 1), Color: White",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R2BJAR1BGB2GTW": {
+      "id": "B0B5HRWH1S/R2BJAR1BGB2GTW",
+      "asin": "B0B5HRWH1S",
+      "title": "Trash product, no customer service",
+      "text": "Bought a little over a year ago. Will not charge. Charger replaced but toothbrush is the problem. Customer service is no help. Junk",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2BJAR1BGB2GTW",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/R3VCU74BWK4TI7": {
+      "id": "B0B5HRWH1S/R3VCU74BWK4TI7",
+      "asin": "B0B5HRWH1S",
+      "title": "It last barely a year but It doesn’t charge",
+      "text": "It last barely a year. It doesn’t charge and it’s impossible to get support to fix it. I hoped it’d have lasted longer given the investiment.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3VCU74BWK4TI7",
+      "variant": "Size: 1 Count (Pack of 1), Color: White",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/RRUOIEWLFV3SA": {
+      "id": "B0B5HRWH1S/RRUOIEWLFV3SA",
+      "asin": "B0B5HRWH1S",
+      "title": "Eh",
+      "text": "Dude I actually think I preferred my order model one and I couldn’t get it when it broke cause it was out of stuck so I went with this more expensive one which has less choice of heads and they’re more expensive than the other model",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RRUOIEWLFV3SA",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0B5HRWH1S/RZ93KHUID846L": {
+      "id": "B0B5HRWH1S/RZ93KHUID846L",
+      "asin": "B0B5HRWH1S",
+      "title": "mold has started appearing with each use.. coming from the inside of the toothbrush",
+      "text": "Not sure if this happens to all of them. I’ve had the toothbrush for 5 months and mold has started appearing with each use.. coming from the inside of the toothbrush.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RZ93KHUID846L",
+      "variant": "Size: 1 Count (Pack of 1), Color: Black",
+      "runId": "01MA3703RBHEHP566SXHGQ70ET"
+    },
+    "B0DLLGG2Z8/RN85N038VLALW": {
+      "id": "B0DLLGG2Z8/RN85N038VLALW",
+      "asin": "B0DLLGG2Z8",
+      "title": "Electric toothbrush",
+      "text": "What do I do? The electric brush is not working. Is this a faulty product? Please help me fix it otherwise return it and give us a good one. 😔",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RN85N038VLALW",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R15I21WHSI0CM0": {
+      "id": "B0DLLGG2Z8/R15I21WHSI0CM0",
+      "asin": "B0DLLGG2Z8",
+      "title": "It doesn't  stay charged",
+      "text": "It doesn't stay charged dont waste your money",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R15I21WHSI0CM0",
+      "variant": "Color: Pure White, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R37B17X01LX0SU": {
+      "id": "B0DLLGG2Z8/R37B17X01LX0SU",
+      "asin": "B0DLLGG2Z8",
+      "title": "Expensive and frequent head replacements needed",
+      "text": "Compact travel case and a long charge life. However, the heads need replacing very often and feel soft, less substantial than previous electric toothbrushes. I plan to buy a different toothbrush and keep this one for travel.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R37B17X01LX0SU",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R3M4RRT1XBDU5Q": {
+      "id": "B0DLLGG2Z8/R3M4RRT1XBDU5Q",
+      "asin": "B0DLLGG2Z8",
+      "title": "Don’t buy this model",
+      "text": "For some reason mildew builds up in the base of the brush so you need to soak the brush Every Day in antibacterial mouthwash or hydrogen peroxide which is a pain",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3M4RRT1XBDU5Q",
+      "variant": "Color: Pure White, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R2VYVXM7I3R2C1": {
+      "id": "B0DLLGG2Z8/R2VYVXM7I3R2C1",
+      "asin": "B0DLLGG2Z8",
+      "title": "Avoid",
+      "text": "Horrible avoid this like the plague",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2VYVXM7I3R2C1",
+      "variant": "Color: Pure White, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1FV7GXFOTE7HI": {
+      "id": "B0DLLGG2Z8/R1FV7GXFOTE7HI",
+      "asin": "B0DLLGG2Z8",
+      "title": "Will not charge",
+      "text": "liked the tooth brush, easy to use, but only lasted 2 months. will not charge. I think is is charger, no work. so bummed I have to a new one elsewhere",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 3, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1FV7GXFOTE7HI",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/RNSN2EMXHMQ5F": {
+      "id": "B0DLLGG2Z8/RNSN2EMXHMQ5F",
+      "asin": "B0DLLGG2Z8",
+      "title": "Unhappy customer",
+      "text": "I was told to purchase this from my dentist but after using it for a month, I have to say I am not a big fan at all. The brush head comes loose throughout brushing my teeth and I am constantly having to push it back in. This is the brush head that came with the tooth bush. I most certainly would not buy this again. Of course I can no longer return this.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RNSN2EMXHMQ5F",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1CVNBLSCR0HK3": {
+      "id": "B0DLLGG2Z8/R1CVNBLSCR0HK3",
+      "asin": "B0DLLGG2Z8",
+      "title": "Not worth the money",
+      "text": "I have to charged every 4 days maximum, I bought it a month ago but completely disappointed.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1CVNBLSCR0HK3",
+      "variant": "Color: Peach, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R3RPHC5L0CN4Y8": {
+      "id": "B0DLLGG2Z8/R3RPHC5L0CN4Y8",
+      "asin": "B0DLLGG2Z8",
+      "title": "Something wrong here.",
+      "text": "I received a factory sealed toothbrush and when I opened it the powered part was covered in a white confetti. All parts were plastic wrapped except the powered brush part. The power button was gross sticky with white powdered dust on it. Not sure what happened here but it is going back.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3RPHC5L0CN4Y8",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1QZGQJPPF2VMG": {
+      "id": "B0DLLGG2Z8/R1QZGQJPPF2VMG",
+      "asin": "B0DLLGG2Z8",
+      "title": "CHEAP AWFUL TOOTHBRUSH",
+      "text": "AWFUL TOOTHBRUSH. THE WORST I HAVE EVER HAD THE UNFORTUNATE IDEA TO PURCHASE. POORLY MADE CHEAP CONSTRUCTION, NEEDS ITS OWN SPECIAL BRUSHES. JUST CHEAP",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 24, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1QZGQJPPF2VMG",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/RW26IRRSJ6MS": {
+      "id": "B0DLLGG2Z8/RW26IRRSJ6MS",
+      "asin": "B0DLLGG2Z8",
+      "title": "Petri dish of gunk.",
+      "text": "The brush itself cleans teeth well, but it’s impossible to keep clean. It has so many spaces to grow gross bacteria. For a hygienic tool is disgusting. Replacing this.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 22, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RW26IRRSJ6MS",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1S24BP77FGSGE": {
+      "id": "B0DLLGG2Z8/R1S24BP77FGSGE",
+      "asin": "B0DLLGG2Z8",
+      "title": "Impossible to clean, poorly designed",
+      "text": "When my old oral b brush died for good, I replaced it with this one. The design is incompatible with something that you put into your mouth multiple times per day. It has so many nooks and crannies that are impossible to keep clean. You can disconnect the head and rinse both parts in hot water after every use and this thing will still be moldy and gunked up on the inside. Also, even the \"soft\" bristles seem sharp. They're cutting up my gums! I think it has to do with the color changing coating, because it gets worse the older the brush head is. Don't waste your money. I'm switching brands.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 20, 2026",
+      "verified": false,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1S24BP77FGSGE",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1MWOIWV5WB9J0": {
+      "id": "B0DLLGG2Z8/R1MWOIWV5WB9J0",
+      "asin": "B0DLLGG2Z8",
+      "title": "Help it doesn’t work",
+      "text": "I have had this toothbrush a little over a month and it has stopped working. Where do I return it.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 18, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1MWOIWV5WB9J0",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R25FC6MJZNUUBV": {
+      "id": "B0DLLGG2Z8/R25FC6MJZNUUBV",
+      "asin": "B0DLLGG2Z8",
+      "title": "Not as hygienic as you think",
+      "text": "Brush itself was good at first until about 1-2 months in. Apparently the design of the inside chamber allows for a build up of black gunk inside the brush head and the machinery components. Was told by Oral B customer service I'd have to soak the head upside down overnight in a cleaning solution to get the \"black gunk\" out, which no, I didn't spend good money on a brush where I have to do a nightly soak routine to keep it clean. Older models don't have the crevasses that this thing does so it promotes gunk build up. I'm swapping back to an older model after dealing with this.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 18, 2026",
+      "verified": true,
+      "helpfulVotes": 7,
+      "url": "https://www.amazon.com/gp/customer-reviews/R25FC6MJZNUUBV",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/RMW7PVHEQQZB3": {
+      "id": "B0DLLGG2Z8/RMW7PVHEQQZB3",
+      "asin": "B0DLLGG2Z8",
+      "title": "Pressure sensor light is useless.",
+      "text": "I bought this because of the pressure sensor light. However it is appears to be a useless gimmick because you can't see the light while you're brushing.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 16, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RMW7PVHEQQZB3",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1EFGGDFCR8Y4Q": {
+      "id": "B0DLLGG2Z8/R1EFGGDFCR8Y4Q",
+      "asin": "B0DLLGG2Z8",
+      "title": "Great brush shame about the charger",
+      "text": "Shame the charger is nout a USB or USC as a plug in is more complicated for travel",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 13, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1EFGGDFCR8Y4Q",
+      "variant": "Color: Pure White, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R31KMPS1HPL73O": {
+      "id": "B0DLLGG2Z8/R31KMPS1HPL73O",
+      "asin": "B0DLLGG2Z8",
+      "title": "Too big",
+      "text": "The head is too big. Beware if you have a small mouth.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 12, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R31KMPS1HPL73O",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1KQK3GVDX4YYJ": {
+      "id": "B0DLLGG2Z8/R1KQK3GVDX4YYJ",
+      "asin": "B0DLLGG2Z8",
+      "title": "MEH",
+      "text": "This one is supposed to be the best. I prefer the Phillips electric toothbrush. You decide .",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1KQK3GVDX4YYJ",
+      "variant": "Color: Night Black, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R10R5VI0AWBWAK": {
+      "id": "B0DLLGG2Z8/R10R5VI0AWBWAK",
+      "asin": "B0DLLGG2Z8",
+      "title": "Weak",
+      "text": "Weak",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R10R5VI0AWBWAK",
+      "variant": "Color: Peach, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    },
+    "B0DLLGG2Z8/R1E0ENTJIDX0SR": {
+      "id": "B0DLLGG2Z8/R1E0ENTJIDX0SR",
+      "asin": "B0DLLGG2Z8",
+      "title": "This design is so strange",
+      "text": "This design is so strange. I’m not sure why they put holes in the brush attachment so that water and toothpaste drip through, down to the handle. Sensory nightmare. Then you have the mold. You have to clean this toothbrush more than any toothbrush I’ve owned. The timer also does not work properly and the replacement brush heads are so expensive? Like over half the price of a whole new brush. Just dumb. If you like toothpaste running down your toothbrush handle to your hand, this is the toothbrush for you. Just gross.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1E0ENTJIDX0SR",
+      "variant": "Color: Pure White, Size: 1 Count (Pack of 1)",
+      "runId": "01MA370H11EJ7X6H006V9X3C8R"
+    }
+  },
+  "themes": [
+    {
+      "id": "battery-charging-failure",
+      "label": "Battery and Charging Failure",
+      "description": "The toothbrush stops holding a charge, dies quickly, or fails to recharge altogether after a short period of use.",
+      "example": {
+        "reviewId": "B072YVWBXH/R76OCVHRH00EY",
+        "quote": "Stopped charging after 3 months. Died and now won’t do anything after 3 days charging"
+      }
+    },
+    {
+      "id": "short-product-lifespan",
+      "label": "Short Product Lifespan",
+      "description": "The device completely stops working or breaks down within weeks or months of purchase.",
+      "example": {
+        "reviewId": "B072YVWBXH/RMRFQJ600DG67",
+        "quote": "Stopped working after 1 month."
+      }
+    },
+    {
+      "id": "mold-and-gunk-buildup",
+      "label": "Mold and Gunk Buildup",
+      "description": "Design flaws cause moisture, saliva, and toothpaste to get trapped inside the brush head or handle, leading to mold and bacterial growth.",
+      "example": {
+        "reviewId": "B0B5HRWH1S/R1XCU67L6Q9HYT",
+        "quote": "No matter what I do the inside of the toothbrush head gets so gross and nasty. Straight up black mold!"
+      }
+    },
+    {
+      "id": "brush-head-detachment",
+      "label": "Brush Head Detachment",
+      "description": "The toothbrush head pops off during use or fails to stay securely attached to the handle.",
+      "example": {
+        "reviewId": "B0DLLGG2Z8/RNSN2EMXHMQ5F",
+        "quote": "The brush head comes loose throughout brushing my teeth and I am constantly having to push it back in."
+      }
+    },
+    {
+      "id": "uncomfortable-vibration-and-noise",
+      "label": "Uncomfortable Vibration and Noise",
+      "description": "The toothbrush vibrates too intensely or harshly, causing an unpleasant sensation, mouth irritation, or loud noise.",
+      "example": {
+        "reviewId": "B072YVWBXH/R3NOW3FG6DLK8P",
+        "quote": "Unlike more expensive electric toothbrushes, this whole unit vibrates and is very uncomfortable"
+      }
+    },
+    {
+      "id": "fluid-leakage-down-handle",
+      "label": "Fluid Leakage Down Handle",
+      "description": "Holes in the brush head or attachment design cause saliva and toothpaste to leak down onto the user's hand during brushing.",
+      "example": {
+        "reviewId": "B0DLLGG2Z8/R1E0ENTJIDX0SR",
+        "quote": "I’m not sure why they put holes in the brush attachment so that water and toothpaste drip through, down to the handle."
+      }
+    },
+    {
+      "id": "gum-irritation-and-bristle-harshness",
+      "label": "Gum Irritation and Bristle Harshness",
+      "description": "The toothbrush bristles are excessively hard or sharp, causing pain and cutting or hurting the user's gums.",
+      "example": {
+        "reviewId": "B0DLLGG2Z8/R1S24BP77FGSGE",
+        "quote": "Also, even the \"soft\" bristles seem sharp. They're cutting up my gums!"
+      }
+    },
+    {
+      "id": "other",
+      "label": "Other Observed Product Issue",
+      "description": "Observed product defects or functional failures not covered by the primary themes.",
+      "example": {
+        "reviewId": "B0DLLGG2Z8/R3RPHC5L0CN4Y8",
+        "quote": "The power button was gross sticky with white powdered dust on it."
+      }
+    }
+  ],
+  "labels": [
+    {
+      "reviewId": "B072YVWBXH/R76OCVHRH00EY",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/ROBZK9SLETZJR",
+      "themeIds": [
+        "brush-head-detachment"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/RGTOO7VF2DFHY",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B072YVWBXH/R3477X8V6RGZG3",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B072YVWBXH/R1YTOU91KH74DV",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/R2XNNSX2LGUSDQ",
+      "themeIds": [
+        "gum-irritation-and-bristle-harshness"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/R34WC10JGKAB6H",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/R1V6MAZTNOYHVT",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/RLBZ5V229V6MY",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/RFPDK2Y4YMTC0",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/R1W1F6X57S8XR2",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B072YVWBXH/R2F1BZ2UP42IX6",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B072YVWBXH/R15207I8MLN8KT",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B072YVWBXH/R2631ESWB3QSE3",
+      "themeIds": [
+        "uncomfortable-vibration-and-noise"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/R3NOW3FG6DLK8P",
+      "themeIds": [
+        "uncomfortable-vibration-and-noise"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/RXNL2LD54LM0W",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/RMRFQJ600DG67",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/R39J47DT30JJ0D",
+      "themeIds": [
+        "uncomfortable-vibration-and-noise"
+      ]
+    },
+    {
+      "reviewId": "B072YVWBXH/R142GFSP3GPYJP",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B072YVWBXH/RVQ6GMB0G36GT",
+      "themeIds": [
+        "uncomfortable-vibration-and-noise"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/RFA7G0E2XXAMA",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R14Q3MKEBYJG9S",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R3U16QG7YPW7IS",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R3L8F1HF8I2UYG",
+      "themeIds": [
+        "uncomfortable-vibration-and-noise",
+        "gum-irritation-and-bristle-harshness"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R28D4OK6S8ZKGZ",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R8DV15FOE5X0E",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R3G7DP48EQEV5J",
+      "themeIds": [
+        "uncomfortable-vibration-and-noise"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R1QUIPVJYZSVGX",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R3Q2LFEYKHUJCV",
+      "themeIds": [
+        "uncomfortable-vibration-and-noise",
+        "gum-irritation-and-bristle-harshness"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R1XCU67L6Q9HYT",
+      "themeIds": [
+        "battery-charging-failure",
+        "mold-and-gunk-buildup"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/RVSHH8GO15WIX",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R3C6I7L25O49Z5",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R3JHMCXMOFJH87",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R6X8M7YWGAUSQ",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/RC2LI7LISYWBE",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R2N8FWRSDQWVBC",
+      "themeIds": [
+        "fluid-leakage-down-handle"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R2BJAR1BGB2GTW",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/R3VCU74BWK4TI7",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0B5HRWH1S/RRUOIEWLFV3SA",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0B5HRWH1S/RZ93KHUID846L",
+      "themeIds": [
+        "mold-and-gunk-buildup"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/RN85N038VLALW",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R15I21WHSI0CM0",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R37B17X01LX0SU",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R3M4RRT1XBDU5Q",
+      "themeIds": [
+        "mold-and-gunk-buildup"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R2VYVXM7I3R2C1",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1FV7GXFOTE7HI",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/RNSN2EMXHMQ5F",
+      "themeIds": [
+        "brush-head-detachment"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1CVNBLSCR0HK3",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R3RPHC5L0CN4Y8",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1QZGQJPPF2VMG",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/RW26IRRSJ6MS",
+      "themeIds": [
+        "mold-and-gunk-buildup"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1S24BP77FGSGE",
+      "themeIds": [
+        "mold-and-gunk-buildup",
+        "gum-irritation-and-bristle-harshness"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1MWOIWV5WB9J0",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R25FC6MJZNUUBV",
+      "themeIds": [
+        "mold-and-gunk-buildup"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/RMW7PVHEQQZB3",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1EFGGDFCR8Y4Q",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R31KMPS1HPL73O",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1KQK3GVDX4YYJ",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R10R5VI0AWBWAK",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0DLLGG2Z8/R1E0ENTJIDX0SR",
+      "themeIds": [
+        "mold-and-gunk-buildup",
+        "fluid-leakage-down-handle"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "runId": "01MA36ZFE5VZHPCKMQFYGY4EZY",
+      "provider": "serpapi",
+      "endpoint": "/amazon/search",
+      "label": "SerpApi",
+      "priceType": "PER_CALL",
+      "priceAmount": 0.015,
+      "flatFee": null,
+      "estimatedCostUsd": 0.015,
+      "actualCostUsd": 0.015,
+      "resultCount": 1,
+      "startedAt": "2026-12-17T23:56:40.080Z",
+      "finishedAt": "2026-12-17T23:56:42.630Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "queryParams": {
+          "k": "electric toothbrush",
+          "amazon_domain": "amazon.com"
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA36ZPFHGS36A00C0JSB5X19",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:56:47.760Z",
+      "finishedAt": "2026-12-17T23:56:57.779Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B072YVWBXH",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA3703RBHEHP566SXHGQ70ET",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:57:01.340Z",
+      "finishedAt": "2026-12-17T23:57:11.355Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0B5HRWH1S",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA370H11EJ7X6H006V9X3C8R",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:57:14.852Z",
+      "finishedAt": "2026-12-17T23:57:22.715Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0DLLGG2Z8",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "simplerLayout": false,
+  "sid": "demo-electric-toothbrush-lean",
+  "recordedAt": "2026-12-17T23:57:13.794Z"
+}

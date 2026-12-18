@@ -1,0 +1,12 @@
+{
+  "firstScreenMs": 5389,
+  "notice": "No close saved comparison for this question.\n\nMonid spend guard refused a $0.069000 estimate with $0.701919 spent or reserved\n\nSaved categories\n\noffice chair\nkids tablet\nportable blender\nelectric toothbrush\nrobot vacuums\nwireless earbuds\nair fryer",
+  "requests": [
+    {
+      "path": "/api/chat",
+      "method": "POST"
+    }
+  ],
+  "additionalSpend": 0,
+  "walletAfterUsd": 0.298081
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "question": "https://www.amazon.com/dp/B0C33CHG99",
+    "firstScreenMs": 900,
+    "totalMs": 1221,
+    "screen": "OpenUI · Verdict\nBuy\nBuy the Cosori TurboBlaze Air Fryer\n\nThis option has the lowest weighted penalty across the reported failures.\n\nPrice\n$89.98\nListing says\n4.8 (22,100)\nIts most common problem\nStops working · 1 in 100\nOpen on AmazonSee why\n\nReviews read Dec 17 · Re-ranked in 0.7 ms, with no AI call",
+    "notice": [
+      "Showing saved results from Dec 17"
+    ],
+    "calls": [
+      {
+        "calls": 0,
+        "http429": 0,
+        "http503": 0,
+        "model": "saved"
+      }
+    ],
+    "spent": 0,
+    "rankings": [
+      "B0C33CHG99"
+    ],
+    "products": [],
+    "screenshot": "saved-link.png"
+  },
+  {
+    "question": "something for my kitchen",
+    "firstScreenMs": 443,
+    "totalMs": 582,
+    "screen": "No close saved comparison for this question.",
+    "notice": [
+      "No close saved comparison for this question."
+    ],
+    "calls": [
+      {
+        "calls": 0,
+        "http429": 0,
+        "http503": 0,
+        "model": "saved"
+      }
+    ],
+    "spent": 0,
+    "rankings": [],
+    "products": [],
+    "screenshot": "vague.png"
+  },
+  {
+    "question": "Which air fryer should I buy?",
+    "firstScreenMs": 487,
+    "totalMs": 706,
+    "screen": "OpenUI · Verdict\nBuy\nBuy the Cosori TurboBlaze Air Fryer\n\nThis option has the lowest weighted penalty across the reported failures.\n\nPrice\n$89.98\nListing says\n4.8 (22,100)\nIts most common problem\nStops working · 1 in 100\nOpen on AmazonSee why\n\nReviews read Dec 17 · Re-ranked in 0.5 ms, with no AI call",
+    "notice": [
+      "Showing saved results from Dec 17"
+    ],
+    "calls": [
+      {
+        "calls": 0,
+        "http429": 0,
+        "http503": 0,
+        "model": "saved"
+      }
+    ],
+    "spent": 0,
+    "rankings": [
+      "B0C33CHG99",
+      "B0CSZ7WBYW",
+      "B0FZF445YL"
+    ],
+    "products": [],
+    "screenshot": "no-budget.png"
+  }
+]

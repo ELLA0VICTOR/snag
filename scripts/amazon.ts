@@ -39,7 +39,16 @@ export function candidates(output: unknown, category: string, budgetUsd?: number
       url: `https://www.amazon.com/dp/${asin}`, imageUrl: string(result.thumbnail) || undefined,
     });
   }
-  return [...products.values()].sort((a,b) => Number((b.ratingsTotal ?? 0) >= 1000) - Number((a.ratingsTotal ?? 0) >= 1000)).slice(0,3);
+  const sorted = [...products.values()].sort((a,b) => Number((b.ratingsTotal ?? 0) >= 1000) - Number((a.ratingsTotal ?? 0) >= 1000));
+  const unique = new Set<string>();
+  return sorted.filter(product => {
+    const listing = product.title.toLowerCase().split(/[,|–]/,1)[0].trim();
+    const model = listing.match(/^ninja blast(?: max)?\b/)?.[0];
+    const identity = model ?? `${listing}:${product.ratingsTotal}`;
+    if (unique.has(identity)) return false;
+    unique.add(identity);
+    return true;
+  }).slice(0,3);
 }
 
 export function criticalReviews(output: unknown, asin: string, runId: string | null) {

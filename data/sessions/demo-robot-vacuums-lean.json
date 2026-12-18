@@ -1,0 +1,1416 @@
+{
+  "query": "robot vacuum under $300",
+  "category": "robot vacuums",
+  "budgetUsd": 300,
+  "products": [
+    {
+      "asin": "B0GDXV2KJ4",
+      "title": "ROPVACNIC Robot Vacuum and Mop Combo 5200Pa Suction Robotic Cleaner",
+      "priceUsd": 137.96,
+      "stars": 4.3,
+      "ratingsTotal": 2900,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.09,
+        "2": 0.04,
+        "3": 0.05,
+        "4": 0.12,
+        "5": 0.7
+      },
+      "url": "https://www.amazon.com/dp/B0GDXV2KJ4",
+      "imageUrl": "https://m.media-amazon.com/images/I/61by1q-GmjL._AC_UY218_.jpg"
+    },
+    {
+      "asin": "B0DV53XDDJ",
+      "title": "Tikom Robot Vacuum and Mop Combo, 5000Pa Robotic Vacuum Cleaner, 150 Min Max, App & Remote Control, Ideal for Hard Floor, Carpet, Pet Hair, Self-Charge(G8000 Max)",
+      "priceUsd": 129.99,
+      "stars": 4.4,
+      "ratingsTotal": 5100,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.07,
+        "2": 0.03,
+        "3": 0.07,
+        "4": 0.1,
+        "5": 0.73
+      },
+      "url": "https://www.amazon.com/dp/B0DV53XDDJ",
+      "imageUrl": "https://m.media-amazon.com/images/I/71lOhFFaWuL._AC_UY218_.jpg"
+    },
+    {
+      "asin": "B08R9LK9K3",
+      "title": "Lefant Robot Vacuum Cleaner, Strong Suction, 120 Mins Runtime, Slim, Low Noise, Automatic Self-Charging, Wi-Fi/App/Alexa Control, Ideal for Pet Hair Hard Floor and Daily Cleaning, M210",
+      "priceUsd": 109.99,
+      "stars": 4.1,
+      "ratingsTotal": 16400,
+      "role": "alternative",
+      "ratingHistogram": {
+        "1": 0.1,
+        "2": 0.04,
+        "3": 0.09,
+        "4": 0.16,
+        "5": 0.61
+      },
+      "url": "https://www.amazon.com/dp/B08R9LK9K3",
+      "imageUrl": "https://m.media-amazon.com/images/I/61SeSmghSVL._AC_UY218_.jpg"
+    }
+  ],
+  "reviews": {
+    "B0GDXV2KJ4/R2J0AU88MYXBLD": {
+      "id": "B0GDXV2KJ4/R2J0AU88MYXBLD",
+      "asin": "B0GDXV2KJ4",
+      "title": "They work good for a moth and then this happens everytime",
+      "text": "These machines never last long. They work good for a moth and then this happens everytime it just goes out.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2J0AU88MYXBLD",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R1SGD40HK2W5Y3": {
+      "id": "B0GDXV2KJ4/R1SGD40HK2W5Y3",
+      "asin": "B0GDXV2KJ4",
+      "title": "I really like this vaccuum but it won’t turn on",
+      "text": "I really love this vacuum! It does a great job picking up all of my Labrador’s hair, and overall, I’ve had no complaints. However, I left it off the charger for a couple of days and recently put it back on, but now it won’t turn on at all. I’m really disappointed that it stopped working, especially after being placed back on the charger. Aside from this issue, I’ve been very happy with the vacuum.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1SGD40HK2W5Y3",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/RIEEN96G46ADW": {
+      "id": "B0GDXV2KJ4/RIEEN96G46ADW",
+      "asin": "B0GDXV2KJ4",
+      "title": "It does an ok job on the floor but does absolutely nothing on carpet",
+      "text": "It does an ok job on the floor but it does absolutely nothing on carpet. I watched it ride over the same 3 pieces of hair repeatedly and had to vacuum normally on the carpet. Haven’t tried the mop yet and there’s no reason considering it already doesn’t vacuum properly.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 12, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RIEEN96G46ADW",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R2NY3X07TMOM4B": {
+      "id": "B0GDXV2KJ4/R2NY3X07TMOM4B",
+      "asin": "B0GDXV2KJ4",
+      "title": "Ok",
+      "text": "Ok",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2NY3X07TMOM4B",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R8XDIROSLHSY7": {
+      "id": "B0GDXV2KJ4/R8XDIROSLHSY7",
+      "asin": "B0GDXV2KJ4",
+      "title": "Don't Bother",
+      "text": "This product would be great if it actually lasted. It was working well and then one day about a month and a half after I bought it, it just completely shut down and wouldn't even turn on anymore. I went through the troubleshoot steps but that didn't work at all. I even tried contacting Amazon and the seller about using the warranty, but I never got the call back. Overall, I'm disappointed in this product and would recommend anyone who is reading this to just go with a more reputable brand.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R8XDIROSLHSY7",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R3LKNC6RL008FS": {
+      "id": "B0GDXV2KJ4/R3LKNC6RL008FS",
+      "asin": "B0GDXV2KJ4",
+      "title": "It just bounces off thinks and has no real direction",
+      "text": "Not a very smart unit. It just bounces off thinks and has no real direction. When I use it I normally have to follow it around and use the remote to control it. I guess you get what you pay for.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 10, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3LKNC6RL008FS",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R1C5ON2G1WI8RJ": {
+      "id": "B0GDXV2KJ4/R1C5ON2G1WI8RJ",
+      "asin": "B0GDXV2KJ4",
+      "title": "Don't bother, it couldn't get away from my sliding glass door",
+      "text": "Don't bother, it couldn't get away from my sliding glass door!! Or any furniture!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1C5ON2G1WI8RJ",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/RKR4S5RXKE556": {
+      "id": "B0GDXV2KJ4/RKR4S5RXKE556",
+      "asin": "B0GDXV2KJ4",
+      "title": "Does Not work properly after 2 months",
+      "text": "Worked well for the first couple of months but now all it will do is go backwards in a tight circle and will no longer function properly.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RKR4S5RXKE556",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/RNFPWOXNNJV2U": {
+      "id": "B0GDXV2KJ4/RNFPWOXNNJV2U",
+      "asin": "B0GDXV2KJ4",
+      "title": "Does not pick up a lot",
+      "text": "Not my favorite but have only had it for a little bit. Does not pick up a lot. I do have a Husky so I understand it’s a lot. I’ll update review after I’ve had it a bit longer.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RNFPWOXNNJV2U",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R3G9L0ZJ0QF8SO": {
+      "id": "B0GDXV2KJ4/R3G9L0ZJ0QF8SO",
+      "asin": "B0GDXV2KJ4",
+      "title": "Bad",
+      "text": "Awful. Hit everything and then broke after causing a ton of damage to my home",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3G9L0ZJ0QF8SO",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R1Q4C3D1C74R7I": {
+      "id": "B0GDXV2KJ4/R1Q4C3D1C74R7I",
+      "asin": "B0GDXV2KJ4",
+      "title": "App forces you to watch adds",
+      "text": "When you buy a device to be controlled by an app, the use of the is to included in your purchase. This maker has ADVERTISEMENTS in full page right after you open the app. And worse , you must wait the count down to finally control your device. And, I couldn’t find any place to turn this off. Ridiculous.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1Q4C3D1C74R7I",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R2EGRH2QE480GV": {
+      "id": "B0GDXV2KJ4/R2EGRH2QE480GV",
+      "asin": "B0GDXV2KJ4",
+      "title": "Download our app to see why this thing sucks",
+      "text": "Need an app to control it which has I think 3 stars on the App Store. The vacuum can’t find its way back to charge without going to the completely opposite side of the house. Loses charge easily and takes at least 2.5 hours to get a full charge. Only comes with one mop pad for mop mode. Waste of money.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2EGRH2QE480GV",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R33ARST0IWUODD": {
+      "id": "B0GDXV2KJ4/R33ARST0IWUODD",
+      "asin": "B0GDXV2KJ4",
+      "title": "The product doesn't work",
+      "text": "The product is junk.... It runs into things and gets stuck all the time. Also, it doesn't pick up the dust well",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R33ARST0IWUODD",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R29Z48RLNB35LY": {
+      "id": "B0GDXV2KJ4/R29Z48RLNB35LY",
+      "asin": "B0GDXV2KJ4",
+      "title": "Was great for 2.5 months but…",
+      "text": "Was great for 2.5 months. Now we are getting an S1 side wheel error and it cannot move. My husband took it apart (according to the website instructions) and nothing was tangled. Put back together & it’s worse. Before this issue it was amazing.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R29Z48RLNB35LY",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R39D5XUG5ZRUSE": {
+      "id": "B0GDXV2KJ4/R39D5XUG5ZRUSE",
+      "asin": "B0GDXV2KJ4",
+      "title": "Malfunctions",
+      "text": "Suddenly turned off and stopped working, won’t charge",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R39D5XUG5ZRUSE",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R3V3255WQFA0ZX": {
+      "id": "B0GDXV2KJ4/R3V3255WQFA0ZX",
+      "asin": "B0GDXV2KJ4",
+      "title": "Paró de trabajar…",
+      "text": "Funcionaba bien y de repente ya no puedo ponerla a trabajar, solo tiene la luz verde de que ya está la batería totalmente cargada pero no funciona",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3V3255WQFA0ZX",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R2BFUU0NJ85HF6": {
+      "id": "B0GDXV2KJ4/R2BFUU0NJ85HF6",
+      "asin": "B0GDXV2KJ4",
+      "title": "Cheaply made",
+      "text": "Don’t Buy.Awful",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2BFUU0NJ85HF6",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R3I2VBLCNSD738": {
+      "id": "B0GDXV2KJ4/R3I2VBLCNSD738",
+      "asin": "B0GDXV2KJ4",
+      "title": "Oh man! I wanted this to work!",
+      "text": "I got this in early July. For the first two weeks, it worked awesome! I kept a close eye on it because it was my first robot vacuum with the mop feature. After that, it has been one issue after another. It started randomly spinning instead of following the pattern, just stopping and needing the start button again, the mop will not stay in place, the charge hardly lasts, won’t dock to charge, and so on. It has gotten to the point where I don’t run it unless I am able to babysit it. I have used the customer service to problem-solve many times. I don’t want to just throw it away after 5 months, but it is about 4.5 months too long to keep it.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3I2VBLCNSD738",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R2VPMWSW37ZAQG": {
+      "id": "B0GDXV2KJ4/R2VPMWSW37ZAQG",
+      "asin": "B0GDXV2KJ4",
+      "title": "Ok for the price but nothing outstanding.",
+      "text": "I’ve had a few robot vacuums over many years. This one doesn’t really stand out in any way. It gets hung up on any cord it finds. If you aren’t quite careful about how you attach the ‘mop’ then it comes off or folds over on itself. And, if you have wood floors, you have to remove the mop when the vacuum is done or else the wet cloth may damage your floor. It does seem to do a good job not going over edges like stairs. The company is pretty adamant about not adding a cleaning solution to the water reservoir, but it would be nice to have some cleaning capacity beyond just a damp cloth. Also the dust collection container is kind of small, and it needs to be emptied at least once in the middle of doing my downstairs (my two story house is about 1500 sq ft)",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2VPMWSW37ZAQG",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0GDXV2KJ4/R2EDD29NSUEG2J": {
+      "id": "B0GDXV2KJ4/R2EDD29NSUEG2J",
+      "asin": "B0GDXV2KJ4",
+      "title": "Disappointing",
+      "text": "Update…called to see if there was some kind of resolution, whether it be a refund or a replacement. Spoke with an Amazon customer service representative and was told I was being given the seller’s phone number. The guy gave me another Amazon number!! Seriously?? Bought this a couple of months ago and it worked well at first but now only runs for 20 minutes fully charged. Also keeps removing itself from my devices due to device reset??",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2EDD29NSUEG2J",
+      "variant": "",
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT"
+    },
+    "B0DV53XDDJ/R3LSEAFP1Q6D9D": {
+      "id": "B0DV53XDDJ/R3LSEAFP1Q6D9D",
+      "asin": "B0DV53XDDJ",
+      "title": "DONT WASTE YOUR MONEY",
+      "text": "This piece of crap lasted less than a year and they offered 30% back to my card (original offer was 20%) or 50% off a new one from them. Dont bother buying this unless you only want 11.5 months of use out of it. Id offer zero stars if I could.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 14, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3LSEAFP1Q6D9D",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R23ON00W0MFIWV": {
+      "id": "B0DV53XDDJ/R23ON00W0MFIWV",
+      "asin": "B0DV53XDDJ",
+      "title": "Battery died after only a few weeks",
+      "text": "Battery died after only a few weeks. Only runs for a minute or two before dying. Even after letting it charge for long periods of time.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 13, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R23ON00W0MFIWV",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R3AFNBVQRQJLEE": {
+      "id": "B0DV53XDDJ/R3AFNBVQRQJLEE",
+      "asin": "B0DV53XDDJ",
+      "title": "Fails to dock at the charger on it's own.",
+      "text": "This vacuum cannot find its base station. I'm unsure if it properly maps either and if it does and gets stuck, I've noticed it will wipe its previous map and start mapping it again. It's not worth the money. If you plan to use it for a small room you should be fine, but using it to handle a living room and kitchen or more it will not find its dock. I manually moved the unit like 2 feet from the charger and it still wondered around for 3 minutes before it found it.",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 9, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3AFNBVQRQJLEE",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R1J72RRNAUIYU5": {
+      "id": "B0DV53XDDJ/R1J72RRNAUIYU5",
+      "asin": "B0DV53XDDJ",
+      "title": "Disappointing",
+      "text": "I hoped this would be the one. I bought a nearly identical version 2 years ago. It followed a logical pattern and did good on coverage. However, over time, it would not dispense water well. This one dispensers water well, but does a terrible job of following a logical pattern parallel to walls, often ending up going diagonally across the floor, missing areas. It also does not remember that it already covered an area and goes right back to it. Just when it looks like the robot is on a good pattern, it breaks the pattern and cuts across the area it was going good on and goes to an area it already covered. Finally, it gets stuck on air conditioning registers that the prior model never got stuck on. I have to go behind it and clean areas it missed. Not good.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 8, 2026",
+      "verified": true,
+      "helpfulVotes": 2,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1J72RRNAUIYU5",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R6TA6PX18DZBY": {
+      "id": "B0DV53XDDJ/R6TA6PX18DZBY",
+      "asin": "B0DV53XDDJ",
+      "title": "The dumbest smart vacuum ever",
+      "text": "We have had this vacuum for 4 months and it still gets stuck in the same spot, under the same recliner, multiple times…..every.single.day We cannot set it to run automatically because we have to be home to get it out from under the recliner over and over again. It forgets where home is, goes over some spots repeatedly and totally misses others. The dumbest smart vacuum I’ve ever seen.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 4,
+      "url": "https://www.amazon.com/gp/customer-reviews/R6TA6PX18DZBY",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/ROI4LK90EXERJ": {
+      "id": "B0DV53XDDJ/ROI4LK90EXERJ",
+      "asin": "B0DV53XDDJ",
+      "title": "Dead after 90 days, won’t charge",
+      "text": "Lasted 3 months and now won’t charge. Makes the beep that it’s charging then shuts off and won’t charge anymore. Waste of money.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/ROI4LK90EXERJ",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R2D9YA5HJJB1EU": {
+      "id": "B0DV53XDDJ/R2D9YA5HJJB1EU",
+      "asin": "B0DV53XDDJ",
+      "title": "What a complete waste of money",
+      "text": "What a complete waste of money!! After a month, this product stops working after 2-3 minutes. Incredibly disappointed.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 26, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2D9YA5HJJB1EU",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R26YQJH2Z15NB5": {
+      "id": "B0DV53XDDJ/R26YQJH2Z15NB5",
+      "asin": "B0DV53XDDJ",
+      "title": "The bin is complete trash",
+      "text": "This is my 2nd one in 2 months. The bin is complete trash. The blue push down on the bin has broken not even a month in each time. Don't waste your money. Its decent but not usable if the bin can't even be used.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 25, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R26YQJH2Z15NB5",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R394D300C5JTS0": {
+      "id": "B0DV53XDDJ/R394D300C5JTS0",
+      "asin": "B0DV53XDDJ",
+      "title": "Not worth it",
+      "text": "The product lasted less than a year. I already changed the battery, and it still did not work",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 24, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R394D300C5JTS0",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R8NJUEDZDKCXN": {
+      "id": "B0DV53XDDJ/R8NJUEDZDKCXN",
+      "asin": "B0DV53XDDJ",
+      "title": "It gets stuck all the time and doesn’t seem to suck as good",
+      "text": "This product is not as good as expected. It gets stuck all the time and doesn’t seem to suck as good as our past Robo vacuumed did.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 22, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R8NJUEDZDKCXN",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R2HWCZOJZLI0NQ": {
+      "id": "B0DV53XDDJ/R2HWCZOJZLI0NQ",
+      "asin": "B0DV53XDDJ",
+      "title": "Worked okay for a few months, then went downhill",
+      "text": "I went with this Tikom because it appeared a great deal than most of the others, and I guess you get what you pay for. It did fine for the first few months, but around month 5 it started acting up. It quits in the middle of cleaning on a full charge for no reason. It also stopped picking stuff up and just drives right over dirt you can plainly see. I figured the bin was full, but when I emptied it there was hardly anything in there. Even with an empty bin it still stops halfway and still leaves debris behind. If you only need it for a little while it might be worth the price, but don’t expect it to last.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2HWCZOJZLI0NQ",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R1LW0BTE6FPORK": {
+      "id": "B0DV53XDDJ/R1LW0BTE6FPORK",
+      "asin": "B0DV53XDDJ",
+      "title": "Not good",
+      "text": "I feel like it just moves the dirt around and doesn’t actually pick it up. I keep finding all of these dust and dirt piles after it goes through the house. Not worth it and I want a refund",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 20, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1LW0BTE6FPORK",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R36S10Y0W6090K": {
+      "id": "B0DV53XDDJ/R36S10Y0W6090K",
+      "asin": "B0DV53XDDJ",
+      "title": "Unreliable",
+      "text": "well, the vacuum works well until it doesn't. I don't know what kind of luck I've had that I first purchased the vacuum in February 2026 and by May 2026, I had to contact customer service about how the vacuum stopped working and started having a sensor issue where it would automatically try to climb on a flat surface and run into the wall. They ended up having to send me a new one now we are in November 2026 and I am once again experiencing an issue. The vacuum has decided to stop having suction. Another issue I don't quite understand it having since I keep up with its maintenance and cleaning. In less than a year , I've basically gone through two vacuums. The customer service is responsive, however the answering time on their emails is at odd times. At this point, I have not contacted customer service because I really don't feel like going through going on a 3rd vacuum. I really wish I would have returned it and gotten my money back.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 19, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R36S10Y0W6090K",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/RX8F0V6Y1JZK3": {
+      "id": "B0DV53XDDJ/RX8F0V6Y1JZK3",
+      "asin": "B0DV53XDDJ",
+      "title": "Good but Stupid",
+      "text": "I had previously had a different model that stopped charging and automatically emptying. I replaced it with this one since the effort was the same. Yes, this vacuum does a good job cleaning and mopping but the software is very poor. When compared to the previous model, this one is very stupid. It does not allow for room labeling or the ability to send to a specific region. This is frustrating but not the end of the world. While it maps my house it does not seem to matter as it gets stuck in the same couple locations every time it goes out. So, I have to be home, or it will not complete a cleaning and die. The most frustrating is when it completes a cleaning it takes forever to go back to the base. It can stop right in doorway to the room where the base is and it will turn around and go all around the house again. This can take another 30 minutes for it to \"find\" the base or it may get stuck again. Some days I think about taking a hammer to it and I do not plan to buy another if they cannot update or align the software across these vacuums.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 17, 2026",
+      "verified": true,
+      "helpfulVotes": 11,
+      "url": "https://www.amazon.com/gp/customer-reviews/RX8F0V6Y1JZK3",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R3BRJS5ZD9TSH1": {
+      "id": "B0DV53XDDJ/R3BRJS5ZD9TSH1",
+      "asin": "B0DV53XDDJ",
+      "title": "Stopped working after 3 months.",
+      "text": "This product worked for 3 months. Now does not run without beeping after 1 minute of running. We have tried all of the troubleshooting and nothing works. Waste of money! We do not have animals or heavy cleaning needs, just wanted something for the daily dust.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 15, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3BRJS5ZD9TSH1",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R2MDN5UPXSH7MI": {
+      "id": "B0DV53XDDJ/R2MDN5UPXSH7MI",
+      "asin": "B0DV53XDDJ",
+      "title": "Short lifespan",
+      "text": "This stopped working after 7 months of ordering it. Even after charging it for 2 days straight it dies after 5 mins. Would not recommend. When it did work, it did not pick up most of the small dust / crumbs from the ground",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 14, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2MDN5UPXSH7MI",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R2POH2D6GJTP9Z": {
+      "id": "B0DV53XDDJ/R2POH2D6GJTP9Z",
+      "asin": "B0DV53XDDJ",
+      "title": "It honestly never worked but just quit",
+      "text": "It honestly never worked. I tried to fuss with it over time when I had time, but it worked once, and then just quit. Doesn't take a charge, doesn't respond. Nothing. And I missed the return windows, so I'm stuck with it unfortunately. I would recommend buying something else.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 9, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2POH2D6GJTP9Z",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R2QWLJO1KJBX5G": {
+      "id": "B0DV53XDDJ/R2QWLJO1KJBX5G",
+      "asin": "B0DV53XDDJ",
+      "title": "Both stopped working after about a month",
+      "text": "Bought this two times. Both stopped working after about a month unfortunately. I liked it when it did work, but didn’t last on either vacuum.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 8, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2QWLJO1KJBX5G",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R16AI3NWIU4IYF": {
+      "id": "B0DV53XDDJ/R16AI3NWIU4IYF",
+      "asin": "B0DV53XDDJ",
+      "title": "It vacuums pretty well but it will not map the home",
+      "text": "It vacuums pretty well but it will not map the home so I can’t schedule cleaning.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 7, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R16AI3NWIU4IYF",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B0DV53XDDJ/R2N7VI0XT28S7P": {
+      "id": "B0DV53XDDJ/R2N7VI0XT28S7P",
+      "asin": "B0DV53XDDJ",
+      "title": "Poor product",
+      "text": "Stopped working. Wouldn’t complete a room even after hours of running.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 6, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2N7VI0XT28S7P",
+      "variant": "Color: Black",
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF"
+    },
+    "B08R9LK9K3/R1IUCZFKGV3EW6": {
+      "id": "B08R9LK9K3/R1IUCZFKGV3EW6",
+      "asin": "B08R9LK9K3",
+      "title": "Needs Maintenance",
+      "text": "Worked great for four times. I’ve used it now. It quit working.!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 11, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1IUCZFKGV3EW6",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R2SACKYV6VHFMC": {
+      "id": "B08R9LK9K3/R2SACKYV6VHFMC",
+      "asin": "B08R9LK9K3",
+      "title": "Didn't Work",
+      "text": "It didn't even WORK, and customer service was practically inaccessible. I couldn't get to it from my phone, then once I did it would keep disconnecting. I tried every trick and tip they suggested through their FAQ's and just have a hunk of plastic in my house. Absolutely not worth your money, don't waste it here.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 7, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2SACKYV6VHFMC",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R2XAMUCZYLJDCW": {
+      "id": "B08R9LK9K3/R2XAMUCZYLJDCW",
+      "asin": "B08R9LK9K3",
+      "title": "it will not return to the home base and recharge but it does perform well",
+      "text": "I've only had it for 5 weeks and came on to return it but the return window has closed. It seems to vacuum well and does it quickly but my problem is it will not return to the home base and recharge. Every time I go to use it the battery is dead because it is not seeding itself onto the charging ports. So every time I want to use it I have to remember to go see it on the charging ports so it can charge to do its job. Otherwise it does perform well but I've only had it for 5 weeks.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2XAMUCZYLJDCW",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/RYYHOOWSF3I2L": {
+      "id": "B08R9LK9K3/RYYHOOWSF3I2L",
+      "asin": "B08R9LK9K3",
+      "title": "Thing sucks",
+      "text": "App not user friendly. No mapping ability and no “no go zone”. Does not find its docking station easily. Collects dust easily but canister is small. Not the most compatible with wifi. Overall thing sucks. Buy a better one.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 5, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RYYHOOWSF3I2L",
+      "variant": "Color: White-02",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/RU1YV6XK7LEK1": {
+      "id": "B08R9LK9K3/RU1YV6XK7LEK1",
+      "asin": "B08R9LK9K3",
+      "title": "This vacuum only connects to the app on 2.4 G",
+      "text": "This vacuum only connects to the app on 2.4G networks. This is not indicated on any of the information on the amazon page, only in the app once I tried to connect the vacuum. Due to this, I am not going to be able to control my device via the app at all, so I'll only be able to manually direct the vacuum. If there was a remote so I didn't have to rely on an app at all, this would not be an issue. I used the vacuum once and it seems to work well but it sucks - excuse the pun - that I cannot use the whole device with the app as intended.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RU1YV6XK7LEK1",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R35T0RY4KB9LJM": {
+      "id": "B08R9LK9K3/R35T0RY4KB9LJM",
+      "asin": "B08R9LK9K3",
+      "title": "Fills up too quickly and is way too loud...",
+      "text": "Fills up too quickly and is way too loud...",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 4, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R35T0RY4KB9LJM",
+      "variant": "Color: White-02",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/RBP14YJ8UEWFF": {
+      "id": "B08R9LK9K3/RBP14YJ8UEWFF",
+      "asin": "B08R9LK9K3",
+      "title": "Was it worth 80 bucks? Yes, is it worth more than 80 bucks definitely not",
+      "text": "Got this when I was 80 busks. Was it worth 80 bucks? Yes, is it worth more than 80 bucks?definitely not. Do not get if u want this to clean your house. Can barely clean my bedroom because it can’t run properly on my carpet. DO NOT GET THIS!!",
+      "rating": 2,
+      "date": "Reviewed in the United States on December 3, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RBP14YJ8UEWFF",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R15TLY2FEXK5JV": {
+      "id": "B08R9LK9K3/R15TLY2FEXK5JV",
+      "asin": "B08R9LK9K3",
+      "title": "This is the 3rd lefant I've had and by far the dumbest and worst one of all of them",
+      "text": "This thing gets stuck everywhere and has no cleaning mapping whatsoever. It cleans the same area over and over. Doesn't have the \"no go zone\" option which really sucks. This is the 3rd lefant I've had and by far the dumbest and worst one of all of them.",
+      "rating": 3,
+      "date": "Reviewed in the United States on December 2, 2026",
+      "verified": true,
+      "helpfulVotes": 1,
+      "url": "https://www.amazon.com/gp/customer-reviews/R15TLY2FEXK5JV",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R36RN2X2NXAWK5": {
+      "id": "B08R9LK9K3/R36RN2X2NXAWK5",
+      "asin": "B08R9LK9K3",
+      "title": "It’s not that smart. Spend a little money, get the better one. You’ll be happier, guaranteed.",
+      "text": "It didn’t hold a pant pattern. It went from one place to another, and it got stuck on the rug and kept running into the bar stools. It was really not that smart. You’re better off to spend a few more bucks and get the better one.",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R36RN2X2NXAWK5",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/RZIVYFIFDMQ0S": {
+      "id": "B08R9LK9K3/RZIVYFIFDMQ0S",
+      "asin": "B08R9LK9K3",
+      "title": "Do Not Purchase!!!",
+      "text": "Absolutely do not like this vacuum at all. The spinners come out, it doesn’t suck good and it keep randomly stopping. Very generic. Do not purchase this vacuum!!!",
+      "rating": 1,
+      "date": "Reviewed in the United States on December 1, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RZIVYFIFDMQ0S",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R22ZNOG27B2TC0": {
+      "id": "B08R9LK9K3/R22ZNOG27B2TC0",
+      "asin": "B08R9LK9K3",
+      "title": "Worked for 1 year but then just stopped charging all together",
+      "text": "Worked for 1 year but then just stopped charging all together for some reason",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R22ZNOG27B2TC0",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R3L2T9WI98Q425": {
+      "id": "B08R9LK9K3/R3L2T9WI98Q425",
+      "asin": "B08R9LK9K3",
+      "title": "Wouldn’t buy",
+      "text": "When I first got it everything worked great but after a few months now starting to have problems. So it’s having issues with charging or if it is on the charger for some reason it’s still not getting a full battery. It comes off the charger at random time sometimes it’ll just start when it’s not supposed to then it will be cleaning and randomly stop in the middle of the floor and not picking up properly like it used to anymore either.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3L2T9WI98Q425",
+      "variant": "Color: White-02",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R1ODWZHPVZN5XN": {
+      "id": "B08R9LK9K3/R1ODWZHPVZN5XN",
+      "asin": "B08R9LK9K3",
+      "title": "Product arrived defective",
+      "text": "Product arrived defective. Charging base doesn't close tightly at the top corner. See pictures for reference. Returned!!",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 30, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1ODWZHPVZN5XN",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R30IUBM6695WD3": {
+      "id": "B08R9LK9K3/R30IUBM6695WD3",
+      "asin": "B08R9LK9K3",
+      "title": "A DUD",
+      "text": "It doesn’t work. When first received it picked up a little dust and I just thought my floors were clean but now, after a Thanksgiving week with lots of company, realized it just didn’t work…too bad past return time.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R30IUBM6695WD3",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R229I34G4IDYXS": {
+      "id": "B08R9LK9K3/R229I34G4IDYXS",
+      "asin": "B08R9LK9K3",
+      "title": "Disappointing",
+      "text": "When this cleaner worked, it was good. Too often it didn't work. This cleaner requires a strong WIFI, which apparently I do not have. There is no remote, so details need to be done with the phone. It didn't get under much of my furniture. The manual must be read very carefully. The filters need to be replaced (not washed) and the machine needs to be unplugged before any type of maintenance is performed.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 29, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R229I34G4IDYXS",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R3NP55Z9QC2PDN": {
+      "id": "B08R9LK9K3/R3NP55Z9QC2PDN",
+      "asin": "B08R9LK9K3",
+      "title": "First impression",
+      "text": "Required totally unnecessary personal information to use the app and operate the device (-2 stars),. App otherwise seems good. First cleaning, it got stuck under a dresser, died and was disconnected and the find feature did not work (-1star). May return it, but will update later.",
+      "rating": 2,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R3NP55Z9QC2PDN",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R1SBPNPST82YZ2": {
+      "id": "B08R9LK9K3/R1SBPNPST82YZ2",
+      "asin": "B08R9LK9K3",
+      "title": "Not worth any money!",
+      "text": "The vacuum is very good in going in circles. It doesn’t clean as advertised. If it goes in a corner, it can’t get itself out.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 28, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1SBPNPST82YZ2",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R1L3TNS8KF1NE0": {
+      "id": "B08R9LK9K3/R1L3TNS8KF1NE0",
+      "asin": "B08R9LK9K3",
+      "title": "Doesn’t clean",
+      "text": "The device doesn’t have a rotating brush in the center, so it doesn’t really pick bits up like other cleaners we have had. Don’t buy if you expect it to really clean.",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 27, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R1L3TNS8KF1NE0",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/R2JV2VRDMC07A3": {
+      "id": "B08R9LK9K3/R2JV2VRDMC07A3",
+      "asin": "B08R9LK9K3",
+      "title": "No lo compren",
+      "text": "Mi aspiradora no es nada lo que dice la publicidad. Se choca con todo. Es muy ruidosa . No limpia Bien",
+      "rating": 1,
+      "date": "Reviewed in the United States on November 21, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/R2JV2VRDMC07A3",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    },
+    "B08R9LK9K3/RVMQO2RNS4X6N": {
+      "id": "B08R9LK9K3/RVMQO2RNS4X6N",
+      "asin": "B08R9LK9K3",
+      "title": "doesn't recognize wifi or blue tooth, no way to control it",
+      "text": "vacuuming part is good, I have all tile so cant speak to carpet. BUT, it only supports older internet speeds (nothing about 2.4g I think) so the app won't recognize it, I have no way to control it or program it or anything like that. All I can do is walk over and push the start button and it does whatever it wants and then it docks itself when it's done. I was really hoping for something more customizable and connected to an app.",
+      "rating": 3,
+      "date": "Reviewed in the United States on November 17, 2026",
+      "verified": true,
+      "helpfulVotes": 0,
+      "url": "https://www.amazon.com/gp/customer-reviews/RVMQO2RNS4X6N",
+      "variant": "Color: White-01",
+      "runId": "01MA36V049CK71E7XQHAH884J1"
+    }
+  },
+  "themes": [
+    {
+      "id": "battery-charging-failure",
+      "label": "Battery and Charging Failure",
+      "description": "The product fails to hold a charge, dock properly, or power on after a short period.",
+      "example": {
+        "reviewId": "B0GDXV2KJ4/R1SGD40HK2W5Y3",
+        "quote": "now it won’t turn on at all"
+      }
+    },
+    {
+      "id": "navigation-getting-stuck",
+      "label": "Navigation and Getting Stuck",
+      "description": "The robot vacuum wanders aimlessly, runs into objects, or constantly gets trapped in the same locations.",
+      "example": {
+        "reviewId": "B0GDXV2KJ4/R3LKNC6RL008FS",
+        "quote": "It just bounces off thinks and has no real direction"
+      }
+    },
+    {
+      "id": "poor-cleaning-performance",
+      "label": "Poor Cleaning Performance",
+      "description": "The device fails to pick up dirt, dust, or hair effectively, or struggles on carpeted surfaces.",
+      "example": {
+        "reviewId": "B0GDXV2KJ4/RIEEN96G46ADW",
+        "quote": "does absolutely nothing on carpet"
+      }
+    },
+    {
+      "id": "short-product-lifespan",
+      "label": "Short Product Lifespan",
+      "description": "The unit stops working entirely or breaks down completely after a few weeks or months of use.",
+      "example": {
+        "reviewId": "B0GDXV2KJ4/R8XDIROSLHSY7",
+        "quote": "it just completely shut down"
+      }
+    },
+    {
+      "id": "app-and-connectivity-issues",
+      "label": "App and Connectivity Issues",
+      "description": "Problems connecting to Wi-Fi, using the mobile app, mapping the home, or controlling the device.",
+      "example": {
+        "reviewId": "B08R9LK9K3/R2SACKYV6VHFMC",
+        "quote": "once I did it would keep disconnecting"
+      }
+    },
+    {
+      "id": "docking-return-failure",
+      "label": "Docking and Return Failure",
+      "description": "The vacuum cannot locate its base station or dock successfully to recharge.",
+      "example": {
+        "reviewId": "B0DV53XDDJ/R3AFNBVQRQJLEE",
+        "quote": "This vacuum cannot find its base station"
+      }
+    },
+    {
+      "id": "other",
+      "label": "Other Product Issues",
+      "description": "Observed product failures or design defects not covered by the primary themes.",
+      "example": {
+        "reviewId": "B0DV53XDDJ/R26YQJH2Z15NB5",
+        "quote": "The blue push down on the bin has broken"
+      }
+    }
+  ],
+  "labels": [
+    {
+      "reviewId": "B0GDXV2KJ4/R2J0AU88MYXBLD",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R1SGD40HK2W5Y3",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/RIEEN96G46ADW",
+      "themeIds": [
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R2NY3X07TMOM4B",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R8XDIROSLHSY7",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R3LKNC6RL008FS",
+      "themeIds": [
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R1C5ON2G1WI8RJ",
+      "themeIds": [
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/RKR4S5RXKE556",
+      "themeIds": [
+        "short-product-lifespan",
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/RNFPWOXNNJV2U",
+      "themeIds": [
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R3G9L0ZJ0QF8SO",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R1Q4C3D1C74R7I",
+      "themeIds": [
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R2EGRH2QE480GV",
+      "themeIds": [
+        "app-and-connectivity-issues",
+        "docking-return-failure",
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R33ARST0IWUODD",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R29Z48RLNB35LY",
+      "themeIds": [
+        "short-product-lifespan",
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R39D5XUG5ZRUSE",
+      "themeIds": [
+        "short-product-lifespan",
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R3V3255WQFA0ZX",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R2BFUU0NJ85HF6",
+      "themeIds": []
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R3I2VBLCNSD738",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "battery-charging-failure",
+        "docking-return-failure"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R2VPMWSW37ZAQG",
+      "themeIds": [
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B0GDXV2KJ4/R2EDD29NSUEG2J",
+      "themeIds": [
+        "battery-charging-failure",
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R3LSEAFP1Q6D9D",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R23ON00W0MFIWV",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R3AFNBVQRQJLEE",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "docking-return-failure"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R1J72RRNAUIYU5",
+      "themeIds": [
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R6TA6PX18DZBY",
+      "themeIds": [
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/ROI4LK90EXERJ",
+      "themeIds": [
+        "battery-charging-failure",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R2D9YA5HJJB1EU",
+      "themeIds": [
+        "battery-charging-failure",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R26YQJH2Z15NB5",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R394D300C5JTS0",
+      "themeIds": [
+        "battery-charging-failure",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R8NJUEDZDKCXN",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R2HWCZOJZLI0NQ",
+      "themeIds": [
+        "poor-cleaning-performance",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R1LW0BTE6FPORK",
+      "themeIds": [
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R36S10Y0W6090K",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "poor-cleaning-performance",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/RX8F0V6Y1JZK3",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "docking-return-failure",
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R3BRJS5ZD9TSH1",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R2MDN5UPXSH7MI",
+      "themeIds": [
+        "battery-charging-failure",
+        "poor-cleaning-performance",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R2POH2D6GJTP9Z",
+      "themeIds": [
+        "battery-charging-failure",
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R2QWLJO1KJBX5G",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R16AI3NWIU4IYF",
+      "themeIds": [
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B0DV53XDDJ/R2N7VI0XT28S7P",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R1IUCZFKGV3EW6",
+      "themeIds": [
+        "short-product-lifespan"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R2SACKYV6VHFMC",
+      "themeIds": [
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R2XAMUCZYLJDCW",
+      "themeIds": [
+        "docking-return-failure",
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/RYYHOOWSF3I2L",
+      "themeIds": [
+        "app-and-connectivity-issues",
+        "docking-return-failure"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/RU1YV6XK7LEK1",
+      "themeIds": [
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R35T0RY4KB9LJM",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/RBP14YJ8UEWFF",
+      "themeIds": [
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R15TLY2FEXK5JV",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R36RN2X2NXAWK5",
+      "themeIds": [
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/RZIVYFIFDMQ0S",
+      "themeIds": [
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R22ZNOG27B2TC0",
+      "themeIds": [
+        "battery-charging-failure"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R3L2T9WI98Q425",
+      "themeIds": [
+        "battery-charging-failure",
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R1ODWZHPVZN5XN",
+      "themeIds": [
+        "other"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R30IUBM6695WD3",
+      "themeIds": [
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R229I34G4IDYXS",
+      "themeIds": [
+        "app-and-connectivity-issues",
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R3NP55Z9QC2PDN",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "app-and-connectivity-issues"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R1SBPNPST82YZ2",
+      "themeIds": [
+        "poor-cleaning-performance",
+        "navigation-getting-stuck"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R1L3TNS8KF1NE0",
+      "themeIds": [
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/R2JV2VRDMC07A3",
+      "themeIds": [
+        "navigation-getting-stuck",
+        "poor-cleaning-performance"
+      ]
+    },
+    {
+      "reviewId": "B08R9LK9K3/RVMQO2RNS4X6N",
+      "themeIds": [
+        "app-and-connectivity-issues"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "runId": "01MA36SY1B7FBTNMVNTYEKFQP4",
+      "provider": "serpapi",
+      "endpoint": "/amazon/search",
+      "label": "SerpApi",
+      "priceType": "PER_CALL",
+      "priceAmount": 0.015,
+      "flatFee": null,
+      "estimatedCostUsd": 0.015,
+      "actualCostUsd": 0.015,
+      "resultCount": 1,
+      "startedAt": "2026-12-17T23:53:38.444Z",
+      "finishedAt": "2026-12-17T23:53:40.855Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "queryParams": {
+          "k": "robot vacuum under $300",
+          "amazon_domain": "amazon.com"
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA36T4ZZ5H31EEFB2EH6YHVT",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:53:45.693Z",
+      "finishedAt": "2026-12-17T23:53:55.691Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0GDXV2KJ4",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA36TJ3E64GSB9D7VF88XXAF",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:53:59.876Z",
+      "finishedAt": "2026-12-17T23:54:10.167Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0DV53XDDJ",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA36V049CK71E7XQHAH884J1",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-17T23:54:13.694Z",
+      "finishedAt": "2026-12-17T23:54:25.788Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B08R9LK9K3",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "recent",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "simplerLayout": false,
+  "sid": "demo-robot-vacuums-lean",
+  "recordedAt": "2026-12-17T23:54:11.913Z"
+}

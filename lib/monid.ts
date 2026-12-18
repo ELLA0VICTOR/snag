@@ -30,7 +30,16 @@ type Body = {
   finishedAt?: string;
 };
 type Response = { httpStatus: number; body: Body };
-type RunCache = { responses: Response[]; startedAt: string; finishedAt?: string; billingLookup?: Response };
+type RunCache = { responses: Response[]; startedAt: string; finishedAt?: string; billingLookup?: Response; downloaded?: unknown };
+
+function runDownload(output: unknown) {
+  const envelope = output as { download_link?: unknown; data?: { download_link?: unknown } } | undefined;
+  const link = envelope?.data?.download_link ?? envelope?.download_link;
+  if (typeof link !== "string") return;
+  const url = URL.parse(link);
+  if (!url || url.origin !== "https://sfs.monid.ai" || url.username || url.password) throw new Error("Monid returned an unrecognized output file host.");
+  return url;
+}
 export type Receipt = {
   runId: string | null; provider: string; endpoint: string; label: string;
   priceType: Price["type"]; priceAmount: number; flatFee: number | null;
@@ -160,7 +169,7 @@ export class Monid {
       throw new Error(`Monid wallet balance could not be verified (HTTP ${response.httpStatus}).`);
     }
     console.log(`Monid balance: $${balance.value.toFixed(6)} USD`);
-    return Math.floor(balance.value * 1e6);
+    return Math.floor(balance.value * 1e6) - spendTotals(ledger).pending;
   }
 
   async checkBudget(micros: number) {
@@ -241,6 +250,25 @@ export class Monid {
     return { ...tool, price: normalizePrice(tool.price) };
   }
 
+  private async resolveOutput(state: RunCache, output: unknown, runId?: string) {
+    if (state.downloaded !== undefined) return state.downloaded;
+    let link = runDownload(output);
+    if (!link) return output;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const reply = await this.fetcher(link, { redirect:"error", signal:AbortSignal.timeout(30_000) });
+      if (reply.ok) {
+        state.downloaded = await reply.json().catch(() => { throw new Error("Monid's result file was not JSON."); });
+        return state.downloaded;
+      }
+      if (!runId || attempt || ![401,403,404,410].includes(reply.status)) break;
+      const fresh = await this.request(`/runs/${encodeURIComponent(runId)}`);
+      if (fresh.httpStatus !== 200) break;
+      link = runDownload(fresh.body?.output);
+      if (!link) return fresh.body?.output;
+    }
+    throw new Error("Amazon results were ready, but the Monid result file could not be opened.");
+  }
+
   async run(tool: Inspection, input: Record<string, unknown>, expected: number,
     onReceipt: (receipt: Receipt) => void | Promise<void> = () => {},
     onProgress?: (run: { runId: string | null; status: string; resultCount: number }) => void | Promise<void>) {
@@ -318,6 +346,7 @@ export class Monid {
       if (ledger.runs[key] && actual !== undefined) {
         ledger.runs[key].actual = actual;
         ledger.runs[key].runId = runId;
+        if (actual > ledger.runs[key].estimate) ledger.stopped = "Monid billed more than the inspected estimate. Fresh runs are paused.";
         await saveSpend(ledger);
       }
       const price = body?.price ? normalizePrice(body.price) : tool.price;
@@ -339,7 +368,10 @@ export class Monid {
         throw new Error(`Monid ${provider}/${endpoint} returned HTTP ${response.httpStatus}, status ${receipt.status}, provider HTTP ${receipt.providerHttpStatus ?? "missing"}`);
       }
       if (actual === undefined) throw new Error("Monid completed a run without verifiable billing");
-      return { output: body.output, receipt };
+      const needsDownload = state.downloaded === undefined;
+      const output = await this.resolveOutput(state,body.output,runId);
+      if (needsDownload && state.downloaded !== undefined) await saveJson(file,state);
+      return { output, receipt };
     });
   }
 }
