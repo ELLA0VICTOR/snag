@@ -84,6 +84,8 @@ Open [the landing page](http://localhost:3000). To open a recorded comparison wi
 
 The [public judge preview](https://snag-judge.vercel.app/) serves the saved categories without sign-in. Fresh reads are paused on that deployment. [Live deployment setup](design/deploy.md)
 
+The standalone Docker image also supports live shopping on Northflank Sandbox at 0.1 vCPU and 256 MB without a volume. It listens on port 3000 and keeps its live state on temporary container disk. Live sessions and daily quotas can reset when the container is replaced. The Monid wallet reserve is checked directly against the provider.
+
 For the question-to-plan flow with saved reviews, copy [`.env.example`](.env.example) to `.env.local` if the file does not already exist and set `DEMO_MODE=1`. Open `/app` or submit a question from the landing page. Set `DEMO_MODE=0` with a Monid key for live shopping. Gemini is optional for both modes.
 
 ## Configuration

@@ -3,19 +3,21 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
-ENV NEXT_TELEMETRY_DISABLED=1
+ENV NEXT_TELEMETRY_DISABLED=1 SNAG_STANDALONE=1
 ARG SNAG_PUBLIC_URL
-RUN npm run build && npm prune --omit=dev
+RUN npm run build
 
 FROM node:24-alpine AS runner
 WORKDIR /app
-ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 SNAG_STATE_DIR=/var/lib/snag
-RUN apk add --no-cache su-exec && mkdir -p /var/lib/snag
-COPY --from=build /app/package.json ./package.json
-COPY --from=build /app/node_modules ./node_modules
-COPY --from=build /app/.next ./.next
+ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 NODE_OPTIONS=--max-old-space-size=128 \
+    SNAG_STATE_DIR=/tmp/snag DEMO_MODE=0 SNAG_PUBLIC_MODE=1 SNAG_DAILY_SEARCH_LIMIT=2 MONID_ALLOW_RESERVE=0
+COPY --from=build /app/.next/standalone ./
+COPY --from=build /app/.next/static ./.next/static
 COPY --from=build /app/public ./public
 COPY --from=build /app/data/sessions ./data/sessions
+RUN mkdir -p /tmp/snag .next/cache && chown node:node /tmp/snag .next/cache
+USER node
 EXPOSE 3000
-HEALTHCHECK --interval=30s --timeout=5s --start-period=20s CMD node -e "fetch('http://127.0.0.1:'+(process.env.PORT||3000)+'/api/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"
-CMD ["sh", "-c", "mkdir -p \"$SNAG_STATE_DIR\" && chown node:node \"$SNAG_STATE_DIR\" && exec su-exec node node_modules/.bin/next start -H 0.0.0.0 -p \"$PORT\""]
+HEALTHCHECK --interval=30s --timeout=8s --start-period=45s CMD wget -q -O /dev/null http://127.0.0.1:3000/api/health || exit 1
+# Keep the app, Docker health check, and Northflank service on the same port.
+CMD ["sh", "-c", "PORT=3000 HOSTNAME=0.0.0.0 exec node server.js"]
