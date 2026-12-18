@@ -1,0 +1,287 @@
+{
+  "category": "portable-blender",
+  "counts": {
+    "B0C2FF4JD1": 37,
+    "B0C2FRWBD6": 37,
+    "B0DB6KW9SQ": 36
+  },
+  "newReviews": 50,
+  "receipts": [
+    {
+      "runId": "01MA436EDMBRAG0HD3AH7NCVDA",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T08:09:48.942Z",
+      "finishedAt": "2026-12-18T08:09:57.107Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0C2FF4JD1",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "helpful",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA436WFDSAXTXDM4P2VFN1KK",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T08:10:03.403Z",
+      "finishedAt": "2026-12-18T08:10:13.688Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0C2FRWBD6",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "helpful",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    },
+    {
+      "runId": "01MA437AHZJZX0NPC83SDBBNZ7",
+      "provider": "apify",
+      "endpoint": "/axesso_data/amazon-reviews-scraper",
+      "label": "Amazon Reviews Scraper (Axesso)",
+      "priceType": "PER_RESULT",
+      "priceAmount": 0.0009,
+      "flatFee": null,
+      "estimatedCostUsd": 0.018,
+      "actualCostUsd": 0.018,
+      "resultCount": 20,
+      "startedAt": "2026-12-18T08:10:17.547Z",
+      "finishedAt": "2026-12-18T08:10:27.612Z",
+      "status": "COMPLETED",
+      "providerHttpStatus": 200,
+      "cached": false,
+      "input": {
+        "body": {
+          "input": [
+            {
+              "asin": "B0DB6KW9SQ",
+              "domainCode": "com",
+              "maxPages": 2,
+              "sortBy": "helpful",
+              "filterByStar": "critical"
+            }
+          ]
+        }
+      },
+      "billingSource": "cost.value"
+    }
+  ],
+  "gemini": {
+    "calls": 5,
+    "listCalls": 1,
+    "taxonomyModel": "",
+    "model": "gemini-3.5-flash-lite",
+    "fallback": "gemini-3.8-flash",
+    "modelsListed": [
+      "gemini-2.5-flash-preview-tts",
+      "gemini-2.5-pro-preview-tts",
+      "gemma-4-26b-a4b-it",
+      "gemma-4-31b-it",
+      "gemini-flash-latest",
+      "gemini-flash-lite-latest",
+      "gemini-pro-latest",
+      "gemini-2.5-pro",
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite",
+      "gemini-2.5-flash-image",
+      "gemini-3-flash-preview",
+      "gemini-3.1-pro-preview",
+      "gemini-3.1-pro-preview-customtools",
+      "gemini-3.1-flash-lite-preview",
+      "gemini-3.1-flash-lite",
+      "gemini-3-pro-image-preview",
+      "gemini-3-pro-image",
+      "nano-banana-pro-preview",
+      "gemini-3.1-flash-image-preview",
+      "gemini-3.1-flash-image",
+      "gemini-3.1-flash-lite-image",
+      "gemini-nano-banana-2.1",
+      "gemini-nano-banana-3",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite",
+      "gemini-omni-flash-preview",
+      "gemini-omni-1.1-flash",
+      "gemini-omni-1.2-flash",
+      "gemini-3.5-transcribe",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-4-argon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen",
+      "gemini-4-neon",
+      "lyria-3-clip-preview",
+      "lyria-3-pro-preview",
+      "lyria-3.5",
+      "lyria-4",
+      "gemini-3.1-flash-tts-preview",
+      "gemini-3.8-flash-tts",
+      "gemini-3.8-flash-lite-tts",
+      "gemini-robotics-er-2-preview",
+      "gemini-2.5-computer-use-preview-10-2025",
+      "gemini-transcribe-1",
+      "antigravity-preview-05-2026",
+      "antigravity-preview-09-2026",
+      "antigravity-preview-latest",
+      "deep-research-max-preview-04-2026",
+      "deep-research-preview-04-2026",
+      "gemini-embedding-001",
+      "gemini-embedding-2-preview",
+      "gemini-embedding-2",
+      "aqa",
+      "gemini-3.5-transcribe-live",
+      "gemini-2.5-flash-native-audio-latest",
+      "gemini-2.5-flash-native-audio-preview-09-2025",
+      "gemini-2.5-flash-native-audio-preview-12-2025",
+      "gemini-3.1-flash-live-preview",
+      "gemini-3.8-live",
+      "gemini-3.8-live-extended-thinking",
+      "gemini-4-live",
+      "gemini-live-1",
+      "gemini-live-duplex-1",
+      "genie-4",
+      "gemini-robotics-er-2-streaming-preview",
+      "gemini-3.5-live-translate-preview",
+      "gemini-4-live-translate",
+      "gemini-transcribe-live-1",
+      "gemini-decision-1",
+      "gemini-decision-2"
+    ],
+    "http503": 0,
+    "http429": 0,
+    "invalidResponses": 0,
+    "connectionFailures": 0,
+    "recovered503": 0,
+    "recovered429": 0,
+    "labeledByModel": {
+      "gemini-3.5-flash-lite": 50
+    },
+    "failedBatches": [],
+    "batches": [
+      {
+        "reviewIds": [
+          "B0C2FF4JD1/R390V6B53SXJTT",
+          "B0C2FF4JD1/R14WLWTKAFFDMQ",
+          "B0C2FF4JD1/R2J7IIRDPXVCSB",
+          "B0C2FF4JD1/RKQKQ8YC93TVT",
+          "B0C2FF4JD1/R1AD7Q445BFBV0",
+          "B0C2FF4JD1/R5Q8YPDIFDZZU",
+          "B0C2FF4JD1/R1ST9IHX2G2BRY",
+          "B0C2FF4JD1/R1TII2AFIY5HKI",
+          "B0C2FF4JD1/RVCI49449MJSM",
+          "B0C2FF4JD1/R2KJ8IO8JN0UNE"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B0C2FF4JD1/R1WC5H8WB6X1J5",
+          "B0C2FF4JD1/R2W5K8C28PKFTW",
+          "B0C2FF4JD1/R1DVV2QDQXALIP",
+          "B0C2FF4JD1/R343YOH16TPT9F",
+          "B0C2FF4JD1/R3GT0G00G5FF3Y",
+          "B0C2FF4JD1/R1O577HA3GGUKZ",
+          "B0C2FF4JD1/R1NPXENN16SZ4U",
+          "B0C2FRWBD6/R390V6B53SXJTT",
+          "B0C2FRWBD6/R14WLWTKAFFDMQ",
+          "B0C2FRWBD6/R2J7IIRDPXVCSB"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B0C2FRWBD6/RKQKQ8YC93TVT",
+          "B0C2FRWBD6/R1AD7Q445BFBV0",
+          "B0C2FRWBD6/R5Q8YPDIFDZZU",
+          "B0C2FRWBD6/R1ST9IHX2G2BRY",
+          "B0C2FRWBD6/R1TII2AFIY5HKI",
+          "B0C2FRWBD6/RVCI49449MJSM",
+          "B0C2FRWBD6/R2KJ8IO8JN0UNE",
+          "B0C2FRWBD6/R1WC5H8WB6X1J5",
+          "B0C2FRWBD6/R2W5K8C28PKFTW",
+          "B0C2FRWBD6/R1DVV2QDQXALIP"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B0C2FRWBD6/R343YOH16TPT9F",
+          "B0C2FRWBD6/R3GT0G00G5FF3Y",
+          "B0C2FRWBD6/R1O577HA3GGUKZ",
+          "B0C2FRWBD6/R1NPXENN16SZ4U",
+          "B0DB6KW9SQ/R273HMQLMWETEP",
+          "B0DB6KW9SQ/R1H6JXK1A8KQPK",
+          "B0DB6KW9SQ/R16IZP2SHWFQL1",
+          "B0DB6KW9SQ/R3VF9HF3J7SZVY",
+          "B0DB6KW9SQ/R2F24ZIXT976PL",
+          "B0DB6KW9SQ/R1P2HBXZ6HMGVP"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      },
+      {
+        "reviewIds": [
+          "B0DB6KW9SQ/R22MRKHWNQ7BAA",
+          "B0DB6KW9SQ/R85R683JISCVW",
+          "B0DB6KW9SQ/RWWTHA4SOVOKT",
+          "B0DB6KW9SQ/R2XBQ8XN3R5IKO",
+          "B0DB6KW9SQ/R23IFW0MV9I8HB",
+          "B0DB6KW9SQ/R2Q7X1S3LZDRR3",
+          "B0DB6KW9SQ/R1INM2XEPKDZL3",
+          "B0DB6KW9SQ/R17U1XHLNX9QA2",
+          "B0DB6KW9SQ/R3QS7J9BOYQCBR",
+          "B0DB6KW9SQ/R1GIMX2VND87H8"
+        ],
+        "failures": [],
+        "model": "gemini-3.5-flash-lite",
+        "status": "labeled"
+      }
+    ]
+  },
+  "ledger": {
+    "actual": 1025919,
+    "pending": 0
+  }
+}

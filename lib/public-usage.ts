@@ -21,14 +21,24 @@ export function admitSearch(day: Day, visitor: string, globalLimit: number, date
   return { date,total:state.total+1,visitors:{ ...state.visitors,[visitor]:used+1 } };
 }
 
-export async function claimFreshSearch(visitor: string) {
-  if (process.env.SNAG_PUBLIC_MODE !== "1") return;
+function dailyLimit() {
   const limit = Number(process.env.SNAG_DAILY_SEARCH_LIMIT ?? "2");
   if (!Number.isSafeInteger(limit) || limit < 1) throw new Error("Fresh searches are paused. Saved comparisons are still available.");
+  return limit;
+}
+
+export async function verifyFreshSearch(visitor: string) {
+  if (process.env.SNAG_PUBLIC_MODE !== "1") return;
+  const date = new Date().toISOString().slice(0,10);
+  admitSearch(await readJson<Day>(file) ?? { date,total:0,visitors:{} },visitor,dailyLimit(),date);
+}
+
+export async function claimFreshSearch(visitor: string) {
+  if (process.env.SNAG_PUBLIC_MODE !== "1") return;
   const work = (gate.snagPublicQueue ?? Promise.resolve()).then(async () => {
     const date = new Date().toISOString().slice(0,10);
     const previous = await readJson<Day>(file) ?? { date,total:0,visitors:{} };
-    await saveJson(file,admitSearch(previous,visitor,limit,date));
+    await saveJson(file,admitSearch(previous,visitor,dailyLimit(),date));
   });
   gate.snagPublicQueue = work.catch(() => {});
   await work;

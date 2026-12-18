@@ -7,7 +7,7 @@ import { Monid, inspectedInput, type Inspection, type Receipt } from "./monid";
 import { axessoReviewsTool } from "./review-source";
 import { cap, dollars, estimate, readJson, readSpend, saveJson, storagePath } from "./spend";
 import { dirname } from "node:path";
-import { claimFreshSearch } from "./public-usage";
+import { claimFreshSearch, verifyFreshSearch } from "./public-usage";
 import type { DemoSession } from "./store";
 import { asinFrom, budgetFor, categoryFor } from "./shopping";
 
@@ -64,6 +64,7 @@ export function reviewDepth(availableMicros: number, fullCostMicros: number, res
 
 export async function createLiveSession(question: string, visitor?: string) {
   const selection = shoppingRequest(question);
+  if (visitor) await verifyFreshSearch(visitor);
   const monid = monidClient();
   const reviewTool = { ...await monid.inspect(axessoReviewsTool, true), providerName: axessoReviewsTool.label };
   const session: LiveSession = {
